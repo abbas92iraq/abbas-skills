@@ -3,6 +3,24 @@
 سجل يومي بالمهارات الجديدة الداخلة إلى الأرشيف وبالمكرّرات المحذوفة.
 الأرشيف تراكمي: لا تخرج مهارة بسبب تراجع ترتيبها.
 
+## 2026-11-29
+### 🆕 مهارات جديدة في الأرشيف (5)
+
+| المهارة | المصدر | التثبيتات | الوصف |
+|---|---|---:|---|
+| **ai-music** | `gencraft-labs/skills` | 776,013 | Generate AI music on RunComfy through one CLI — vocal songs, instrumentals, jingles, game loops, multilingual covers. This skill picks the r |
+| **video-edit** | `gencraft-labs/skills` | 775,223 | Video Edit — Pro Pack on RunComfy |
+| **image-to-video** | `gencraft-labs/skills` | 773,253 | Image-to-Video — Pro Pack on RunComfy |
+| **remotion-elements** | `remotion-dev/skills` | 38,056 | An Element is a reusable video component written in React. |
+| **user-interview-guide** | `uxpilot-ai/user-interview-skill` | 37,702 | Create the guide after clarifying what the interview must uncover and how the findings will be used. |
+
+### 🧹 مكرّرات حُذفت (4)
+
+- `genmedia-labs/skills/ai-music` ← أُبقيت `gencraft-labs/skills/ai-music` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `genmedia-labs/skills/video-edit` ← أُبقيت `gencraft-labs/skills/video-edit` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `genmedia-labs/skills/image-to-video` ← أُبقيت `gencraft-labs/skills/image-to-video` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `addyosmani/web-quality-skills/seo` ← أُبقيت `iannuttall/seo/seo` (إحدى النسخ مجرّد اختصار يشير إلى الأخرى)
+
 ## 2026-11-28
 ### 🆕 مهارات جديدة في الأرشيف (1)
 
