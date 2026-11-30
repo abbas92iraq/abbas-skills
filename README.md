@@ -18,21 +18,19 @@
 
 | | |
 |---|---:|
-| المهارات في الأرشيف | **1,127** |
+| المهارات في الأرشيف | **1,130** |
 | نطاق المتابعة اليومية | **أعلى 1,000** |
-| مهارات محفوظة خارج النطاق 📌 | **287** |
-| مهارات رسمية ⭐ | **339** |
-| مكرّرات محذوفة 🧹 | **163** |
+| مهارات محفوظة خارج النطاق 📌 | **289** |
+| مهارات رسمية ⭐ | **341** |
+| مكرّرات محذوفة 🧹 | **159** |
 | إجمالي المهارات على skills.sh | **9,907** |
-| آخر تحديث | **2026-11-29** |
+| آخر تحديث | **2026-11-30** |
 
 ## 🆕 أحدث الإضافات
 
-- **ai-music** — `gencraft-labs/skills` (776,013 تثبيت)
-- **video-edit** — `gencraft-labs/skills` (775,223 تثبيت)
-- **image-to-video** — `gencraft-labs/skills` (773,253 تثبيت)
-- **remotion-elements** — `remotion-dev/skills` (38,056 تثبيت)
-- **user-interview-guide** — `uxpilot-ai/user-interview-skill` (37,702 تثبيت)
+- **seo** — `addyosmani/web-quality-skills` (59,249 تثبيت)
+- **prisma-postgres-upgrade** — `prisma/skills` (38,132 تثبيت)
+- **gateway-workers** — `cloudflare/skills` (37,328 تثبيت)
 
 السجل الكامل في [`CHANGELOG.md`](./CHANGELOG.md).
 

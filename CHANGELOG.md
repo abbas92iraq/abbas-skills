@@ -3,6 +3,15 @@
 سجل يومي بالمهارات الجديدة الداخلة إلى الأرشيف وبالمكرّرات المحذوفة.
 الأرشيف تراكمي: لا تخرج مهارة بسبب تراجع ترتيبها.
 
+## 2026-11-30
+### 🆕 مهارات جديدة في الأرشيف (3)
+
+| المهارة | المصدر | التثبيتات | الوصف |
+|---|---|---:|---|
+| **seo** | `addyosmani/web-quality-skills` | 59,249 | Technical SEO optimization covering crawlability, on-page elements, structured data, and mobile best practices. |
+| **prisma-postgres-upgrade** | `prisma/skills` | 38,132 | Prisma Postgres Upgrade: Prisma ORM 6 or 7 to Prisma 8 |
+| **gateway-workers** | `cloudflare/skills` | 37,328 | Read the current Forward guide before implementing a Worker. It defines how Gateway invokes Workers on permitted HTTP traffic. Retrieve the  |
+
 ## 2026-11-29
 ### 🆕 مهارات جديدة في الأرشيف (5)
 
