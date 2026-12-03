@@ -3,6 +3,13 @@
 سجل يومي بالمهارات الجديدة الداخلة إلى الأرشيف وبالمكرّرات المحذوفة.
 الأرشيف تراكمي: لا تخرج مهارة بسبب تراجع ترتيبها.
 
+## 2026-12-03
+### 🆕 مهارات جديدة في الأرشيف (1)
+
+| المهارة | المصدر | التثبيتات | الوصف |
+|---|---|---:|---|
+| **ask-emil** | `emilkowalski/skills` | 37,723 | Before stating what a skill does or recommending one, read that skill's SKILL.md: the summaries here are for orientation only. Then recommen |
+
 ## 2026-12-01
 ### 🆕 مهارات جديدة في الأرشيف (1)
 
