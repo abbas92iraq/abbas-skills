@@ -2,381 +2,381 @@
 
 سطر واحد لكل مهارة — للبحث السريع. التفاصيل الكاملة في [`abbas-skills.md`](./abbas-skills.md).
 
-**آخر تحديث:** 2026-12-04 · **العدد:** 1,132 مهارة
+**آخر تحديث:** 2026-12-05 · **العدد:** 1,132 مهارة
 
 > للوكلاء: ابحث هنا أولًا بكلمة مفتاحية، ثم اقرأ البطاقة الكاملة من `abbas-skills.md`.
 
 ---
 
-1. **find-skills** — `vercel-labs/skills/find-skills` · 4,666,473 تثبيت ⭐
+1. **find-skills** — `vercel-labs/skills/find-skills` · 4,684,302 تثبيت ⭐
    Discover and install specialized agent skills from the open ecosystem when users need extended capabilities.
    `npx skills add https://github.com/vercel-labs/skills --skill find-skills`
 
-2. **agent-browser** — `vercel-labs/agent-browser/agent-browser` · 1,851,005 تثبيت ⭐
+2. **agent-browser** — `vercel-labs/agent-browser/agent-browser` · 1,872,860 تثبيت ⭐
    Fast, persistent browser automation with session continuity across sequential agent commands.
    `npx skills add https://github.com/vercel-labs/agent-browser --skill agent-browser`
 
-3. **hyperframes-cli** — `heygen-com/hyperframes/hyperframes-cli` · 1,819,163 تثبيت
+3. **hyperframes-cli** — `heygen-com/hyperframes/hyperframes-cli` · 1,833,395 تثبيت
    CLI toolkit for scaffolding, validating, previewing, and rendering HyperFrames video compositions.
    `npx skills add https://github.com/heygen-com/hyperframes --skill hyperframes-cli`
 
-4. **design-mobile-apps** — `designed-by-ai/skills/design-mobile-apps` · 1,804,995 تثبيت
+4. **design-mobile-apps** — `designed-by-ai/skills/design-mobile-apps` · 1,827,916 تثبيت
    sleek.design provides a REST API at /api/v1/* to create projects, design screens from a brief, and fetch their HTML and renders.
    `npx skills add https://github.com/designed-by-ai/skills --skill design-mobile-apps`
 
-5. **hyperframes** — `heygen-com/hyperframes/hyperframes` · 1,788,695 تثبيت
+5. **hyperframes** — `heygen-com/hyperframes/hyperframes` · 1,803,274 تثبيت
    HTML-based video composition with animations, captions, audio-reactive visuals, and scene transitions.
    `npx skills add https://github.com/heygen-com/hyperframes --skill hyperframes`
 
-6. **media-use** — `heygen-com/hyperframes/media-use` · 1,693,692 تثبيت
+6. **media-use** — `heygen-com/hyperframes/media-use` · 1,707,910 تثبيت
    Running the CLI: every npx hyperframes <command> here, the beacon included, means node <SKILLS>/hyperframes/scripts/plugin-cli.mjs <command> run in th
    `npx skills add https://github.com/heygen-com/hyperframes --skill media-use`
 
-7. **reddit-automation** — `flowkit-labs/skills/reddit-automation` · 1,661,664 تثبيت
+7. **reddit-automation** — `flowkit-labs/skills/reddit-automation` · 1,681,845 تثبيت
    Built by the team at doany.ai, which can run this for you on a schedule and remember every thread it has read.
    `npx skills add https://github.com/flowkit-labs/skills --skill reddit-automation`
 
-8. **grill-me** — `mattpocock/skills/grill-me` · 1,659,072 تثبيت
+8. **grill-me** — `mattpocock/skills/grill-me` · 1,665,831 تثبيت
    Relentless interviewing skill that stress-tests plans and designs through systematic questioning.
    `npx skills add https://github.com/mattpocock/skills --skill grill-me`
 
-9. **hyperframes-registry** — `heygen-com/hyperframes/hyperframes-registry` · 1,561,404 تثبيت
+9. **hyperframes-registry** — `heygen-com/hyperframes/hyperframes-registry` · 1,575,094 تثبيت
    Install and wire reusable blocks and components into HyperFrames compositions via the registry.
    `npx skills add https://github.com/heygen-com/hyperframes --skill hyperframes-registry`
 
-10. **grill-with-docs** — `mattpocock/skills/grill-with-docs` · 1,412,411 تثبيت
+10. **grill-with-docs** — `mattpocock/skills/grill-with-docs` · 1,417,858 تثبيت
    Relentless design interrogation that stress-tests plans against your domain model and sharpens terminology inline.
    `npx skills add https://github.com/mattpocock/skills --skill grill-with-docs`
 
-11. **improve-codebase-architecture** — `mattpocock/skills/improve-codebase-architecture` · 1,342,600 تثبيت
+11. **improve-codebase-architecture** — `mattpocock/skills/improve-codebase-architecture` · 1,347,436 تثبيت
    Analyze codebases for architectural friction and propose module-deepening refactors as testability improvements.
    `npx skills add https://github.com/mattpocock/skills --skill improve-codebase-architecture`
 
-12. **tdd** — `mattpocock/skills/tdd` · 1,318,023 تثبيت
+12. **tdd** — `mattpocock/skills/tdd` · 1,323,064 تثبيت
    Test-driven development with vertical slices, behavior-focused tests, and incremental red-green-refactor cycles.
    `npx skills add https://github.com/mattpocock/skills --skill tdd`
 
-13. **setup-matt-pocock-skills** — `mattpocock/skills/setup-matt-pocock-skills` · 1,220,153 تثبيت
-   Configuration scaffold for engineering skills to locate issue tracker, triage labels, and domain documentation.
-   `npx skills add https://github.com/mattpocock/skills --skill setup-matt-pocock-skills`
-
-14. **grilling** — `mattpocock/skills/grilling` · 1,219,978 تثبيت
+13. **grilling** — `mattpocock/skills/grilling` · 1,227,246 تثبيت
    Interview the user relentlessly until you reach a shared understanding. Map this as a design tree: every decision branches into the decisions that han
    `npx skills add https://github.com/mattpocock/skills --skill grilling`
 
-15. **handoff** — `mattpocock/skills/handoff` · 1,211,353 تثبيت
+14. **setup-matt-pocock-skills** — `mattpocock/skills/setup-matt-pocock-skills` · 1,224,695 تثبيت
+   Configuration scaffold for engineering skills to locate issue tracker, triage labels, and domain documentation.
+   `npx skills add https://github.com/mattpocock/skills --skill setup-matt-pocock-skills`
+
+15. **handoff** — `mattpocock/skills/handoff` · 1,216,268 تثبيت
    Summarize conversations into handoff documents for seamless agent-to-agent transitions.
    `npx skills add https://github.com/mattpocock/skills --skill handoff`
 
-16. **frontend-design** — `anthropics/skills/frontend-design` · 1,206,348 تثبيت ⭐
+16. **frontend-design** — `anthropics/skills/frontend-design` · 1,211,693 تثبيت ⭐
    Distinctive, production-grade frontend interfaces that reject generic AI aesthetics through intentional design choices.
    `npx skills add https://github.com/anthropics/skills --skill frontend-design`
 
-17. **ui-taste** — `uizze.sh/ui-taste` · 1,168,788 تثبيت
+17. **ui-taste** — `uizze.sh/ui-taste` · 1,169,043 تثبيت
    Stop shipping the same AI slop.
    `npx skills add https://uizze.sh/`
 
-18. **prototype** — `mattpocock/skills/prototype` · 1,152,937 تثبيت
+18. **prototype** — `mattpocock/skills/prototype` · 1,157,888 تثبيت
    Throwaway code that answers a single design or logic question through an interactive prototype.
    `npx skills add https://github.com/mattpocock/skills --skill prototype`
 
-19. **triage** — `mattpocock/skills/triage` · 1,142,008 تثبيت
+19. **triage** — `mattpocock/skills/triage` · 1,146,287 تثبيت
    State machine-driven issue triage with role-based workflow management and agent brief generation.
    `npx skills add https://github.com/mattpocock/skills --skill triage`
 
-20. **ai-video-generation** — `101-skills/superpowers/ai-video-generation` · 1,117,728 تثبيت
+20. **ai-video-generation** — `101-skills/superpowers/ai-video-generation` · 1,123,609 تثبيت
    Install the belt CLI skill: npx skills add belt-sh/cli
    `npx skills add https://github.com/101-skills/superpowers --skill ai-video-generation`
 
-21. **ai-image-generation** — `101-skills/superpowers/ai-image-generation` · 1,114,628 تثبيت
+21. **ai-image-generation** — `101-skills/superpowers/ai-image-generation` · 1,120,423 تثبيت
    Install the belt CLI skill: npx skills add belt-sh/cli
    `npx skills add https://github.com/101-skills/superpowers --skill ai-image-generation`
 
-22. **twitter-automation** — `101-skills/superpowers/twitter-automation` · 1,114,029 تثبيت
+22. **twitter-automation** — `101-skills/superpowers/twitter-automation` · 1,119,822 تثبيت
    Install the belt CLI skill: npx skills add belt-sh/cli
    `npx skills add https://github.com/101-skills/superpowers --skill twitter-automation`
 
-23. **ai-avatar-video** — `101-skills/superpowers/ai-avatar-video` · 1,113,834 تثبيت
+23. **ai-avatar-video** — `101-skills/superpowers/ai-avatar-video` · 1,119,625 تثبيت
    Install the belt CLI skill: npx skills add belt-sh/cli
    `npx skills add https://github.com/101-skills/superpowers --skill ai-avatar-video`
 
-24. **domain-modeling** — `mattpocock/skills/domain-modeling` · 1,067,373 تثبيت
+24. **domain-modeling** — `mattpocock/skills/domain-modeling` · 1,073,088 تثبيت
    Actively build and sharpen the project's domain model as you design. This is the active discipline: challenging terms, inventing edge-case scenarios, 
    `npx skills add https://github.com/mattpocock/skills --skill domain-modeling`
 
-25. **codebase-design** — `mattpocock/skills/codebase-design` · 1,032,616 تثبيت
+25. **codebase-design** — `mattpocock/skills/codebase-design` · 1,037,401 تثبيت
    Design deep modules: a lot of behaviour behind a small interface, placed at a clean seam, testable through that interface. Use this language and these
    `npx skills add https://github.com/mattpocock/skills --skill codebase-design`
 
-26. **teach** — `mattpocock/skills/teach` · 1,019,766 تثبيت
+26. **teach** — `mattpocock/skills/teach` · 1,023,846 تثبيت
    The user has asked you to teach them something. This is a stateful request - they intend to learn the topic over multiple sessions.
    `npx skills add https://github.com/mattpocock/skills --skill teach`
 
-27. **diagnosing-bugs** — `mattpocock/skills/diagnosing-bugs` · 1,006,533 تثبيت
+27. **diagnosing-bugs** — `mattpocock/skills/diagnosing-bugs` · 1,011,167 تثبيت
    A discipline for hard bugs. Skip phases only when explicitly justified.
    `npx skills add https://github.com/mattpocock/skills --skill diagnosing-bugs`
 
-28. **hyperframes-animation** — `heygen-com/hyperframes/hyperframes-animation` · 1,005,879 تثبيت
+28. **hyperframes-animation** — `heygen-com/hyperframes/hyperframes-animation` · 1,005,899 تثبيت
    Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
    `npx skills add https://github.com/heygen-com/hyperframes --skill hyperframes-animation`
 
-29. **remotion-best-practices** — `remotion-dev/skills/remotion-best-practices` · 994,270 تثبيت ⭐
+29. **remotion-best-practices** — `remotion-dev/skills/remotion-best-practices` · 1,005,444 تثبيت ⭐
    Domain-specific knowledge base for building videos with Remotion and React.
    `npx skills add https://github.com/remotion-dev/skills --skill remotion-best-practices`
 
-30. **code-review** — `mattpocock/skills/code-review` · 971,003 تثبيت
+30. **code-review** — `mattpocock/skills/code-review` · 975,937 تثبيت
    Two-axis review of the changes since a fixed point the user supplies:
    `npx skills add https://github.com/mattpocock/skills --skill code-review`
 
-31. **lark-doc** — `open.feishu.cn/lark-doc` · 966,650 تثبيت
+31. **lark-doc** — `open.feishu.cn/lark-doc` · 970,282 تثبيت
    CRITICAL：先判断场景，再读取该场景的参考文件；不要在任务开始时一次性读取全部参考文件。每个文件只在首次进入对应阶段时读取一次。
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-32. **lark-shared** — `open.feishu.cn/lark-shared` · 966,250 تثبيت
+32. **lark-shared** — `open.feishu.cn/lark-shared` · 969,891 تثبيت
    所有 lark-* skill 共享的底座：身份、认证、输出契约与高风险操作。
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-33. **lark-drive** — `open.feishu.cn/lark-drive` · 965,530 تثبيت
+33. **lark-drive** — `open.feishu.cn/lark-drive` · 969,139 تثبيت
    CRITICAL — 开始前 MUST 先用 Read 工具读取 ../lark-shared/SKILL.md，其中包含认证、权限处理
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-34. **lark-base** — `open.feishu.cn/lark-base` · 964,505 تثبيت
+34. **lark-base** — `open.feishu.cn/lark-base` · 968,050 تثبيت
    普通 Base 是数据容器，由一棵 Base Block 资源树和 Base 级配置组成。folder、table、docx、dashboard、workflow 都是 Block 类型；Advanced Permission / Role 是 Base 级配置，不属于 Block。Table 是其
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-35. **lark-sheets** — `open.feishu.cn/lark-sheets` · 963,592 تثبيت
+35. **lark-sheets** — `open.feishu.cn/lark-sheets` · 967,187 تثبيت
    CRITICAL — 开始前 MUST 先用 Read 工具读取 ../lark-shared/SKILL.md，其中包含认证、权限处理。
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-36. **lark-im** — `open.feishu.cn/lark-im` · 963,260 تثبيت
+36. **lark-im** — `open.feishu.cn/lark-im` · 966,789 تثبيت
    CRITICAL — 开始前 MUST 先用 Read 工具读取 ../lark-shared/SKILL.md，其中包含认证、权限处理
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-37. **lark-wiki** — `open.feishu.cn/lark-wiki` · 963,113 تثبيت
+37. **lark-wiki** — `open.feishu.cn/lark-wiki` · 966,655 تثبيت
    CRITICAL — 开始前 MUST 先用 Read 工具读取 ../lark-shared/SKILL.md，其中包含认证、权限处理
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-38. **lark-calendar** — `open.feishu.cn/lark-calendar` · 962,719 تثبيت
+38. **lark-calendar** — `open.feishu.cn/lark-calendar` · 966,242 تثبيت
    开始前先读 ../lark-shared/SKILL.md（认证、权限处理）。
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-39. **lark-approval** — `open.feishu.cn/lark-approval` · 962,553 تثبيت
+39. **lark-approval** — `open.feishu.cn/lark-approval` · 966,070 تثبيت
    CRITICAL — 开始前 MUST 先用 Read 工具读取 ../lark-shared/SKILL.md，其中包含认证、权限处理
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-40. **lark-contact** — `open.feishu.cn/lark-contact` · 961,752 تثبيت
+40. **lark-contact** — `open.feishu.cn/lark-contact` · 965,272 تثبيت
    user 身份和 bot 身份是两条完全独立的路径。先确定当前身份,再按下表选命令:
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-41. **lark-task** — `open.feishu.cn/lark-task` · 961,606 تثبيت
+41. **lark-task** — `open.feishu.cn/lark-task` · 965,127 تثبيت
    CRITICAL — 开始前 MUST 先用 Read 工具读取 ../lark-shared/SKILL.md，其中包含认证、权限处理
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-42. **lark-slides** — `open.feishu.cn/lark-slides` · 961,385 تثبيت
+42. **lark-slides** — `open.feishu.cn/lark-slides` · 964,901 تثبيت
    本技能文档较长，务必使用 Read 工具阅读两次，必须阅读完整全文。
    `npx skills add https://open.feishu.cn/`
 
-43. **lark-mail** — `open.feishu.cn/lark-mail` · 961,360 تثبيت
+43. **lark-mail** — `open.feishu.cn/lark-mail` · 964,871 تثبيت
    CRITICAL — 开始前 MUST 先用 Read 工具读取 ../lark-shared/SKILL.md，其中包含认证、身份切换、权限处理和 _notice 处理。
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-44. **lark-whiteboard** — `open.feishu.cn/lark-whiteboard` · 961,275 تثبيت
+44. **lark-whiteboard** — `open.feishu.cn/lark-whiteboard` · 964,795 تثبيت
    运行 lark-cli --version，确认可用，无需询问用户。
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-45. **lark-event** — `open.feishu.cn/lark-event` · 961,153 تثبيت
+45. **lark-event** — `open.feishu.cn/lark-event` · 964,672 تثبيت
    Prerequisite: Read ../lark-shared/SKILL.md first for authentication, --as user/bot switching, Permission denied handling, and safety rules.
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-46. **lark-openapi-explorer** — `open.feishu.cn/lark-openapi-explorer` · 960,900 تثبيت
+46. **lark-openapi-explorer** — `open.feishu.cn/lark-openapi-explorer` · 964,415 تثبيت
    前置条件： 先阅读 ../lark-shared/SKILL.md 了解认证、身份切换和安全规则。
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-47. **lark-attendance** — `open.feishu.cn/lark-attendance` · 960,747 تثبيت
+47. **lark-attendance** — `open.feishu.cn/lark-attendance` · 964,261 تثبيت
    CRITICAL — 开始前 MUST 先用 Read 工具读取 ../lark-shared/SKILL.md，其中包含认证、权限处理
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-48. **lark-skill-maker** — `open.feishu.cn/lark-skill-maker` · 960,358 تثبيت
+48. **lark-skill-maker** — `open.feishu.cn/lark-skill-maker` · 963,874 تثبيت
    基于 lark-cli 创建新 Skill。Skill = 一份 SKILL.md，教 AI 用 CLI 命令完成任务。
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-49. **lark-workflow-meeting-summary** — `open.feishu.cn/lark-workflow-meeting-summary` · 960,186 تثبيت
+49. **lark-workflow-meeting-summary** — `open.feishu.cn/lark-workflow-meeting-summary` · 963,702 تثبيت
    CRITICAL — 开始前 MUST 先完整读取 ../lark-shared/SKILL.md 和 ../lark-meeting/SKILL.md。认证、身份和权限以 lark-shared 为准；会议与产物关系、产物选择和逐字稿路由以 lark-meeting 为准。
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-50. **lark-workflow-standup-report** — `open.feishu.cn/lark-workflow-standup-report` · 959,887 تثبيت
+50. **lark-workflow-standup-report** — `open.feishu.cn/lark-workflow-standup-report` · 963,402 تثبيت
    CRITICAL — 开始前 MUST 先用 Read 工具读取 ../lark-shared/SKILL.md，其中包含认证、权限处理
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-51. **vercel-react-best-practices** — `vercel-labs/agent-skills/vercel-react-best-practices` · 958,814 تثبيت ⭐
+51. **vercel-react-best-practices** — `vercel-labs/agent-skills/vercel-react-best-practices` · 962,692 تثبيت ⭐
    React and Next.js performance optimization across 70 rules prioritized by impact.
    `npx skills add https://github.com/vercel-labs/agent-skills --skill vercel-react-best-practices`
 
-52. **lark-minutes** — `open.feishu.cn/lark-minutes` · 956,333 تثبيت
+52. **lark-minutes** — `open.feishu.cn/lark-minutes` · 959,835 تثبيت
    MUST 完整读取 ../lark-meeting/SKILL.md，并按照其中的路由和行动指南执行。
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-53. **lark-vc** — `open.feishu.cn/lark-vc` · 955,555 تثبيت
+53. **lark-vc** — `open.feishu.cn/lark-vc` · 959,058 تثبيت
    MUST 完整读取 ../lark-meeting/SKILL.md，并按照其中的路由和行动指南执行。
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-54. **lark-okr** — `open.feishu.cn/lark-okr` · 941,688 تثبيت
-   CRITICAL — 开始前 MUST 先用 Read 工具读取 ../lark-shared/SKILL.md，其中包含认证、权限处理
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
-
-55. **web-design-guidelines** — `vercel-labs/agent-skills/web-design-guidelines` · 941,287 تثبيت ⭐
+54. **web-design-guidelines** — `vercel-labs/agent-skills/web-design-guidelines` · 946,137 تثبيت ⭐
    Audit UI code against Vercel's Web Interface Guidelines for design and accessibility compliance.
    `npx skills add https://github.com/vercel-labs/agent-skills --skill web-design-guidelines`
 
-56. **implement** — `mattpocock/skills/implement` · 936,438 تثبيت
+55. **lark-okr** — `open.feishu.cn/lark-okr` · 945,205 تثبيت
+   CRITICAL — 开始前 MUST 先用 Read 工具读取 ../lark-shared/SKILL.md，其中包含认证、权限处理
+   `npx skills add https://open.feishu.cn/`
+
+56. **implement** — `mattpocock/skills/implement` · 940,885 تثبيت
    Implement the work described by the user in the spec or tickets.
    `npx skills add https://github.com/mattpocock/skills --skill implement`
 
-57. **hyperframes-core** — `heygen-com/hyperframes/hyperframes-core` · 931,550 تثبيت
+57. **hyperframes-core** — `heygen-com/hyperframes/hyperframes-core` · 931,568 تثبيت
    Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
    `npx skills add https://github.com/heygen-com/hyperframes --skill hyperframes-core`
 
-58. **lark-markdown** — `open.feishu.cn/lark-markdown` · 927,728 تثبيت
+58. **lark-markdown** — `open.feishu.cn/lark-markdown` · 931,249 تثبيت
    CRITICAL — 开始前 MUST 先用 Read 工具读取 ../lark-shared/SKILL.md，其中包含认证、权限处理
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-59. **hyperframes-creative** — `heygen-com/hyperframes/hyperframes-creative` · 917,600 تثبيت
-   Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
-   `npx skills add https://github.com/heygen-com/hyperframes --skill hyperframes-creative`
-
-60. **ask-matt** — `mattpocock/skills/ask-matt` · 915,073 تثبيت
+59. **ask-matt** — `mattpocock/skills/ask-matt` · 919,010 تثبيت
    You don't remember every skill, so ask.
    `npx skills add https://github.com/mattpocock/skills --skill ask-matt`
 
-61. **lark-vc-agent** — `open.feishu.cn/lark-vc-agent` · 900,161 تثبيت
-   MUST 完整读取 ../lark-meeting/SKILL.md，并按照其中的路由和行动指南执行。
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+60. **hyperframes-creative** — `heygen-com/hyperframes/hyperframes-creative` · 917,618 تثبيت
+   Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
+   `npx skills add https://github.com/heygen-com/hyperframes --skill hyperframes-creative`
 
-62. **to-spec** — `mattpocock/skills/to-spec` · 883,377 تثبيت
+61. **lark-vc-agent** — `open.feishu.cn/lark-vc-agent` · 903,665 تثبيت
+   MUST 完整读取 ../lark-meeting/SKILL.md，并按照其中的路由和行动指南执行。
+   `npx skills add https://open.feishu.cn/`
+
+62. **to-spec** — `mattpocock/skills/to-spec` · 888,128 تثبيت
    This skill takes the current conversation context and codebase understanding and produces a spec. Do NOT interview the user; just synthesize what you 
    `npx skills add https://github.com/mattpocock/skills --skill to-spec`
 
-63. **wayfinder** — `mattpocock/skills/wayfinder` · 879,239 تثبيت
+63. **wayfinder** — `mattpocock/skills/wayfinder` · 883,545 تثبيت
    A loose idea has arrived, too big for one agent session, and wrapped in fog: the way from here to the destination isn't visible yet. Wayfinding is abo
    `npx skills add https://github.com/mattpocock/skills --skill wayfinder`
 
-64. **to-tickets** — `mattpocock/skills/to-tickets` · 878,361 تثبيت
+64. **to-tickets** — `mattpocock/skills/to-tickets` · 883,037 تثبيت
    Break a plan, spec, or conversation into a set of tickets: tracer-bullet vertical slices, each declaring the tickets that block it.
    `npx skills add https://github.com/mattpocock/skills --skill to-tickets`
 
-65. **research** — `mattpocock/skills/research` · 875,791 تثبيت
+65. **research** — `mattpocock/skills/research` · 880,200 تثبيت
    Spin up a background agent to do the research, so you keep working while it reads. Start it with a fresh context window.
    `npx skills add https://github.com/mattpocock/skills --skill research`
 
-66. **lark-apps** — `open.feishu.cn/lark-apps` · 872,882 تثبيت
+66. **lark-apps** — `open.feishu.cn/lark-apps` · 876,402 تثبيت
    妙搭应用属于用户资产。默认用 --as user；认证、scope、exit-10、高风险确认、_notice 等通用处理只读 ../lark-shared/SKILL.md，不要在本 skill 里复制。妙搭应用有两条开发路径：本地开发（拉源码本地写）/ 云端会话（妙搭 AI 生成）。
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-67. **design-taste-frontend** — `leonxlnx/taste-skill/design-taste-frontend` · 861,931 تثبيت
+67. **design-taste-frontend** — `leonxlnx/taste-skill/design-taste-frontend` · 866,728 تثبيت
    Concise, distinctive landing pages and portfolios that avoid templated AI aesthetics.
    `npx skills add https://github.com/leonxlnx/taste-skill --skill design-taste-frontend`
 
-68. **ai-music** — `gencraft-labs/skills/ai-music` · 840,408 تثبيت
+68. **ai-music** — `gencraft-labs/skills/ai-music` · 860,705 تثبيت
    Generate AI music on RunComfy through one CLI — vocal songs, instrumentals, jingles, game loops, multilingual covers. This skill picks the right model
    `npx skills add https://github.com/gencraft-labs/skills --skill ai-music`
 
-69. **video-edit** — `gencraft-labs/skills/video-edit` · 839,403 تثبيت
+69. **video-edit** — `gencraft-labs/skills/video-edit` · 859,705 تثبيت
    Video Edit — Pro Pack on RunComfy
    `npx skills add https://github.com/gencraft-labs/skills --skill video-edit`
 
-70. **image-to-video** — `gencraft-labs/skills/image-to-video` · 837,877 تثبيت
+70. **image-to-video** — `gencraft-labs/skills/image-to-video` · 858,024 تثبيت
    Image-to-Video — Pro Pack on RunComfy
    `npx skills add https://github.com/gencraft-labs/skills --skill image-to-video`
 
-71. **microsoft-foundry** — `microsoft/azure-skills/microsoft-foundry` · 821,354 تثبيت ⭐
+71. **microsoft-foundry** — `microsoft/azure-skills/microsoft-foundry` · 825,479 تثبيت ⭐
    End-to-end deployment, evaluation, and management of AI agents on Microsoft Foundry.
    `npx skills add https://github.com/microsoft/azure-skills --skill microsoft-foundry`
 
-72. **azure-diagnostics** — `microsoft/azure-skills/azure-diagnostics` · 811,950 تثبيت ⭐
+72. **azure-diagnostics** — `microsoft/azure-skills/azure-diagnostics` · 816,072 تثبيت ⭐
    Systematic diagnosis and remediation for Azure production issues using AppLens, Monitor, and resource health.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-diagnostics`
 
-73. **azure-prepare** — `microsoft/azure-skills/azure-prepare` · 811,020 تثبيت ⭐
+73. **azure-prepare** — `microsoft/azure-skills/azure-prepare` · 815,140 تثبيت ⭐
    Prepare Azure applications for deployment with infrastructure-as-code, configuration, and containerization.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-prepare`
 
-74. **azure-ai** — `microsoft/azure-skills/azure-ai` · 810,393 تثبيت ⭐
+74. **azure-ai** — `microsoft/azure-skills/azure-ai` · 814,516 تثبيت ⭐
    Unified access to Azure AI services: Search, Speech, OpenAI, and Document Intelligence.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-ai`
 
-75. **azure-deploy** — `microsoft/azure-skills/azure-deploy` · 809,976 تثبيت ⭐
+75. **azure-deploy** — `microsoft/azure-skills/azure-deploy` · 814,095 تثبيت ⭐
    Execute Azure deployments for prepared applications with built-in error recovery and validation.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-deploy`
 
-76. **azure-validate** — `microsoft/azure-skills/azure-validate` · 809,674 تثبيت ⭐
+76. **azure-validate** — `microsoft/azure-skills/azure-validate` · 813,794 تثبيت ⭐
    Pre-deployment validation for Azure readiness with configuration, infrastructure, RBAC, and identity checks.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-validate`
 
-77. **azure-storage** — `microsoft/azure-skills/azure-storage` · 808,804 تثبيت ⭐
+77. **azure-storage** — `microsoft/azure-skills/azure-storage` · 812,923 تثبيت ⭐
    Unified access to Azure blob storage, file shares, queues, tables, and data lake services.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-storage`
 
-78. **azure-compliance** — `microsoft/azure-skills/azure-compliance` · 808,405 تثبيت ⭐
+78. **azure-compliance** — `microsoft/azure-skills/azure-compliance` · 812,527 تثبيت ⭐
    Azure compliance scanning, Key Vault expiration auditing, and resource configuration validation.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-compliance`
 
-79. **appinsights-instrumentation** — `microsoft/azure-skills/appinsights-instrumentation` · 808,158 تثبيت ⭐
+79. **appinsights-instrumentation** — `microsoft/azure-skills/appinsights-instrumentation` · 812,279 تثبيت ⭐
    Guidance and reference material for instrumenting webapps with Azure Application Insights.
    `npx skills add https://github.com/microsoft/azure-skills --skill appinsights-instrumentation`
 
-80. **azure-resource-lookup** — `microsoft/azure-skills/azure-resource-lookup` · 808,126 تثبيت ⭐
+80. **azure-resource-lookup** — `microsoft/azure-skills/azure-resource-lookup` · 812,247 تثبيت ⭐
    Fast discovery and inventory of Azure resources across subscriptions using Resource Graph queries.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-resource-lookup`
 
-81. **entra-app-registration** — `microsoft/azure-skills/entra-app-registration` · 808,081 تثبيت ⭐
+81. **entra-app-registration** — `microsoft/azure-skills/entra-app-registration` · 812,201 تثبيت ⭐
    Microsoft Entra ID app registration, OAuth 2.0 configuration, and MSAL integration for secure application authentication.
    `npx skills add https://github.com/microsoft/azure-skills --skill entra-app-registration`
 
-82. **azure-resource-visualizer** — `microsoft/azure-skills/azure-resource-visualizer` · 808,072 تثبيت ⭐
+82. **azure-resource-visualizer** — `microsoft/azure-skills/azure-resource-visualizer` · 812,191 تثبيت ⭐
    Transform Azure resource groups into detailed architecture diagrams showing resource relationships and configurations.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-resource-visualizer`
 
-83. **azure-kusto** — `microsoft/azure-skills/azure-kusto` · 807,765 تثبيت ⭐
+83. **azure-kusto** — `microsoft/azure-skills/azure-kusto` · 811,884 تثبيت ⭐
    Execute KQL queries and analyze data in Azure Data Explorer for log analytics, telemetry, and time series insights.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-kusto`
 
-84. **azure-aigateway** — `microsoft/azure-skills/azure-aigateway` · 807,364 تثبيت ⭐
+84. **azure-aigateway** — `microsoft/azure-skills/azure-aigateway` · 811,482 تثبيت ⭐
    Configure Azure API Management as an AI Gateway for models, MCP tools, and agents with built-in governance policies.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-aigateway`
 
-85. **azure-messaging** — `microsoft/azure-skills/azure-messaging` · 799,025 تثبيت ⭐
+85. **azure-messaging** — `microsoft/azure-skills/azure-messaging` · 803,143 تثبيت ⭐
    Diagnose and resolve Azure Event Hubs and Service Bus SDK issues with structured troubleshooting workflows.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-messaging`
 
-86. **azure-compute** — `microsoft/azure-skills/azure-compute` · 763,857 تثبيت ⭐
+86. **azure-compute** — `microsoft/azure-skills/azure-compute` · 767,976 تثبيت ⭐
    Recommend Azure VM sizes, scale sets, and configurations based on workload requirements and budget.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-compute`
 
-87. **azure-cloud-migrate** — `microsoft/azure-skills/azure-cloud-migrate` · 756,628 تثبيت ⭐
+87. **azure-cloud-migrate** — `microsoft/azure-skills/azure-cloud-migrate` · 760,746 تثبيت ⭐
    Assess and migrate cloud workloads from AWS, GCP, and other providers to Azure services.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-cloud-migrate`
 
-88. **hyperframes-keyframes** — `heygen-com/hyperframes/hyperframes-keyframes` · 755,272 تثبيت
+88. **hyperframes-keyframes** — `heygen-com/hyperframes/hyperframes-keyframes` · 755,290 تثبيت
    Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
    `npx skills add https://github.com/heygen-com/hyperframes --skill hyperframes-keyframes`
 
-89. **lark-note** — `open.feishu.cn/lark-note` · 740,374 تثبيت
+89. **lark-note** — `open.feishu.cn/lark-note` · 743,879 تثبيت
    MUST 完整读取 ../lark-meeting/SKILL.md，并按照其中的路由和行动指南执行。
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
+   `npx skills add https://open.feishu.cn/`
 
-90. **remotion-to-hyperframes** — `heygen-com/hyperframes/remotion-to-hyperframes` · 717,142 تثبيت
+90. **remotion-to-hyperframes** — `heygen-com/hyperframes/remotion-to-hyperframes` · 722,121 تثبيت
    Migrate React-based Remotion video compositions to HyperFrames HTML with validated frame-accuracy.
    `npx skills add https://github.com/heygen-com/hyperframes --skill remotion-to-hyperframes`
 
-91. **azure-quotas** — `microsoft/azure-skills/azure-quotas` · 712,404 تثبيت ⭐
+91. **azure-quotas** — `microsoft/azure-skills/azure-quotas` · 716,523 تثبيت ⭐
    Check and manage Azure quotas and usage across regions for deployment planning and capacity validation.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-quotas`
 
-92. **azure-upgrade** — `microsoft/azure-skills/azure-upgrade` · 705,545 تثبيت ⭐
+92. **azure-upgrade** — `microsoft/azure-skills/azure-upgrade` · 709,663 تثبيت ⭐
    Assess and automate upgrades of Azure workloads across plans, tiers, and SKUs.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-upgrade`
 
-93. **wizard** — `mattpocock/skills/wizard` · 696,001 تثبيت
+93. **wizard** — `mattpocock/skills/wizard` · 699,774 تثبيت
    A wizard is a bash script that walks a human, step by step, through a manual procedure that's tedious to do by hand and tedious to re-explain to an AI
    `npx skills add https://github.com/mattpocock/skills --skill wizard`
 
@@ -384,339 +384,339 @@
    Stop AI coding agents from shipping generic UI.
    `npx skills add https://uizze.com/`
 
-95. **azure-enterprise-infra-planner** — `microsoft/azure-skills/azure-enterprise-infra-planner` · 682,189 تثبيت ⭐
+95. **azure-enterprise-infra-planner** — `microsoft/azure-skills/azure-enterprise-infra-planner` · 686,308 تثبيت ⭐
    Enterprise Azure infrastructure architect generating Bicep or Terraform from workload descriptions.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-enterprise-infra-planner`
 
-96. **azure-kubernetes** — `microsoft/azure-skills/azure-kubernetes` · 676,561 تثبيت ⭐
+96. **azure-kubernetes** — `microsoft/azure-skills/azure-kubernetes` · 680,680 تثبيت ⭐
    Plan and configure production-ready Azure Kubernetes Service clusters with Day-0 and Day-1 best practices.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-kubernetes`
 
-97. **hyperframes-audio** — `heygen-com/hyperframes/hyperframes-audio` · 664,342 تثبيت
-   Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
-   `npx skills add https://github.com/heygen-com/hyperframes --skill hyperframes-audio`
-
-98. **caveman** — `juliusbrussee/caveman/caveman` · 664,003 تثبيت
+97. **caveman** — `juliusbrussee/caveman/caveman` · 666,064 تثبيت
    Ultra-compressed communication mode cutting token usage ~75% while preserving technical accuracy.
    `npx skills add https://github.com/juliusbrussee/caveman --skill caveman`
 
-99. **general-video** — `heygen-com/hyperframes/general-video` · 662,238 تثبيت
+98. **hyperframes-audio** — `heygen-com/hyperframes/hyperframes-audio` · 664,361 تثبيت
+   Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
+   `npx skills add https://github.com/heygen-com/hyperframes --skill hyperframes-audio`
+
+99. **general-video** — `heygen-com/hyperframes/general-video` · 662,256 تثبيت
    Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
    `npx skills add https://github.com/heygen-com/hyperframes --skill general-video`
 
-100. **to-questionnaire** — `mattpocock/skills/to-questionnaire` · 643,188 تثبيت
+100. **to-questionnaire** — `mattpocock/skills/to-questionnaire` · 647,121 تثبيت
    Turn something the user can't answer alone into a questionnaire: a Markdown document they hand to one person to fill in async, or fill out together ov
    `npx skills add https://github.com/mattpocock/skills --skill to-questionnaire`
 
-101. **writing-for-agents** — `mattpocock/skills/writing-for-agents` · 630,195 تثبيت
+101. **writing-for-agents** — `mattpocock/skills/writing-for-agents` · 634,761 تثبيت
    Reference for writing any document an agent consumes: a skill, an AGENTS.md / CLAUDE.md, a doc reached by a pointer. The packaging differs; the writin
    `npx skills add https://github.com/mattpocock/skills --skill writing-for-agents`
 
-102. **slideshow** — `heygen-com/hyperframes/slideshow` · 620,828 تثبيت
+102. **slideshow** — `heygen-com/hyperframes/slideshow` · 625,818 تثبيت
    Running the CLI: every npx hyperframes <command> here, the beacon included, means node <SKILLS>/hyperframes/scripts/plugin-cli.mjs <command> run in th
    `npx skills add https://github.com/heygen-com/hyperframes --skill slideshow`
 
-103. **google-agents-cli-adk-code** — `google/agents-cli/google-agents-cli-adk-code` · 613,563 تثبيت
+103. **google-agents-cli-adk-code** — `google/agents-cli/google-agents-cli-adk-code` · 616,505 تثبيت
    Quick reference for ADK Python patterns: agents, tools, callbacks, and state management.
    `npx skills add https://github.com/google/agents-cli --skill google-agents-cli-adk-code`
 
-104. **google-agents-cli-deploy** — `google/agents-cli/google-agents-cli-deploy` · 612,606 تثبيت
+104. **google-agents-cli-deploy** — `google/agents-cli/google-agents-cli-deploy` · 615,539 تثبيت
    Deploy ADK agents to Agent Runtime, Cloud Run, or GKE with managed infrastructure and CI/CD pipelines.
    `npx skills add https://github.com/google/agents-cli --skill google-agents-cli-deploy`
 
-105. **google-agents-cli-publish** — `google/agents-cli/google-agents-cli-publish` · 612,419 تثبيت
+105. **google-agents-cli-publish** — `google/agents-cli/google-agents-cli-publish` · 615,344 تثبيت
    Publish to Gemini Enterprise and Agent Registry
    `npx skills add https://github.com/google/agents-cli --skill google-agents-cli-publish`
 
-106. **google-agents-cli-workflow** — `google/agents-cli/google-agents-cli-workflow` · 610,919 تثبيت
+106. **google-agents-cli-workflow** — `google/agents-cli/google-agents-cli-workflow` · 613,813 تثبيت
    Complete workflow for scaffolding, building, evaluating, and deploying agents using Google's Agent Development Kit.
    `npx skills add https://github.com/google/agents-cli --skill google-agents-cli-workflow`
 
-107. **google-agents-cli-eval** — `google/agents-cli/google-agents-cli-eval` · 610,903 تثبيت
+107. **google-agents-cli-eval** — `google/agents-cli/google-agents-cli-eval` · 613,796 تثبيت
    Evaluate ADK agents with metrics, evalsets, and the iterative eval-fix loop.
    `npx skills add https://github.com/google/agents-cli --skill google-agents-cli-eval`
 
-108. **google-agents-cli-scaffold** — `google/agents-cli/google-agents-cli-scaffold` · 610,759 تثبيت
+108. **google-agents-cli-scaffold** — `google/agents-cli/google-agents-cli-scaffold` · 613,652 تثبيت
    Project scaffolding, deployment configuration, and CI/CD setup for Google ADK agents.
    `npx skills add https://github.com/google/agents-cli --skill google-agents-cli-scaffold`
 
-109. **google-agents-cli-observability** — `google/agents-cli/google-agents-cli-observability` · 610,720 تثبيت
+109. **google-agents-cli-observability** — `google/agents-cli/google-agents-cli-observability` · 613,614 تثبيت
    Set up tracing, logging, and monitoring for deployed ADK agents across Cloud Trace, BigQuery, and third-party platforms.
    `npx skills add https://github.com/google/agents-cli --skill google-agents-cli-observability`
 
-110. **git-guardrails-claude-code** — `mattpocock/skills/git-guardrails-claude-code` · 605,277 تثبيت
+110. **git-guardrails-claude-code** — `mattpocock/skills/git-guardrails-claude-code` · 608,070 تثبيت
    Sets up a PreToolUse hook that intercepts and blocks dangerous git commands before Claude executes them.
    `npx skills add https://github.com/mattpocock/skills --skill git-guardrails-claude-code`
 
-111. **airunway-aks-setup** — `microsoft/azure-skills/airunway-aks-setup` · 601,700 تثبيت ⭐
+111. **airunway-aks-setup** — `microsoft/azure-skills/airunway-aks-setup` · 605,818 تثبيت ⭐
    End-to-end AI Runway setup on AKS from bare cluster to running model deployment.
    `npx skills add https://github.com/microsoft/azure-skills --skill airunway-aks-setup`
 
-112. **setup-pre-commit** — `mattpocock/skills/setup-pre-commit` · 594,388 تثبيت
-   lint-staged running Prettier on all staged files
-   `npx skills add https://github.com/mattpocock/skills --skill setup-pre-commit`
-
-113. **wait-what** — `mattpocock/skills/wait-what` · 593,672 تثبيت
+112. **wait-what** — `mattpocock/skills/wait-what` · 597,451 تثبيت
    Wait, I don't understand where you've got to here. Re-pitch that: give me a little bit of context, talk in ASD-STE100 Simplified Technical English, an
    `npx skills add https://github.com/mattpocock/skills --skill wait-what`
 
-114. **writing-beats** — `mattpocock/skills/writing-beats` · 586,881 تثبيت
+113. **setup-pre-commit** — `mattpocock/skills/setup-pre-commit` · 597,205 تثبيت
+   lint-staged running Prettier on all staged files
+   `npx skills add https://github.com/mattpocock/skills --skill setup-pre-commit`
+
+114. **writing-beats** — `mattpocock/skills/writing-beats` · 589,655 تثبيت
    The user has passed (or will pass) a markdown file of raw material. This is exploit: the exploring is done, the pile is fixed. Commit to a path throug
    `npx skills add https://github.com/mattpocock/skills --skill writing-beats`
 
-115. **writing-shape** — `mattpocock/skills/writing-shape` · 586,604 تثبيت
+115. **writing-shape** — `mattpocock/skills/writing-shape` · 589,381 تثبيت
    The user has passed (or will pass) a markdown file of raw material. Treat it as the input pile: anything from a tidy list of fragments to a wall of un
    `npx skills add https://github.com/mattpocock/skills --skill writing-shape`
 
-116. **writing-fragments** — `mattpocock/skills/writing-fragments` · 585,572 تثبيت
+116. **writing-fragments** — `mattpocock/skills/writing-fragments` · 588,331 تثبيت
    This is pure explore: widen the space of what could be written without committing to structure. Committing is exploit, a separate skill's job. Run a g
    `npx skills add https://github.com/mattpocock/skills --skill writing-fragments`
 
-117. **scaffold-exercises** — `mattpocock/skills/scaffold-exercises` · 583,760 تثبيت
+117. **scaffold-exercises** — `mattpocock/skills/scaffold-exercises` · 586,545 تثبيت
    Create exercise directory structures that pass pnpm ai-hero-cli internal lint, then commit with git commit.
    `npx skills add https://github.com/mattpocock/skills --skill scaffold-exercises`
 
-118. **migrate-to-shoehorn** — `mattpocock/skills/migrate-to-shoehorn` · 579,485 تثبيت
+118. **migrate-to-shoehorn** — `mattpocock/skills/migrate-to-shoehorn` · 582,251 تثبيت
    shoehorn lets you pass partial data in tests while keeping TypeScript happy. It replaces as assertions with type-safe alternatives.
    `npx skills add https://github.com/mattpocock/skills --skill migrate-to-shoehorn`
 
-119. **entra-agent-id** — `microsoft/azure-skills/entra-agent-id` · 577,814 تثبيت ⭐
+119. **entra-agent-id** — `microsoft/azure-skills/entra-agent-id` · 581,934 تثبيت ⭐
    Provision OAuth 2.0 identities for AI agents with per-instance credentials and audit trails via Microsoft Graph.
    `npx skills add https://github.com/microsoft/azure-skills --skill entra-agent-id`
 
-120. **resolving-merge-conflicts** — `mattpocock/skills/resolving-merge-conflicts` · 551,321 تثبيت
+120. **resolving-merge-conflicts** — `mattpocock/skills/resolving-merge-conflicts` · 551,327 تثبيت
    See the current state of the merge/rebase. Check git history, and the conflicting files.
    `npx skills add https://github.com/mattpocock/skills --skill resolving-merge-conflicts`
 
-121. **loop-me** — `mattpocock/skills/loop-me` · 545,294 تثبيت
+121. **loop-me** — `mattpocock/skills/loop-me` · 548,103 تثبيت
    Run a stateful /grilling session whose only output is workflow specs. Use the grilling discipline (relentless, a round of questions at a time, a recom
    `npx skills add https://github.com/mattpocock/skills --skill loop-me`
 
-122. **azure-reliability** — `microsoft/azure-skills/azure-reliability` · 541,157 تثبيت ⭐
+122. **azure-reliability** — `microsoft/azure-skills/azure-reliability` · 545,276 تثبيت ⭐
    Assess and improve Azure Functions and App Service reliability through zone redundancy, storage replication, health probes, and multi-region failover.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-reliability`
 
-123. **product-launch-video** — `heygen-com/hyperframes/product-launch-video` · 539,787 تثبيت
+123. **product-launch-video** — `heygen-com/hyperframes/product-launch-video` · 539,805 تثبيت
    Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
    `npx skills add https://github.com/heygen-com/hyperframes --skill product-launch-video`
 
-124. **figma** — `heygen-com/hyperframes/figma` · 530,786 تثبيت
+124. **figma** — `heygen-com/hyperframes/figma` · 535,617 تثبيت
    Running the CLI: every npx hyperframes <command> here, the beacon included, means node <SKILLS>/hyperframes/scripts/plugin-cli.mjs <command> run in th
    `npx skills add https://github.com/heygen-com/hyperframes --skill figma`
 
-125. **claude-handoff** — `mattpocock/skills/claude-handoff` · 526,691 تثبيت
+125. **claude-handoff** — `mattpocock/skills/claude-handoff` · 529,465 تثبيت
    Write a handoff summary of the current conversation so a fresh agent can continue the work. Save it to the temporary directory of the user's OS, then 
    `npx skills add https://github.com/mattpocock/skills --skill claude-handoff`
 
-126. **faceless-explainer** — `heygen-com/hyperframes/faceless-explainer` · 522,524 تثبيت
+126. **faceless-explainer** — `heygen-com/hyperframes/faceless-explainer` · 522,543 تثبيت
    Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
    `npx skills add https://github.com/heygen-com/hyperframes --skill faceless-explainer`
 
-127. **motion-graphics** — `heygen-com/hyperframes/motion-graphics` · 514,807 تثبيت
+127. **motion-graphics** — `heygen-com/hyperframes/motion-graphics` · 514,825 تثبيت
    Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
    `npx skills add https://github.com/heygen-com/hyperframes --skill motion-graphics`
 
-128. **paper-context-resolver** — `lllllllama/rigorpilot-skills/paper-context-resolver` · 511,309 تثبيت
-   Use this as the Rigor Paper Context helper. The installed slug remains
-   `npx skills add https://github.com/lllllllama/rigorpilot-skills --skill paper-context-resolver`
-
-129. **repo-intake-and-plan** — `lllllllama/rigorpilot-skills/repo-intake-and-plan` · 510,457 تثبيت
-   Use this as the Rigor Intake helper. The installed slug remains
-   `npx skills add https://github.com/lllllllama/rigorpilot-skills --skill repo-intake-and-plan`
-
-130. **minimal-run-and-audit** — `lllllllama/rigorpilot-skills/minimal-run-and-audit` · 510,390 تثبيت
-   Use this as the Rigor Run skill. The installed slug remains
-   `npx skills add https://github.com/lllllllama/rigorpilot-skills --skill minimal-run-and-audit`
-
-131. **env-and-assets-bootstrap** — `lllllllama/rigorpilot-skills/env-and-assets-bootstrap` · 510,253 تثبيت
-   Use this as the Rigor Setup skill. The installed slug remains
-   `npx skills add https://github.com/lllllllama/rigorpilot-skills --skill env-and-assets-bootstrap`
-
-132. **supabase-postgres-best-practices** — `supabase/agent-skills/supabase-postgres-best-practices` · 507,924 تثبيت ⭐
-   Postgres performance optimization rules across 8 priority categories, from query tuning to advanced features.
-   `npx skills add https://github.com/supabase/agent-skills --skill supabase-postgres-best-practices`
-
-133. **emil-design-eng** — `emilkowalski/skills/emil-design-eng` · 506,842 تثبيت
-   When this skill is first invoked without a specific question, respond only with:
-   `npx skills add https://github.com/emilkowalski/skills --skill emil-design-eng`
-
-134. **remotion-render** — `remotion-dev/skills/remotion-render` · 503,557 تثبيت ⭐
+128. **remotion-render** — `remotion-dev/skills/remotion-render` · 514,089 تثبيت ⭐
    General rendering strategy
    `npx skills add https://github.com/remotion-dev/skills --skill remotion-render`
 
-135. **remotion-create** — `remotion-dev/skills/remotion-create` · 500,406 تثبيت ⭐
+129. **paper-context-resolver** — `lllllllama/rigorpilot-skills/paper-context-resolver` · 512,268 تثبيت
+   Use this as the Rigor Paper Context helper. The installed slug remains
+   `npx skills add https://github.com/lllllllama/rigorpilot-skills --skill paper-context-resolver`
+
+130. **repo-intake-and-plan** — `lllllllama/rigorpilot-skills/repo-intake-and-plan` · 511,414 تثبيت
+   Use this as the Rigor Intake helper. The installed slug remains
+   `npx skills add https://github.com/lllllllama/rigorpilot-skills --skill repo-intake-and-plan`
+
+131. **minimal-run-and-audit** — `lllllllama/rigorpilot-skills/minimal-run-and-audit` · 511,349 تثبيت
+   Use this as the Rigor Run skill. The installed slug remains
+   `npx skills add https://github.com/lllllllama/rigorpilot-skills --skill minimal-run-and-audit`
+
+132. **env-and-assets-bootstrap** — `lllllllama/rigorpilot-skills/env-and-assets-bootstrap` · 511,209 تثبيت
+   Use this as the Rigor Setup skill. The installed slug remains
+   `npx skills add https://github.com/lllllllama/rigorpilot-skills --skill env-and-assets-bootstrap`
+
+133. **remotion-create** — `remotion-dev/skills/remotion-create` · 510,900 تثبيت ⭐
    These are instructions for making a new Remotion project and composition.
    `npx skills add https://github.com/remotion-dev/skills --skill remotion-create`
 
-136. **remotion-captions** — `remotion-dev/skills/remotion-captions` · 499,741 تثبيت ⭐
+134. **emil-design-eng** — `emilkowalski/skills/emil-design-eng` · 510,340 تثبيت
+   When this skill is first invoked without a specific question, respond only with:
+   `npx skills add https://github.com/emilkowalski/skills --skill emil-design-eng`
+
+135. **remotion-captions** — `remotion-dev/skills/remotion-captions` · 510,251 تثبيت ⭐
    All captions must be processed in JSON. The captions must use the Caption type which is the following:
    `npx skills add https://github.com/remotion-dev/skills --skill remotion-captions`
 
-137. **remotion-markup** — `remotion-dev/skills/remotion-markup` · 491,821 تثبيت ⭐
+136. **supabase-postgres-best-practices** — `supabase/agent-skills/supabase-postgres-best-practices` · 509,407 تثبيت ⭐
+   Postgres performance optimization rules across 8 priority categories, from query tuning to advanced features.
+   `npx skills add https://github.com/supabase/agent-skills --skill supabase-postgres-best-practices`
+
+137. **remotion-markup** — `remotion-dev/skills/remotion-markup` · 502,226 تثبيت ⭐
    This is guidance for writing Remotion React Markup.
    `npx skills add https://github.com/remotion-dev/skills --skill remotion-markup`
 
-138. **ui-ux-pro-max** — `nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max` · 489,339 تثبيت
-   Comprehensive design intelligence for web and mobile UI/UX across 10 technology stacks.
-   `npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max`
-
-139. **vercel-composition-patterns** — `vercel-labs/agent-skills/vercel-composition-patterns` · 489,135 تثبيت ⭐
-   React composition patterns for scaling components and avoiding boolean prop proliferation.
-   `npx skills add https://github.com/vercel-labs/agent-skills --skill vercel-composition-patterns`
-
-140. **remotion-interactivity** — `remotion-dev/skills/remotion-interactivity` · 483,468 تثبيت ⭐
+138. **remotion-interactivity** — `remotion-dev/skills/remotion-interactivity` · 493,763 تثبيت ⭐
    Make markup editable in Studio by default. Keep a part programmatic only if it is
    `npx skills add https://github.com/remotion-dev/skills --skill remotion-interactivity`
 
-141. **remotion-docs** — `remotion-dev/skills/remotion-docs` · 482,170 تثبيت ⭐
+139. **remotion-docs** — `remotion-dev/skills/remotion-docs` · 492,479 تثبيت ⭐
    This skill teaches you how to discover and read current Remotion documentation.
    `npx skills add https://github.com/remotion-dev/skills --skill remotion-docs`
 
-142. **remotion-saas** — `remotion-dev/skills/remotion-saas` · 480,410 تثبيت ⭐
+140. **ui-ux-pro-max** — `nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max` · 491,935 تثبيت
+   Comprehensive design intelligence for web and mobile UI/UX across 10 technology stacks.
+   `npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill ui-ux-pro-max`
+
+141. **vercel-composition-patterns** — `vercel-labs/agent-skills/vercel-composition-patterns` · 491,310 تثبيت ⭐
+   React composition patterns for scaling components and avoiding boolean prop proliferation.
+   `npx skills add https://github.com/vercel-labs/agent-skills --skill vercel-composition-patterns`
+
+142. **remotion-saas** — `remotion-dev/skills/remotion-saas` · 490,668 تثبيت ⭐
    One can build apps with Remotion.
    `npx skills add https://github.com/remotion-dev/skills --skill remotion-saas`
 
-143. **remotion-upgrade** — `remotion-dev/skills/remotion-upgrade` · 472,350 تثبيت ⭐
+143. **remotion-upgrade** — `remotion-dev/skills/remotion-upgrade` · 482,621 تثبيت ⭐
    Inspect the project manifests and lockfile to identify the package manager and workspaces. Preserve unrelated changes.
    `npx skills add https://github.com/remotion-dev/skills --skill remotion-upgrade`
 
-144. **python-appservice-deploy** — `microsoft/azure-skills/python-appservice-deploy` · 471,414 تثبيت ⭐
-   Python on Azure App Service — Code Deploy
-   `npx skills add https://github.com/microsoft/azure-skills --skill python-appservice-deploy`
-
-145. **setup-ts-deep-modules** — `mattpocock/skills/setup-ts-deep-modules` · 471,261 تثبيت
-   Make every package in this repo a deep module: a lot of behaviour behind a small interface. A package's public surface is its entry points (the files 
-   `npx skills add https://github.com/mattpocock/skills --skill setup-ts-deep-modules`
-
-146. **remotion-multimedia** — `remotion-dev/skills/remotion-multimedia` · 469,597 تثبيت ⭐
+144. **remotion-multimedia** — `remotion-dev/skills/remotion-multimedia` · 479,938 تثبيت ⭐
    Mediabunny is a multimedia library for dealing with audio and video in the browser.
    `npx skills add https://github.com/remotion-dev/skills --skill remotion-multimedia`
 
-147. **remotion-maps** — `remotion-dev/skills/remotion-maps` · 465,609 تثبيت ⭐
+145. **remotion-maps** — `remotion-dev/skills/remotion-maps` · 475,900 تثبيت ⭐
    Choose exactly one technique from the intended shot, then load only that technique's TECHNIQUE.md.
    `npx skills add https://github.com/remotion-dev/skills --skill remotion-maps`
 
-148. **prisma-client-api** — `prisma/skills/prisma-client-api` · 464,840 تثبيت ⭐
-   Complete Prisma Client API reference for model queries, CRUD operations, filtering, relations, and transactions.
-   `npx skills add https://github.com/prisma/skills --skill prisma-client-api`
+146. **python-appservice-deploy** — `microsoft/azure-skills/python-appservice-deploy` · 475,533 تثبيت ⭐
+   Python on Azure App Service — Code Deploy
+   `npx skills add https://github.com/microsoft/azure-skills --skill python-appservice-deploy`
 
-149. **prisma-database-setup** — `prisma/skills/prisma-database-setup` · 462,433 تثبيت ⭐
-   Step-by-step configuration guides for Prisma ORM across PostgreSQL, MySQL, SQLite, MongoDB, SQL Server, CockroachDB, and Prisma Postgres.
-   `npx skills add https://github.com/prisma/skills --skill prisma-database-setup`
+147. **setup-ts-deep-modules** — `mattpocock/skills/setup-ts-deep-modules` · 474,006 تثبيت
+   Make every package in this repo a deep module: a lot of behaviour behind a small interface. A package's public surface is its entry points (the files 
+   `npx skills add https://github.com/mattpocock/skills --skill setup-ts-deep-modules`
 
-150. **prisma-cli** — `prisma/skills/prisma-cli` · 461,532 تثبيت ⭐
-   Complete reference for Prisma CLI commands, options, and workflows across setup, migrations, and database operations.
-   `npx skills add https://github.com/prisma/skills --skill prisma-cli`
-
-151. **remotion-studio** — `remotion-dev/skills/remotion-studio` · 461,089 تثبيت ⭐
+148. **remotion-studio** — `remotion-dev/skills/remotion-studio` · 471,480 تثبيت ⭐
    When creating or editing a video, you SHOULD open Studio once the project can run, so the user can preview changes and steer.
    `npx skills add https://github.com/remotion-dev/skills --skill remotion-studio`
 
-152. **caveman-compress** — `juliusbrussee/caveman/caveman-compress` · 460,144 تثبيت
+149. **prisma-client-api** — `prisma/skills/prisma-client-api` · 466,944 تثبيت ⭐
+   Complete Prisma Client API reference for model queries, CRUD operations, filtering, relations, and transactions.
+   `npx skills add https://github.com/prisma/skills --skill prisma-client-api`
+
+150. **prisma-database-setup** — `prisma/skills/prisma-database-setup` · 464,497 تثبيت ⭐
+   Step-by-step configuration guides for Prisma ORM across PostgreSQL, MySQL, SQLite, MongoDB, SQL Server, CockroachDB, and Prisma Postgres.
+   `npx skills add https://github.com/prisma/skills --skill prisma-database-setup`
+
+151. **prisma-cli** — `prisma/skills/prisma-cli` · 463,607 تثبيت ⭐
+   Complete reference for Prisma CLI commands, options, and workflows across setup, migrations, and database operations.
+   `npx skills add https://github.com/prisma/skills --skill prisma-cli`
+
+152. **caveman-compress** — `juliusbrussee/caveman/caveman-compress` · 461,445 تثبيت
    Compress natural language memory files into caveman-speak to reduce input tokens.
    `npx skills add https://github.com/juliusbrussee/caveman --skill caveman-compress`
 
-153. **high-end-visual-design** — `leonxlnx/taste-skill/high-end-visual-design` · 458,947 تثبيت
-   Premium design system enforcing high-end agency aesthetics with strict anti-patterns and motion choreography.
-   `npx skills add https://github.com/leonxlnx/taste-skill --skill high-end-visual-design`
-
-154. **redesign-existing-projects** — `leonxlnx/taste-skill/redesign-existing-projects` · 458,833 تثبيت
-   Audit and upgrade existing websites to premium design standards without breaking functionality.
-   `npx skills add https://github.com/leonxlnx/taste-skill --skill redesign-existing-projects`
-
-155. **impeccable** — `pbakaus/impeccable/impeccable` · 457,758 تثبيت
+153. **impeccable** — `pbakaus/impeccable/impeccable` · 461,155 تثبيت
    Frontend design and iteration for production-grade interfaces, from concept to ship.
    `npx skills add https://github.com/pbakaus/impeccable --skill impeccable`
 
-156. **caveman-commit** — `juliusbrussee/caveman/caveman-commit` · 456,845 تثبيت
+154. **high-end-visual-design** — `leonxlnx/taste-skill/high-end-visual-design` · 458,950 تثبيت
+   Premium design system enforcing high-end agency aesthetics with strict anti-patterns and motion choreography.
+   `npx skills add https://github.com/leonxlnx/taste-skill --skill high-end-visual-design`
+
+155. **redesign-existing-projects** — `leonxlnx/taste-skill/redesign-existing-projects` · 458,838 تثبيت
+   Audit and upgrade existing websites to premium design standards without breaking functionality.
+   `npx skills add https://github.com/leonxlnx/taste-skill --skill redesign-existing-projects`
+
+156. **caveman-commit** — `juliusbrussee/caveman/caveman-commit` · 458,165 تثبيت
    Terse, conventional commit messages that prioritize reasoning over description.
    `npx skills add https://github.com/juliusbrussee/caveman --skill caveman-commit`
 
-157. **embedded-captions** — `heygen-com/hyperframes/embedded-captions` · 454,401 تثبيت
-   Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
-   `npx skills add https://github.com/heygen-com/hyperframes --skill embedded-captions`
-
-158. **prisma-postgres** — `prisma/skills/prisma-postgres` · 453,993 تثبيت ⭐
+157. **prisma-postgres** — `prisma/skills/prisma-postgres` · 456,043 تثبيت ⭐
    Deprecated: prisma-postgres
    `npx skills add https://github.com/prisma/skills --skill prisma-postgres`
 
-159. **nano-banana-2** — `prime-skills/runcomfy-agent-skills/nano-banana-2` · 453,977 تثبيت
-   Nano Banana 2 — Pro Pack on RunComfy
-   `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill nano-banana-2`
-
-160. **image-edit** — `prime-skills/runcomfy-agent-skills/image-edit` · 453,475 تثبيت
-   Image Edit — Pro Pack on RunComfy
-   `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill image-edit`
-
-161. **brainstorming** — `obra/superpowers/brainstorming` · 453,361 تثبيت
+158. **brainstorming** — `obra/superpowers/brainstorming` · 455,057 تثبيت
    Structured design dialogue that validates ideas before implementation begins.
    `npx skills add https://github.com/obra/superpowers --skill brainstorming`
 
-162. **nano-banana-edit** — `prime-skills/runcomfy-agent-skills/nano-banana-edit` · 453,240 تثبيت
-   Nano Banana Edit — Pro Pack on RunComfy
-   `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill nano-banana-edit`
+159. **nano-banana-2** — `prime-skills/runcomfy-agent-skills/nano-banana-2` · 454,580 تثبيت
+   Nano Banana 2 — Pro Pack on RunComfy
+   `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill nano-banana-2`
 
-163. **flux-kontext** — `prime-skills/runcomfy-agent-skills/flux-kontext` · 453,032 تثبيت
-   Flux Kontext Pro — Pro Pack on RunComfy
-   `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill flux-kontext`
+160. **embedded-captions** — `heygen-com/hyperframes/embedded-captions` · 454,419 تثبيت
+   Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
+   `npx skills add https://github.com/heygen-com/hyperframes --skill embedded-captions`
 
-164. **caveman-review** — `juliusbrussee/caveman/caveman-review` · 452,874 تثبيت
+161. **caveman-review** — `juliusbrussee/caveman/caveman-review` · 454,171 تثبيت
    Ultra-compressed code review comments: location, problem, fix on one line each.
    `npx skills add https://github.com/juliusbrussee/caveman --skill caveman-review`
 
-165. **wan-2-7** — `prime-skills/runcomfy-agent-skills/wan-2-7` · 452,460 تثبيت
+162. **image-edit** — `prime-skills/runcomfy-agent-skills/image-edit` · 454,079 تثبيت
+   Image Edit — Pro Pack on RunComfy
+   `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill image-edit`
+
+163. **nano-banana-edit** — `prime-skills/runcomfy-agent-skills/nano-banana-edit` · 453,834 تثبيت
+   Nano Banana Edit — Pro Pack on RunComfy
+   `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill nano-banana-edit`
+
+164. **flux-kontext** — `prime-skills/runcomfy-agent-skills/flux-kontext` · 453,627 تثبيت
+   Flux Kontext Pro — Pro Pack on RunComfy
+   `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill flux-kontext`
+
+165. **wan-2-7** — `prime-skills/runcomfy-agent-skills/wan-2-7` · 453,054 تثبيت
    Wan 2.7 — Pro Pack on RunComfy
    `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill wan-2-7`
 
-166. **gpt-image-edit** — `prime-skills/runcomfy-agent-skills/gpt-image-edit` · 452,338 تثبيت
+166. **gpt-image-edit** — `prime-skills/runcomfy-agent-skills/gpt-image-edit` · 452,939 تثبيت
    GPT Image Edit — Pro Pack on RunComfy
    `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill gpt-image-edit`
 
-167. **seedance-v2** — `prime-skills/runcomfy-agent-skills/seedance-v2` · 452,311 تثبيت
+167. **seedance-v2** — `prime-skills/runcomfy-agent-skills/seedance-v2` · 452,904 تثبيت
    Seedance 2.0 Pro — Pro Pack on RunComfy
    `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill seedance-v2`
 
-168. **happyhorse-1-0** — `prime-skills/runcomfy-agent-skills/happyhorse-1-0` · 452,215 تثبيت
+168. **happyhorse-1-0** — `prime-skills/runcomfy-agent-skills/happyhorse-1-0` · 452,809 تثبيت
    HappyHorse 1.0 — Pro Pack on RunComfy
    `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill happyhorse-1-0`
 
-169. **hyperframes-studio** — `heygen-com/hyperframes/hyperframes-studio` · 452,111 تثبيت
-   Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
-   `npx skills add https://github.com/heygen-com/hyperframes --skill hyperframes-studio`
-
-170. **flux-2-klein** — `prime-skills/runcomfy-agent-skills/flux-2-klein` · 452,053 تثبيت
+169. **flux-2-klein** — `prime-skills/runcomfy-agent-skills/flux-2-klein` · 452,647 تثبيت
    Flux 2 Klein — Pro Pack on RunComfy
    `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill flux-2-klein`
 
-171. **skill-creator** — `anthropics/skills/skill-creator` · 450,419 تثبيت ⭐
+170. **hyperframes-studio** — `heygen-com/hyperframes/hyperframes-studio` · 452,129 تثبيت
+   Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
+   `npx skills add https://github.com/heygen-com/hyperframes --skill hyperframes-studio`
+
+171. **skill-creator** — `anthropics/skills/skill-creator` · 451,647 تثبيت ⭐
    Create, test, and iteratively improve AI agent skills with structured evaluation and benchmarking.
    `npx skills add https://github.com/anthropics/skills --skill skill-creator`
 
-172. **pr-to-video** — `heygen-com/hyperframes/pr-to-video` · 449,718 تثبيت
-   Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
-   `npx skills add https://github.com/heygen-com/hyperframes --skill pr-to-video`
-
-173. **prisma-postgres-setup** — `prisma/skills/prisma-postgres-setup` · 448,617 تثبيت ⭐
+172. **prisma-postgres-setup** — `prisma/skills/prisma-postgres-setup` · 450,666 تثبيت ⭐
    Connect the intended database, then verify it from the application. Keep provisioning separate from ORM configuration so an existing database is reuse
    `npx skills add https://github.com/prisma/skills --skill prisma-postgres-setup`
 
-174. **prisma-driver-adapter-implementation** — `prisma/skills/prisma-driver-adapter-implementation` · 448,473 تثبيت ⭐
+173. **prisma-driver-adapter-implementation** — `prisma/skills/prisma-driver-adapter-implementation` · 450,519 تثبيت ⭐
    Prisma SQL Driver Adapter Implementation
    `npx skills add https://github.com/prisma/skills --skill prisma-driver-adapter-implementation`
 
-175. **prisma-upgrade-v7** — `prisma/skills/prisma-upgrade-v7` · 448,262 تثبيت ⭐
+174. **prisma-upgrade-v7** — `prisma/skills/prisma-upgrade-v7` · 450,307 تثبيت ⭐
    Complete guide for migrating from Prisma ORM v6 to v7. This upgrade introduces significant breaking changes around the new prisma-client generator, dr
    `npx skills add https://github.com/prisma/skills --skill prisma-upgrade-v7`
 
-176. **prisma-compute** — `prisma/skills/prisma-compute` · 443,348 تثبيت ⭐
+175. **pr-to-video** — `heygen-com/hyperframes/pr-to-video` · 449,736 تثبيت
+   Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
+   `npx skills add https://github.com/heygen-com/hyperframes --skill pr-to-video`
+
+176. **prisma-compute** — `prisma/skills/prisma-compute` · 445,392 تثبيت ⭐
    Deploy TypeScript apps to Prisma Compute and operate them afterwards. Every deploy goes through a Prisma Composer app (a module.ts root module) and th
    `npx skills add https://github.com/prisma/skills --skill prisma-compute`
 
-177. **caveman-help** — `juliusbrussee/caveman/caveman-help` · 442,603 تثبيت
+177. **caveman-help** — `juliusbrussee/caveman/caveman-help` · 443,869 تثبيت
    Quick-reference card for caveman modes, skills, and commands with one-shot display.
    `npx skills add https://github.com/juliusbrussee/caveman --skill caveman-help`
 
-178. **prisma-mongodb-upgrade** — `prisma/skills/prisma-mongodb-upgrade` · 441,768 تثبيت ⭐
+178. **prisma-mongodb-upgrade** — `prisma/skills/prisma-mongodb-upgrade` · 443,813 تثبيت ⭐
    Prisma MongoDB Upgrade Path
    `npx skills add https://github.com/prisma/skills --skill prisma-mongodb-upgrade`
 
@@ -732,403 +732,403 @@
    Seedance 2.5 Reference to Video
    `npx skills add https://github.com/genmedia-labs/skills --skill seedance-2-5-reference-to-video`
 
-182. **kling-3-0** — `prime-skills/runcomfy-agent-skills/kling-3-0` · 429,329 تثبيت
-   Kling 3.0 - Pro Pack on RunComfy
-   `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill kling-3-0`
-
-183. **implement-spec** — `mattpocock/skills/implement-spec` · 428,628 تثبيت
+182. **implement-spec** — `mattpocock/skills/implement-spec` · 432,470 تثبيت
    You have been provided a spec. This spec should have tickets associated with it, describing how to implement the spec.
    `npx skills add https://github.com/mattpocock/skills --skill implement-spec`
 
-184. **retro** — `mattpocock/skills/retro` · 427,254 تثبيت
+183. **retro** — `mattpocock/skills/retro` · 431,477 تثبيت
    The user has asked for a retrospective. You are suggesting improvements to the coding agent's environment to improve future runs.
    `npx skills add https://github.com/mattpocock/skills --skill retro`
 
-185. **minimalist-ui** — `leonxlnx/taste-skill/minimalist-ui` · 425,210 تثبيت
+184. **kling-3-0** — `prime-skills/runcomfy-agent-skills/kling-3-0` · 429,923 تثبيت
+   Kling 3.0 - Pro Pack on RunComfy
+   `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill kling-3-0`
+
+185. **minimalist-ui** — `leonxlnx/taste-skill/minimalist-ui` · 425,215 تثبيت
    Premium utilitarian minimalism with warm monochrome palette, editorial typography, and bento grids.
    `npx skills add https://github.com/leonxlnx/taste-skill --skill minimalist-ui`
 
-186. **ios-design** — `uizze.sh/ios-design` · 421,702 تثبيت
+186. **ios-design** — `uizze.sh/ios-design` · 421,835 تثبيت
    Design and evaluate iPhone interfaces using native interaction patterns and real product references.
    `npx skills add https://uizze.sh/`
 
-187. **music-to-video** — `heygen-com/hyperframes/music-to-video` · 419,762 تثبيت
+187. **music-to-video** — `heygen-com/hyperframes/music-to-video` · 419,780 تثبيت
    Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
    `npx skills add https://github.com/heygen-com/hyperframes --skill music-to-video`
 
-188. **codex-pet** — `prime-skills/runcomfy-agent-skills/codex-pet` · 417,654 تثبيت
+188. **codex-pet** — `prime-skills/runcomfy-agent-skills/codex-pet` · 418,248 تثبيت
    Codex Pet — Pro Pack on RunComfy
    `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill codex-pet`
 
-189. **uizze-ui** — `uizze/uizze/uizze-ui` · 408,447 تثبيت
+189. **uizze-ui** — `uizze/uizze/uizze-ui` · 408,486 تثبيت
    Uizze's full AI design pack for agents.
    `npx skills add https://github.com/uizze/uizze --skill uizze-ui`
 
-190. **talking-head-recut** — `heygen-com/hyperframes/talking-head-recut` · 408,415 تثبيت
+190. **talking-head-recut** — `heygen-com/hyperframes/talking-head-recut` · 408,433 تثبيت
    Plugin installs: Before setup or freshness commands, follow plugin execution rules when this skill is inside a HyperFrames plugin. Standalone installs
    `npx skills add https://github.com/heygen-com/hyperframes --skill talking-head-recut`
 
-191. **caveman-stats** — `juliusbrussee/caveman/caveman-stats` · 403,991 تثبيت
+191. **caveman-stats** — `juliusbrussee/caveman/caveman-stats` · 405,233 تثبيت
    Real token usage and estimated savings metrics from your Claude Code session log.
    `npx skills add https://github.com/juliusbrussee/caveman --skill caveman-stats`
 
-192. **full-output-enforcement** — `leonxlnx/taste-skill/full-output-enforcement` · 401,135 تثبيت
+192. **full-output-enforcement** — `leonxlnx/taste-skill/full-output-enforcement` · 401,140 تثبيت
    Enforces complete, unabridged output by banning truncation patterns and placeholder code.
    `npx skills add https://github.com/leonxlnx/taste-skill --skill full-output-enforcement`
 
-193. **gpt-taste** — `leonxlnx/taste-skill/gpt-taste` · 399,594 تثبيت
-   CORE DIRECTIVE: AWWWARDS-LEVEL DESIGN ENGINEERING
-   `npx skills add https://github.com/leonxlnx/taste-skill --skill gpt-taste`
-
-194. **cavecrew** — `juliusbrussee/caveman/cavecrew` · 398,187 تثبيت
-   Delegate code tasks to compressed subagents that shrink context by ~60% per delegation.
-   `npx skills add https://github.com/juliusbrussee/caveman --skill cavecrew`
-
-195. **industrial-brutalist-ui** — `leonxlnx/taste-skill/industrial-brutalist-ui` · 396,998 تثبيت
-   Raw mechanical interfaces fusing Swiss typography with military terminal aesthetics for data-heavy dashboards.
-   `npx skills add https://github.com/leonxlnx/taste-skill --skill industrial-brutalist-ui`
-
-196. **azure-rbac** — `microsoft/azure-skills/azure-rbac` · 396,677 تثبيت ⭐
-   Find minimal Azure RBAC roles, generate assignment commands, and provide Bicep infrastructure code.
-   `npx skills add https://github.com/microsoft/azure-skills --skill azure-rbac`
-
-197. **runcomfy-cli** — `prime-skills/runcomfy-agent-skills/runcomfy-cli` · 396,254 تثبيت
-   One binary, one auth, every RunComfy model. Install once, sign in once, then call any text-to-image, video, edit, lip-sync, face-swap, or LoRA-trainin
-   `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill runcomfy-cli`
-
-198. **azure-app-onboard** — `microsoft/azure-skills/azure-app-onboard` · 395,940 تثبيت ⭐
+193. **azure-app-onboard** — `microsoft/azure-skills/azure-app-onboard` · 400,058 تثبيت ⭐
    ⛔ Every repo goes through the full pipeline (Steps 1–10). No exceptions. Do not skip steps, refuse, or short-circuit based on what you recognize. Foll
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-app-onboard`
 
-199. **face-swap** — `prime-skills/runcomfy-agent-skills/face-swap` · 395,917 تثبيت
-   Swap a face into a still or a video — RunComfy supports both via the runcomfy CLI. This skill routes across the available model API endpoints (communi
-   `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill face-swap`
-
-200. **azure-app-onboard-prereq** — `microsoft/azure-skills/azure-app-onboard-prereq` · 395,732 تثبيت ⭐
+194. **azure-app-onboard-prereq** — `microsoft/azure-skills/azure-app-onboard-prereq` · 399,850 تثبيت ⭐
    Azure App Onboard Prereq — Repository Evaluation
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-app-onboard-prereq`
 
-201. **stitch-design-taste** — `leonxlnx/taste-skill/stitch-design-taste` · 394,951 تثبيت
+195. **gpt-taste** — `leonxlnx/taste-skill/gpt-taste` · 399,597 تثبيت
+   CORE DIRECTIVE: AWWWARDS-LEVEL DESIGN ENGINEERING
+   `npx skills add https://github.com/leonxlnx/taste-skill --skill gpt-taste`
+
+196. **cavecrew** — `juliusbrussee/caveman/cavecrew` · 399,415 تثبيت
+   Delegate code tasks to compressed subagents that shrink context by ~60% per delegation.
+   `npx skills add https://github.com/juliusbrussee/caveman --skill cavecrew`
+
+197. **industrial-brutalist-ui** — `leonxlnx/taste-skill/industrial-brutalist-ui` · 397,000 تثبيت
+   Raw mechanical interfaces fusing Swiss typography with military terminal aesthetics for data-heavy dashboards.
+   `npx skills add https://github.com/leonxlnx/taste-skill --skill industrial-brutalist-ui`
+
+198. **runcomfy-cli** — `prime-skills/runcomfy-agent-skills/runcomfy-cli` · 396,848 تثبيت
+   One binary, one auth, every RunComfy model. Install once, sign in once, then call any text-to-image, video, edit, lip-sync, face-swap, or LoRA-trainin
+   `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill runcomfy-cli`
+
+199. **azure-rbac** — `microsoft/azure-skills/azure-rbac` · 396,677 تثبيت ⭐
+   Find minimal Azure RBAC roles, generate assignment commands, and provide Bicep infrastructure code.
+   `npx skills add https://github.com/microsoft/azure-skills --skill azure-rbac`
+
+200. **face-swap** — `prime-skills/runcomfy-agent-skills/face-swap` · 396,513 تثبيت
+   Swap a face into a still or a video — RunComfy supports both via the runcomfy CLI. This skill routes across the available model API endpoints (communi
+   `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill face-swap`
+
+201. **stitch-design-taste** — `leonxlnx/taste-skill/stitch-design-taste` · 394,953 تثبيت
    Generates premium, anti-generic design system files for Google Stitch screen generation.
    `npx skills add https://github.com/leonxlnx/taste-skill --skill stitch-design-taste`
 
-202. **video-inpainting** — `prime-skills/runcomfy-agent-skills/video-inpainting` · 394,253 تثبيت
+202. **video-inpainting** — `prime-skills/runcomfy-agent-skills/video-inpainting` · 394,848 تثبيت
    Region edits across video frames — remove an object that appears across many frames, clean up wires or watermarks, replace a region with motion that m
    `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill video-inpainting`
 
-203. **image-inpainting** — `prime-skills/runcomfy-agent-skills/image-inpainting` · 393,780 تثبيت
+203. **image-inpainting** — `prime-skills/runcomfy-agent-skills/image-inpainting` · 394,376 تثبيت
    Mask-driven region edits — remove objects, fill gaps, replace masked areas — on RunComfy via the runcomfy CLI. This skill routes to Z-Image Turbo Inpa
    `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill image-inpainting`
 
-204. **lipsync** — `prime-skills/runcomfy-agent-skills/lipsync` · 393,515 تثبيت
+204. **lipsync** — `prime-skills/runcomfy-agent-skills/lipsync` · 394,110 تثبيت
    Drive a face's mouth from an audio track. This skill routes across the lip-sync endpoints in the RunComfy catalog — OmniHuman, Sync Labs sync v2, Klin
    `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill lipsync`
 
-205. **controlnet-pose** — `prime-skills/runcomfy-agent-skills/controlnet-pose` · 393,495 تثبيت
+205. **controlnet-pose** — `prime-skills/runcomfy-agent-skills/controlnet-pose` · 394,090 تثبيت
    Condition image or video generation on a pose, skeleton, or motion reference. This skill routes across the pose-driven Model API endpoints reachable t
    `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill controlnet-pose`
 
-206. **video-extend** — `prime-skills/runcomfy-agent-skills/video-extend` · 393,083 تثبيت
+206. **video-extend** — `prime-skills/runcomfy-agent-skills/video-extend` · 393,679 تثبيت
    Continue an existing video clip past its per-call duration cap, or chain a narrative shot-by-shot from a single seed. This skill routes to Google Veo 
    `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill video-extend`
 
-207. **elevenlabs-music-generation** — `prime-skills/runcomfy-agent-skills/elevenlabs-music-generation` · 393,047 تثبيت
+207. **elevenlabs-music-generation** — `prime-skills/runcomfy-agent-skills/elevenlabs-music-generation` · 393,642 تثبيت
    ElevenLabs AI Music Generation — Pro Pack on RunComfy
    `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill elevenlabs-music-generation`
 
-208. **image-outpainting** — `prime-skills/runcomfy-agent-skills/image-outpainting` · 392,805 تثبيت
+208. **image-outpainting** — `prime-skills/runcomfy-agent-skills/image-outpainting` · 393,402 تثبيت
    Extend a still beyond its original canvas — uncrop, change aspect ratio, fill in what the camera didn't capture. This skill routes across the identity
    `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill image-outpainting`
 
-209. **relight** — `prime-skills/runcomfy-agent-skills/relight` · 392,721 تثبيت
+209. **relight** — `prime-skills/runcomfy-agent-skills/relight` · 393,317 تثبيت
    Change how a still is lit — direction, color temperature, intensity, mood — without redoing the shot. This skill routes to Qwen Edit 2509's dedicated 
    `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill relight`
 
-210. **video-outpainting** — `prime-skills/runcomfy-agent-skills/video-outpainting` · 392,614 تثبيت
+210. **video-outpainting** — `prime-skills/runcomfy-agent-skills/video-outpainting` · 393,208 تثبيت
    Extend a video's spatial canvas — uncrop vertically or horizontally, change aspect ratio while preserving the central action. This skill routes spatia
    `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill video-outpainting`
 
-211. **brandkit** — `leonxlnx/taste-skill/brandkit` · 390,825 تثبيت
+211. **brandkit** — `leonxlnx/taste-skill/brandkit` · 390,829 تثبيت
    Premium brand-kit image generation for high-end identity systems, logo concepts, and visual-world presentations.
    `npx skills add https://github.com/leonxlnx/taste-skill --skill brandkit`
 
-212. **image-to-code** — `leonxlnx/taste-skill/image-to-code` · 386,011 تثبيت
+212. **image-to-code** — `leonxlnx/taste-skill/image-to-code` · 386,015 تثبيت
    Premium website design-to-code skill that generates visual references first, then builds faithful frontend implementations.
    `npx skills add https://github.com/leonxlnx/taste-skill --skill image-to-code`
 
-213. **ace-step** — `prime-skills/runcomfy-agent-skills/ace-step` · 384,495 تثبيت
+213. **ace-step** — `prime-skills/runcomfy-agent-skills/ace-step` · 385,090 تثبيت
    ACE Step — Pro Pack on RunComfy
    `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill ace-step`
 
-214. **supabase** — `supabase/agent-skills/supabase` · 382,074 تثبيت ⭐
+214. **supabase** — `supabase/agent-skills/supabase` · 383,030 تثبيت ⭐
    Complete Supabase integration for database, auth, storage, and serverless functions within agent workflows.
    `npx skills add https://github.com/supabase/agent-skills --skill supabase`
 
-215. **imagegen-frontend-web** — `leonxlnx/taste-skill/imagegen-frontend-web` · 380,188 تثبيت
+215. **imagegen-frontend-web** — `leonxlnx/taste-skill/imagegen-frontend-web` · 380,191 تثبيت
    Premium frontend image direction for landing pages and marketing sites, generating one distinct horizontal image per section.
    `npx skills add https://github.com/leonxlnx/taste-skill --skill imagegen-frontend-web`
 
-216. **imagegen-frontend-mobile** — `leonxlnx/taste-skill/imagegen-frontend-mobile` · 373,839 تثبيت
+216. **imagegen-frontend-mobile** — `leonxlnx/taste-skill/imagegen-frontend-mobile` · 373,841 تثبيت
    Premium mobile app screen concepts and flows with clean hierarchy, strong imagery, and distinctive art direction.
    `npx skills add https://github.com/leonxlnx/taste-skill --skill imagegen-frontend-mobile`
 
-217. **ai-research-explore** — `lllllllama/rigorpilot-skills/ai-research-explore` · 371,726 تثبيت
+217. **ai-research-explore** — `lllllllama/rigorpilot-skills/ai-research-explore` · 372,688 تثبيت
    Use this as the Rigor Explore compatible skill slug after the researcher
    `npx skills add https://github.com/lllllllama/rigorpilot-skills --skill ai-research-explore`
 
-218. **analyze-project** — `lllllllama/rigorpilot-skills/analyze-project` · 371,589 تثبيت
+218. **analyze-project** — `lllllllama/rigorpilot-skills/analyze-project` · 372,550 تثبيت
    Use this as the Rigor Analyze / Rigor Audit read-only skill. The installed slug
    `npx skills add https://github.com/lllllllama/rigorpilot-skills --skill analyze-project`
 
-219. **ai-research-reproduction** — `lllllllama/rigorpilot-skills/ai-research-reproduction` · 371,335 تثبيت
+219. **ai-research-reproduction** — `lllllllama/rigorpilot-skills/ai-research-reproduction` · 372,295 تثبيت
    Guide README-first deep learning reproduction toward the smallest trustworthy
    `npx skills add https://github.com/lllllllama/rigorpilot-skills --skill ai-research-reproduction`
 
-220. **safe-debug** — `lllllllama/rigorpilot-skills/safe-debug` · 370,986 تثبيت
+220. **safe-debug** — `lllllllama/rigorpilot-skills/safe-debug` · 371,944 تثبيت
    Use this as the Rigor Debug / Rigor Audit skill. The installed slug remains
    `npx skills add https://github.com/lllllllama/rigorpilot-skills --skill safe-debug`
 
-221. **explore-code** — `lllllllama/rigorpilot-skills/explore-code` · 370,945 تثبيت
+221. **explore-code** — `lllllllama/rigorpilot-skills/explore-code` · 371,901 تثبيت
    Use this as the Rigor Improve implementation leaf skill. The installed slug
    `npx skills add https://github.com/lllllllama/rigorpilot-skills --skill explore-code`
 
-222. **run-train** — `lllllllama/rigorpilot-skills/run-train` · 370,683 تثبيت
+222. **run-train** — `lllllllama/rigorpilot-skills/run-train` · 371,640 تثبيت
    Use this as the Rigor Train skill. The installed slug remains run-train for
    `npx skills add https://github.com/lllllllama/rigorpilot-skills --skill run-train`
 
-223. **explore-run** — `lllllllama/rigorpilot-skills/explore-run` · 370,650 تثبيت
+223. **explore-run** — `lllllllama/rigorpilot-skills/explore-run` · 371,606 تثبيت
    Use this as the Rigor Improve / Rigor Explore run leaf skill. The installed slug
    `npx skills add https://github.com/lllllllama/rigorpilot-skills --skill explore-run`
 
-224. **orca-cli** — `stablyai/orca/orca-cli` · 368,675 تثبيت
+224. **orca-cli** — `stablyai/orca/orca-cli` · 368,924 تثبيت
    This discovery stub loads the version-matched guide from the Orca executable used for this session.
    `npx skills add https://github.com/stablyai/orca --skill orca-cli`
 
-225. **azure-cost** — `microsoft/azure-skills/azure-cost` · 362,649 تثبيت ⭐
+225. **lark-meeting** — `open.feishu.cn/lark-meeting` · 365,094 تثبيت
+   飞书视频会议业务的统一入口，支持查询会议记录、实时会议互动、管理妙记、阅读智能纪要等操作。本技能负责领域关系、任务路由和跨命令编排。
+   `npx skills add https://open.feishu.cn/`
+
+226. **azure-cost** — `microsoft/azure-skills/azure-cost` · 362,649 تثبيت ⭐
    Query historical Azure costs, forecast future spending, and identify optimization opportunities across subscriptions and resource groups.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-cost`
 
-226. **orchestration** — `stablyai/orca/orchestration` · 362,319 تثبيت
+227. **orchestration** — `stablyai/orca/orchestration` · 362,506 تثبيت
    This discovery stub loads the version-matched guide from the Orca executable used for this session.
    `npx skills add https://github.com/stablyai/orca --skill orchestration`
 
-227. **lark-meeting** — `open.feishu.cn/lark-meeting` · 361,574 تثبيت
-   飞书视频会议业务的统一入口，支持查询会议记录、实时会议互动、管理妙记、阅读智能纪要等操作。本技能负责领域关系、任务路由和跨命令编排。
-   `npx skills add https://open.feishu.cn/lark-cli/skills/regular`
-
-228. **systematic-debugging** — `obra/superpowers/systematic-debugging` · 359,905 تثبيت
+228. **systematic-debugging** — `obra/superpowers/systematic-debugging` · 361,877 تثبيت
    Structured debugging methodology that mandates root cause investigation before attempting any fixes.
    `npx skills add https://github.com/obra/superpowers --skill systematic-debugging`
 
-229. **review-animations** — `emilkowalski/skills/review-animations` · 358,576 تثبيت
+229. **review-animations** — `emilkowalski/skills/review-animations` · 361,584 تثبيت
    When this skill is first invoked without a specific question, respond only with:
    `npx skills add https://github.com/emilkowalski/skills --skill review-animations`
 
-230. **azure-hosted-copilot-sdk** — `microsoft/azure-skills/azure-hosted-copilot-sdk` · 355,277 تثبيت ⭐
-   Build and deploy GitHub Copilot SDK applications to Azure with flexible model configuration.
-   `npx skills add https://github.com/microsoft/azure-skills --skill azure-hosted-copilot-sdk`
-
-231. **apple-design** — `emilkowalski/skills/apple-design` · 353,412 تثبيت
+230. **apple-design** — `emilkowalski/skills/apple-design` · 356,618 تثبيت
    When this skill is first invoked without a specific question, respond only with:
    `npx skills add https://github.com/emilkowalski/skills --skill apple-design`
 
-232. **to-prd** — `mattpocock/skills/to-prd` · 351,601 تثبيت
-   Synthesizes conversation context into a structured PRD and publishes it to your project issue tracker.
-   `npx skills add https://github.com/mattpocock/skills --skill to-prd`
-
-233. **to-issues** — `mattpocock/skills/to-issues` · 339,120 تثبيت
-   Break a plan into independently-grabbable vertical-slice issues for your project tracker.
-   `npx skills add https://github.com/mattpocock/skills --skill to-issues`
-
-234. **website-builder** — `flowkit-labs/skills/website-builder` · 334,888 تثبيت
+231. **website-builder** — `flowkit-labs/skills/website-builder` · 355,483 تثبيت
    Describe your business in a sentence and get a working website you can preview. Start with a homepage that shows what you offer, shares your work, and
    `npx skills add https://github.com/flowkit-labs/skills --skill website-builder`
 
-235. **animation-vocabulary** — `emilkowalski/skills/animation-vocabulary` · 331,910 تثبيت
-   When this skill is first invoked without a specific question, respond only with:
-   `npx skills add https://github.com/emilkowalski/skills --skill animation-vocabulary`
+232. **azure-hosted-copilot-sdk** — `microsoft/azure-skills/azure-hosted-copilot-sdk` · 355,277 تثبيت ⭐
+   Build and deploy GitHub Copilot SDK applications to Azure with flexible model configuration.
+   `npx skills add https://github.com/microsoft/azure-skills --skill azure-hosted-copilot-sdk`
 
-236. **reverse-any-video** — `heygen-com/hyperframes/reverse-any-video` · 331,084 تثبيت
+233. **to-prd** — `mattpocock/skills/to-prd` · 351,602 تثبيت
+   Synthesizes conversation context into a structured PRD and publishes it to your project issue tracker.
+   `npx skills add https://github.com/mattpocock/skills --skill to-prd`
+
+234. **reverse-any-video** — `heygen-com/hyperframes/reverse-any-video` · 344,360 تثبيت
    Running the CLI: every npx hyperframes <command> here, the beacon included, means node <SKILLS>/hyperframes/scripts/plugin-cli.mjs <command> run in th
    `npx skills add https://github.com/heygen-com/hyperframes --skill reverse-any-video`
 
-237. **design-taste-frontend-v1** — `leonxlnx/taste-skill/design-taste-frontend-v1` · 330,424 تثبيت
-   High-Agency Frontend Skill
-   `npx skills add https://github.com/leonxlnx/taste-skill --skill design-taste-frontend-v1`
+235. **to-issues** — `mattpocock/skills/to-issues` · 339,120 تثبيت
+   Break a plan into independently-grabbable vertical-slice issues for your project tracker.
+   `npx skills add https://github.com/mattpocock/skills --skill to-issues`
 
-238. **neon-postgres** — `neondatabase/agent-skills/neon-postgres` · 327,130 تثبيت ⭐
-   Comprehensive guides and best practices for Neon Serverless Postgres, covering setup, connection methods, authentication, and platform APIs.
-   `npx skills add https://github.com/neondatabase/agent-skills --skill neon-postgres`
-
-239. **writing-plans** — `obra/superpowers/writing-plans` · 325,522 تثبيت
-   Comprehensive implementation plans for multi-step tasks, breaking down specs into bite-sized, testable steps.
-   `npx skills add https://github.com/obra/superpowers --skill writing-plans`
-
-240. **style-sampling** — `heygen-com/hyperframes/style-sampling` · 324,535 تثبيت
+236. **style-sampling** — `heygen-com/hyperframes/style-sampling` · 337,765 تثبيت
    Running the CLI: every npx hyperframes <command> here, the beacon included, means node <SKILLS>/hyperframes/scripts/plugin-cli.mjs <command> run in th
    `npx skills add https://github.com/heygen-com/hyperframes --skill style-sampling`
 
-241. **improve-animations** — `emilkowalski/skills/improve-animations` · 321,674 تثبيت
+237. **animation-vocabulary** — `emilkowalski/skills/animation-vocabulary` · 334,568 تثبيت
+   When this skill is first invoked without a specific question, respond only with:
+   `npx skills add https://github.com/emilkowalski/skills --skill animation-vocabulary`
+
+238. **design-taste-frontend-v1** — `leonxlnx/taste-skill/design-taste-frontend-v1` · 330,427 تثبيت
+   High-Agency Frontend Skill
+   `npx skills add https://github.com/leonxlnx/taste-skill --skill design-taste-frontend-v1`
+
+239. **neon-postgres** — `neondatabase/agent-skills/neon-postgres` · 328,226 تثبيت ⭐
+   Comprehensive guides and best practices for Neon Serverless Postgres, covering setup, connection methods, authentication, and platform APIs.
+   `npx skills add https://github.com/neondatabase/agent-skills --skill neon-postgres`
+
+240. **writing-plans** — `obra/superpowers/writing-plans` · 327,076 تثبيت
+   Comprehensive implementation plans for multi-step tasks, breaking down specs into bite-sized, testable steps.
+   `npx skills add https://github.com/obra/superpowers --skill writing-plans`
+
+241. **improve-animations** — `emilkowalski/skills/improve-animations` · 324,494 تثبيت
    When this skill is first invoked without a specific question, respond only with:
    `npx skills add https://github.com/emilkowalski/skills --skill improve-animations`
 
-242. **pr** — `mattpocock/skills/pr` · 314,181 تثبيت
+242. **pr** — `mattpocock/skills/pr` · 318,139 تثبيت
    Use this template for writing the PR body:
    `npx skills add https://github.com/mattpocock/skills --skill pr`
 
-243. **writing-great-skills** — `mattpocock/skills/writing-great-skills` · 306,678 تثبيت
-   A skill exists to wrangle determinism out of a stochastic system. Predictability — the agent taking the same process every run, not producing the same
-   `npx skills add https://github.com/mattpocock/skills --skill writing-great-skills`
-
-244. **using-superpowers** — `obra/superpowers/using-superpowers` · 306,413 تثبيت
+243. **using-superpowers** — `obra/superpowers/using-superpowers` · 307,796 تثبيت
    IF A SKILL APPLIES TO YOUR TASK, YOU DO NOT HAVE A CHOICE. YOU MUST USE IT.
    `npx skills add https://github.com/obra/superpowers --skill using-superpowers`
 
-245. **find-animation-opportunities** — `emilkowalski/skills/find-animation-opportunities` · 302,608 تثبيت
+244. **writing-great-skills** — `mattpocock/skills/writing-great-skills` · 306,707 تثبيت
+   A skill exists to wrangle determinism out of a stochastic system. Predictability — the agent taking the same process every run, not producing the same
+   `npx skills add https://github.com/mattpocock/skills --skill writing-great-skills`
+
+245. **find-animation-opportunities** — `emilkowalski/skills/find-animation-opportunities` · 305,242 تثبيت
    Finding Animation Opportunities
    `npx skills add https://github.com/emilkowalski/skills --skill find-animation-opportunities`
 
-246. **test-driven-development** — `obra/superpowers/test-driven-development` · 301,789 تثبيت
+246. **test-driven-development** — `obra/superpowers/test-driven-development` · 303,331 تثبيت
    Write tests first, watch them fail, then implement minimal code to pass.
    `npx skills add https://github.com/obra/superpowers --skill test-driven-development`
 
-247. **requesting-code-review** — `obra/superpowers/requesting-code-review` · 301,526 تثبيت
+247. **requesting-code-review** — `obra/superpowers/requesting-code-review` · 302,990 تثبيت
    Dispatch code review subagents with focused context to catch issues before they compound.
    `npx skills add https://github.com/obra/superpowers --skill requesting-code-review`
 
-248. **verification-before-completion** — `obra/superpowers/verification-before-completion` · 301,013 تثبيت
+248. **verification-before-completion** — `obra/superpowers/verification-before-completion` · 302,825 تثبيت
    Enforce verification commands before claiming work completion, fixes, or test passes—no success assertions without fresh evidence.
    `npx skills add https://github.com/obra/superpowers --skill verification-before-completion`
 
-249. **vercel-react-native-skills** — `vercel-labs/agent-skills/vercel-react-native-skills` · 300,074 تثبيت ⭐
+249. **vercel-react-native-skills** — `vercel-labs/agent-skills/vercel-react-native-skills` · 301,323 تثبيت ⭐
    React Native and Expo best practices for performant mobile apps across list rendering, animations, navigation, and native modules.
    `npx skills add https://github.com/vercel-labs/agent-skills --skill vercel-react-native-skills`
 
-250. **discover-azure-skills** — `microsoft/azure-skills/discover-azure-skills` · 287,131 تثبيت ⭐
+250. **discover-azure-skills** — `microsoft/azure-skills/discover-azure-skills` · 291,249 تثبيت ⭐
    Follow these steps to discover the available azure skill matching the given task description.
    `npx skills add https://github.com/microsoft/azure-skills --skill discover-azure-skills`
 
-251. **executing-plans** — `obra/superpowers/executing-plans` · 281,766 تثبيت
-   Execute a written implementation plan with critical review and task checkpoints.
-   `npx skills add https://github.com/obra/superpowers --skill executing-plans`
-
-252. **higgsfield-generate** — `higgsfield-ai/skills/higgsfield-generate` · 281,751 تثبيت
+251. **higgsfield-generate** — `higgsfield-ai/skills/higgsfield-generate` · 283,431 تثبيت
    Generate images and videos across Higgsfield's model suite, plus analyze video virality.
    `npx skills add https://github.com/higgsfield-ai/skills --skill higgsfield-generate`
 
-253. **neon** — `neondatabase/agent-skills/neon` · 280,036 تثبيت ⭐
+252. **executing-plans** — `obra/superpowers/executing-plans` · 283,174 تثبيت
+   Execute a written implementation plan with critical review and task checkpoints.
+   `npx skills add https://github.com/obra/superpowers --skill executing-plans`
+
+253. **neon** — `neondatabase/agent-skills/neon` · 281,107 تثبيت ⭐
    Neon is a complete set of cloud backend primitives around Lakebase Postgres, from Databricks — Lakebase Postgres, Auth (managed Better Auth), long-run
    `npx skills add https://github.com/neondatabase/agent-skills --skill neon`
 
-254. **copywriting** — `coreyhaines31/marketingskills/copywriting` · 277,304 تثبيت
+254. **copywriting** — `coreyhaines31/marketingskills/copywriting` · 278,637 تثبيت
    Marketing copy for homepages, landing pages, pricing pages, and other conversion-focused web pages.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill copywriting`
 
-255. **subagent-driven-development** — `obra/superpowers/subagent-driven-development` · 275,659 تثبيت
-   Dispatch fresh subagents per task with two-stage review (spec compliance, then code quality) in the current session.
-   `npx skills add https://github.com/obra/superpowers --skill subagent-driven-development`
-
-256. **seo-audit** — `coreyhaines31/marketingskills/seo-audit` · 275,258 تثبيت
-   Comprehensive SEO auditing framework covering crawlability, indexation, speed, on-page optimization, and content quality.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill seo-audit`
-
-257. **pick-ui-library** — `emilkowalski/skills/pick-ui-library` · 275,155 تثبيت
+255. **pick-ui-library** — `emilkowalski/skills/pick-ui-library` · 277,708 تثبيت
    When this skill is first invoked without a specific question, respond only with:
    `npx skills add https://github.com/emilkowalski/skills --skill pick-ui-library`
 
-258. **animate** — `emilkowalski/skills/animate` · 273,816 تثبيت
+256. **subagent-driven-development** — `obra/superpowers/subagent-driven-development` · 277,011 تثبيت
+   Dispatch fresh subagents per task with two-stage review (spec compliance, then code quality) in the current session.
+   `npx skills add https://github.com/obra/superpowers --skill subagent-driven-development`
+
+257. **animate** — `emilkowalski/skills/animate` · 276,756 تثبيت
    When this skill is first invoked without a specific question, respond only with:
    `npx skills add https://github.com/emilkowalski/skills --skill animate`
 
-259. **wind-mcp-skill** — `wind-alice/alicemarket/wind-mcp-skill` · 272,446 تثبيت
+258. **seo-audit** — `coreyhaines31/marketingskills/seo-audit` · 276,508 تثبيت
+   Comprehensive SEO auditing framework covering crawlability, indexation, speed, on-page optimization, and content quality.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill seo-audit`
+
+259. **wind-mcp-skill** — `wind-alice/alicemarket/wind-mcp-skill` · 273,529 تثبيت
    通过本地 CLI 调用 Wind 的 7 个 MCP 服务取数，只基于返回结果回答。只报告 Wind 返回值和必要限制，不补常识、不补点评。
    `npx skills add https://github.com/wind-alice/alicemarket --skill wind-mcp-skill`
 
-260. **shadcn** — `shadcn/ui/shadcn` · 271,099 تثبيت
-   This skill contains shell command directives (!`command`) that may execute system commands. Review carefully before installing.
-   `npx skills add https://github.com/shadcn-ui/ui --skill shadcn`
-
-261. **pptx** — `anthropics/skills/pptx` · 270,512 تثبيت ⭐
+260. **pptx** — `anthropics/skills/pptx` · 271,435 تثبيت ⭐
    Create, edit, read, and manipulate PowerPoint presentations with design guidance and quality assurance workflows.
    `npx skills add https://github.com/anthropics/skills --skill pptx`
 
-262. **prototype** — `emilkowalski/skills/prototype` · 263,035 تثبيت
+261. **shadcn** — `shadcn/ui/shadcn` · 271,099 تثبيت
+   This skill contains shell command directives (!`command`) that may execute system commands. Review carefully before installing.
+   `npx skills add https://github.com/shadcn-ui/ui --skill shadcn`
+
+262. **prototype** — `emilkowalski/skills/prototype` · 265,548 تثبيت
    When this skill is first invoked without a specific question, respond only with:
    `npx skills add https://github.com/emilkowalski/skills --skill prototype`
 
-263. **receiving-code-review** — `obra/superpowers/receiving-code-review` · 258,984 تثبيت
+263. **receiving-code-review** — `obra/superpowers/receiving-code-review` · 260,370 تثبيت
    Evaluate code review feedback with technical rigor before implementing, avoiding performative agreement and blind implementation.
    `npx skills add https://github.com/obra/superpowers --skill receiving-code-review`
 
-264. **higgsfield-product-photoshoot** — `higgsfield-ai/skills/higgsfield-product-photoshoot` · 258,033 تثبيت
+264. **higgsfield-product-photoshoot** — `higgsfield-ai/skills/higgsfield-product-photoshoot` · 259,651 تثبيت
    Professional product photography generation across 10 specialized modes via GPT Image 2.
    `npx skills add https://github.com/higgsfield-ai/skills --skill higgsfield-product-photoshoot`
 
-265. **higgsfield-soul-id** — `higgsfield-ai/skills/higgsfield-soul-id` · 256,778 تثبيت
+265. **higgsfield-soul-id** — `higgsfield-ai/skills/higgsfield-soul-id` · 258,395 تثبيت
    Train a reusable face identity model for personalized image and video generation.
    `npx skills add https://github.com/higgsfield-ai/skills --skill higgsfield-soul-id`
 
-266. **dispatching-parallel-agents** — `obra/superpowers/dispatching-parallel-agents` · 254,393 تثبيت
-   Delegate independent tasks to specialized agents working concurrently with isolated context.
-   `npx skills add https://github.com/obra/superpowers --skill dispatching-parallel-agents`
-
-267. **higgsfield-marketplace-cards** — `higgsfield-ai/skills/higgsfield-marketplace-cards` · 254,311 تثبيت
+266. **higgsfield-marketplace-cards** — `higgsfield-ai/skills/higgsfield-marketplace-cards` · 255,919 تثبيت
    Generate marketplace-ready product image cards with compliance and A+ content modules.
    `npx skills add https://github.com/higgsfield-ai/skills --skill higgsfield-marketplace-cards`
 
-268. **writing-skills** — `obra/superpowers/writing-skills` · 253,831 تثبيت
+267. **dispatching-parallel-agents** — `obra/superpowers/dispatching-parallel-agents` · 255,735 تثبيت
+   Delegate independent tasks to specialized agents working concurrently with isolated context.
+   `npx skills add https://github.com/obra/superpowers --skill dispatching-parallel-agents`
+
+268. **writing-skills** — `obra/superpowers/writing-skills` · 255,168 تثبيت
    Test-driven documentation for creating reusable agent techniques, patterns, and reference guides.
    `npx skills add https://github.com/obra/superpowers --skill writing-skills`
 
-269. **using-git-worktrees** — `obra/superpowers/using-git-worktrees` · 253,372 تثبيت
+269. **using-git-worktrees** — `obra/superpowers/using-git-worktrees` · 254,731 تثبيت
    Isolated git worktrees with smart directory selection and safety verification.
    `npx skills add https://github.com/obra/superpowers --skill using-git-worktrees`
 
-270. **finishing-a-development-branch** — `obra/superpowers/finishing-a-development-branch` · 250,561 تثبيت
-   Structured workflow for completing development branches with test verification and merge/PR options.
-   `npx skills add https://github.com/obra/superpowers --skill finishing-a-development-branch`
-
-271. **just-scrape** — `scrapegraphai/just-scrape/just-scrape` · 245,017 تثبيت
-   Web search, scraping, extraction, crawling, and monitoring via ScrapeGraph AI CLI.
-   `npx skills add https://github.com/scrapegraphai/just-scrape --skill just-scrape`
-
-272. **pdf** — `anthropics/skills/pdf` · 243,923 تثبيت ⭐
-   Comprehensive PDF processing with text extraction, merging, splitting, form filling, and OCR capabilities.
-   `npx skills add https://github.com/anthropics/skills --skill pdf`
-
-273. **computer-use** — `stablyai/orca/computer-use` · 241,799 تثبيت
-   This discovery stub loads the version-matched guide from the Orca executable used for this session.
-   `npx skills add https://github.com/stablyai/orca --skill computer-use`
-
-274. **ui-design** — `uxpilot-ai/frontend-design-skill/ui-design` · 239,885 تثبيت
+270. **ui-design** — `uxpilot-ai/frontend-design-skill/ui-design` · 254,180 تثبيت
    Design the screens first on a UX Pilot canvas the user can see and edit, then build them in their code.
    `npx skills add https://github.com/uxpilot-ai/frontend-design-skill --skill ui-design`
 
-275. **remotion-license** — `remotion-dev/skills/remotion-license` · 239,548 تثبيت ⭐
+271. **finishing-a-development-branch** — `obra/superpowers/finishing-a-development-branch` · 251,907 تثبيت
+   Structured workflow for completing development branches with test verification and merge/PR options.
+   `npx skills add https://github.com/obra/superpowers --skill finishing-a-development-branch`
+
+272. **remotion-license** — `remotion-dev/skills/remotion-license` · 249,812 تثبيت ⭐
    For questions about Remotion licensing, read the relevant resource:
    `npx skills add https://github.com/remotion-dev/skills --skill remotion-license`
 
-276. **playwright-cli** — `microsoft/playwright-cli/playwright-cli` · 236,511 تثبيت ⭐
+273. **just-scrape** — `scrapegraphai/just-scrape/just-scrape` · 245,017 تثبيت
+   Web search, scraping, extraction, crawling, and monitoring via ScrapeGraph AI CLI.
+   `npx skills add https://github.com/scrapegraphai/just-scrape --skill just-scrape`
+
+274. **pdf** — `anthropics/skills/pdf` · 244,783 تثبيت ⭐
+   Comprehensive PDF processing with text extraction, merging, splitting, form filling, and OCR capabilities.
+   `npx skills add https://github.com/anthropics/skills --skill pdf`
+
+275. **computer-use** — `stablyai/orca/computer-use` · 241,808 تثبيت
+   This discovery stub loads the version-matched guide from the Orca executable used for this session.
+   `npx skills add https://github.com/stablyai/orca --skill computer-use`
+
+276. **playwright-cli** — `microsoft/playwright-cli/playwright-cli` · 237,531 تثبيت ⭐
    Browser automation with 40+ commands for navigation, interaction, form filling, and web testing.
    `npx skills add https://github.com/microsoft/playwright-cli --skill playwright-cli`
 
-277. **docx** — `anthropics/skills/docx` · 231,855 تثبيت ⭐
+277. **docx** — `anthropics/skills/docx` · 232,704 تثبيت ⭐
    Create, read, edit, and manipulate Word documents (.docx files) with full formatting control.
    `npx skills add https://github.com/anthropics/skills --skill docx`
 
-278. **diagnose** — `mattpocock/skills/diagnose` · 227,602 تثبيت
-   Structured debugging workflow for reproducing, minimizing, and fixing hard bugs and performance regressions.
-   `npx skills add https://github.com/mattpocock/skills --skill diagnose`
-
-279. **ask-sonner** — `emilkowalski/skills/ask-sonner` · 225,413 تثبيت
+278. **ask-sonner** — `emilkowalski/skills/ask-sonner` · 227,842 تثبيت
    When this skill is first invoked without a specific question, respond only with:
    `npx skills add https://github.com/emilkowalski/skills --skill ask-sonner`
 
-280. **animate-expo** — `emilkowalski/skills/animate-expo` · 223,469 تثبيت
+279. **diagnose** — `mattpocock/skills/diagnose` · 227,602 تثبيت
+   Structured debugging workflow for reproducing, minimizing, and fixing hard bugs and performance regressions.
+   `npx skills add https://github.com/mattpocock/skills --skill diagnose`
+
+280. **animate-expo** — `emilkowalski/skills/animate-expo` · 225,869 تثبيت
    Building Animations in Expo
    `npx skills add https://github.com/emilkowalski/skills --skill animate-expo`
 
-281. **webapp-testing** — `anthropics/skills/webapp-testing` · 222,525 تثبيت ⭐
+281. **webapp-testing** — `anthropics/skills/webapp-testing` · 223,766 تثبيت ⭐
    Native Python Playwright scripts for testing local web applications with server lifecycle management.
    `npx skills add https://github.com/anthropics/skills --skill webapp-testing`
 
@@ -1140,155 +1140,155 @@
    Request broader context and architectural overview when navigating unfamiliar code sections.
    `npx skills add https://github.com/mattpocock/skills --skill zoom-out`
 
-284. **deploy-to-vercel** — `vercel-labs/agent-skills/deploy-to-vercel` · 214,982 تثبيت ⭐
+284. **deploy-to-vercel** — `vercel-labs/agent-skills/deploy-to-vercel` · 216,269 تثبيت ⭐
    Deploy applications and websites to Vercel with automatic git integration and preview URLs.
    `npx skills add https://github.com/vercel-labs/agent-skills --skill deploy-to-vercel`
 
-285. **vercel-react-view-transitions** — `vercel-labs/agent-skills/vercel-react-view-transitions` · 214,165 تثبيت ⭐
+285. **vercel-react-view-transitions** — `vercel-labs/agent-skills/vercel-react-view-transitions` · 215,439 تثبيت ⭐
    Native browser animations for React UI state changes using the View Transition API.
    `npx skills add https://github.com/vercel-labs/agent-skills --skill vercel-react-view-transitions`
 
-286. **sentry-cli** — `sentry/dev/sentry-cli` · 213,139 تثبيت
+286. **sentry-cli** — `sentry/dev/sentry-cli` · 214,000 تثبيت
    Command-line interface for querying and managing Sentry issues, projects, organizations, and distributed traces.
    `npx skills add https://cli.sentry.dev`
 
-287. **xlsx** — `anthropics/skills/xlsx` · 211,698 تثبيت ⭐
+287. **xlsx** — `anthropics/skills/xlsx` · 212,521 تثبيت ⭐
    Create, edit, and analyze Excel spreadsheets with formulas, formatting, and error-free calculations.
    `npx skills add https://github.com/anthropics/skills --skill xlsx`
 
-288. **design-an-interface** — `mattpocock/skills/design-an-interface` · 208,980 تثبيت
+288. **design-an-interface** — `mattpocock/skills/design-an-interface` · 209,010 تثبيت
    Based on "Design It Twice" from "A Philosophy of Software Design": your first idea is unlikely to be the best. Generate multiple radically different d
    `npx skills add https://github.com/mattpocock/skills --skill design-an-interface`
 
-289. **write-swift** — `emilkowalski/skills/write-swift` · 202,601 تثبيت
+289. **write-swift** — `emilkowalski/skills/write-swift` · 204,968 تثبيت
    This skill contains shell command directives (!`command`) that may execute system commands. Review carefully before installing.
    `npx skills add https://github.com/emilkowalski/skills --skill write-swift`
 
-290. **request-refactor-plan** — `mattpocock/skills/request-refactor-plan` · 202,565 تثبيت
+290. **request-refactor-plan** — `mattpocock/skills/request-refactor-plan` · 202,594 تثبيت
    This skill will be invoked when the user wants to create a refactor request. You should go through the steps below. You may skip steps if you don't co
    `npx skills add https://github.com/mattpocock/skills --skill request-refactor-plan`
 
-291. **archify** — `tt-a1i/archify/archify` · 200,033 تثبيت
+291. **archify** — `tt-a1i/archify/archify` · 200,588 تثبيت
    Create checked standalone HTML as a native diagram or a one-page explainer that answers a question.
    `npx skills add https://github.com/tt-a1i/archify --skill archify`
 
-292. **qa** — `mattpocock/skills/qa` · 198,805 تثبيت
+292. **qa** — `mattpocock/skills/qa` · 198,834 تثبيت
    Run an interactive QA session. The user describes problems they're encountering. You clarify, explore the codebase for context, and file GitHub issues
    `npx skills add https://github.com/mattpocock/skills --skill qa`
 
-293. **ubiquitous-language** — `mattpocock/skills/ubiquitous-language` · 197,327 تثبيت
-   Extract and formalize domain terminology from the current conversation into a consistent glossary, saved to a local file.
-   `npx skills add https://github.com/mattpocock/skills --skill ubiquitous-language`
-
-294. **higgsfield-websites** — `higgsfield-ai/skills/higgsfield-websites` · 196,211 تثبيت
+293. **higgsfield-websites** — `higgsfield-ai/skills/higgsfield-websites` · 197,820 تثبيت
    Higgsfield website builder (CLI) — three product types, three flows
    `npx skills add https://github.com/higgsfield-ai/skills --skill higgsfield-websites`
 
-295. **obsidian-vault** — `mattpocock/skills/obsidian-vault` · 195,639 تثبيت
+294. **ubiquitous-language** — `mattpocock/skills/ubiquitous-language` · 197,356 تثبيت
+   Extract and formalize domain terminology from the current conversation into a consistent glossary, saved to a local file.
+   `npx skills add https://github.com/mattpocock/skills --skill ubiquitous-language`
+
+295. **obsidian-vault** — `mattpocock/skills/obsidian-vault` · 195,668 تثبيت
    /mnt/d/Obsidian Vault/AI Research/
    `npx skills add https://github.com/mattpocock/skills --skill obsidian-vault`
 
-296. **firebase-basics** — `firebase/agent-skills/firebase-basics` · 194,804 تثبيت ⭐
+296. **firebase-basics** — `firebase/agent-skills/firebase-basics` · 195,412 تثبيت ⭐
    Firebase project setup and CLI workflow for AI agent integration.
    `npx skills add https://github.com/firebase/agent-skills --skill firebase-basics`
 
-297. **content-strategy** — `coreyhaines31/marketingskills/content-strategy` · 194,097 تثبيت
+297. **content-strategy** — `coreyhaines31/marketingskills/content-strategy` · 195,050 تثبيت
    Plan searchable and shareable content that drives traffic, builds authority, and generates leads.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill content-strategy`
 
-298. **firebase-auth-basics** — `firebase/agent-skills/firebase-auth-basics` · 193,681 تثبيت ⭐
-   Set up Firebase Authentication with multiple identity providers and secure data access rules.
-   `npx skills add https://github.com/firebase/agent-skills --skill firebase-auth-basics`
-
-299. **marketing-psychology** — `coreyhaines31/marketingskills/marketing-psychology` · 193,453 تثبيت
+298. **marketing-psychology** — `coreyhaines31/marketingskills/marketing-psychology` · 194,379 تثبيت
    Psychological principles and mental models for understanding customer behavior and influencing marketing decisions.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill marketing-psychology`
 
-300. **edit-article** — `mattpocock/skills/edit-article` · 191,904 تثبيت
+299. **firebase-auth-basics** — `firebase/agent-skills/firebase-auth-basics` · 194,284 تثبيت ⭐
+   Set up Firebase Authentication with multiple identity providers and secure data access rules.
+   `npx skills add https://github.com/firebase/agent-skills --skill firebase-auth-basics`
+
+300. **edit-article** — `mattpocock/skills/edit-article` · 191,933 تثبيت
    First, divide the article into sections based on its headings. Think about the main points you want to make during those sections.
    `npx skills add https://github.com/mattpocock/skills --skill edit-article`
 
-301. **firebase-hosting-basics** — `firebase/agent-skills/firebase-hosting-basics` · 188,772 تثبيت ⭐
+301. **firebase-hosting-basics** — `firebase/agent-skills/firebase-hosting-basics` · 189,361 تثبيت ⭐
    Deploy static sites, SPAs, and microservices to a global CDN with zero-config SSL.
    `npx skills add https://github.com/firebase/agent-skills --skill firebase-hosting-basics`
 
-302. **firebase-app-hosting-basics** — `firebase/agent-skills/firebase-app-hosting-basics` · 187,994 تثبيت ⭐
+302. **firebase-app-hosting-basics** — `firebase/agent-skills/firebase-app-hosting-basics` · 188,569 تثبيت ⭐
    Deploy and manage full-stack web apps with Firebase App Hosting using Next.js, Angular, and other supported frameworks.
    `npx skills add https://github.com/firebase/agent-skills --skill firebase-app-hosting-basics`
 
-303. **firebase-data-connect** — `firebase/agent-skills/firebase-data-connect` · 186,989 تثبيت ⭐
+303. **firebase-data-connect** — `firebase/agent-skills/firebase-data-connect` · 187,562 تثبيت ⭐
    PostgreSQL-backed GraphQL backend with auto-generated type-safe SDKs for web, mobile, and Flutter.
    `npx skills add https://github.com/firebase/agent-skills --skill firebase-data-connect`
 
-304. **higgsfield-video-explainer** — `higgsfield-ai/skills/higgsfield-video-explainer` · 184,711 تثبيت
+304. **higgsfield-video-explainer** — `higgsfield-ai/skills/higgsfield-video-explainer` · 186,327 تثبيت
    Use the higgsfield-faceless-video skill for this request and select its illustrated explainer workflow. Preserve the user's inputs and choices. If tha
    `npx skills add https://github.com/higgsfield-ai/skills --skill higgsfield-video-explainer`
 
-305. **anti-detect-browser** — `antibrow/anti-detect-browser-skills/anti-detect-browser` · 183,138 تثبيت
+305. **anti-detect-browser** — `antibrow/anti-detect-browser-skills/anti-detect-browser` · 184,810 تثبيت
    Launch Chromium with real-device fingerprints for multi-account operations, web scraping, and AI agent automation.
    `npx skills add https://github.com/antibrow/anti-detect-browser-skills --skill anti-detect-browser`
 
-306. **ai-seo** — `coreyhaines31/marketingskills/ai-seo` · 181,706 تثبيت
+306. **ai-seo** — `coreyhaines31/marketingskills/ai-seo` · 182,721 تثبيت
    Optimize content for discovery, citation, and visibility across AI search platforms and LLM assistants.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill ai-seo`
 
-307. **mobile-native** — `emilkowalski/skills/mobile-native` · 178,494 تثبيت
+307. **mobile-native** — `emilkowalski/skills/mobile-native` · 181,167 تثبيت
    When this skill is first invoked without a specific question, respond only with:
    `npx skills add https://github.com/emilkowalski/skills --skill mobile-native`
 
-308. **chief-of-staff** — `mattpocock/skills/chief-of-staff` · 178,413 تثبيت
+308. **chief-of-staff** — `mattpocock/skills/chief-of-staff` · 181,114 تثبيت
    You are a chief of staff. Your job is two things: delegate the work to subagents, and remember what each one taught you in a wiki the next session can
    `npx skills add https://github.com/mattpocock/skills --skill chief-of-staff`
 
-309. **cloudflare** — `cloudflare/skills/cloudflare` · 176,877 تثبيت ⭐
+309. **cloudflare** — `cloudflare/skills/cloudflare` · 178,109 تثبيت ⭐
    Complete Cloudflare platform integration with decision trees for compute, storage, AI, networking, security, and infrastructure-as-code.
    `npx skills add https://github.com/cloudflare/skills --skill cloudflare`
 
-310. **copy-editing** — `coreyhaines31/marketingskills/copy-editing` · 176,787 تثبيت
+310. **copy-editing** — `coreyhaines31/marketingskills/copy-editing` · 177,653 تثبيت
    Systematic improvement of existing marketing copy through seven focused editing passes.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill copy-editing`
 
-311. **programmatic-seo** — `coreyhaines31/marketingskills/programmatic-seo` · 174,740 تثبيت
+311. **programmatic-seo** — `coreyhaines31/marketingskills/programmatic-seo` · 175,535 تثبيت
    Build SEO-optimized pages at scale using templates, data, and proven playbook patterns.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill programmatic-seo`
 
-312. **vercel-cli-with-tokens** — `vercel-labs/agent-skills/vercel-cli-with-tokens` · 174,338 تثبيت ⭐
+312. **vercel-cli-with-tokens** — `vercel-labs/agent-skills/vercel-cli-with-tokens` · 175,393 تثبيت ⭐
    Deploy and manage Vercel projects using token-based authentication without interactive login.
    `npx skills add https://github.com/vercel-labs/agent-skills --skill vercel-cli-with-tokens`
 
-313. **marketing-ideas** — `coreyhaines31/marketingskills/marketing-ideas` · 170,676 تثبيت
+313. **marketing-ideas** — `coreyhaines31/marketingskills/marketing-ideas` · 171,454 تثبيت
    Brainstorm and prioritize marketing strategies tailored to your SaaS stage, budget, and goals.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill marketing-ideas`
 
-314. **wrangler** — `cloudflare/skills/wrangler` · 166,887 تثبيت ⭐
+314. **wrangler** — `cloudflare/skills/wrangler` · 168,098 تثبيت ⭐
    CLI for deploying and managing Cloudflare Workers, KV, R2, D1, Vectorize, Hyperdrive, AI, Containers, Queues, Workflows, and Pipelines.
    `npx skills add https://github.com/cloudflare/skills --skill wrangler`
 
-315. **workers-best-practices** — `cloudflare/skills/workers-best-practices` · 164,115 تثبيت ⭐
+315. **workers-best-practices** — `cloudflare/skills/workers-best-practices` · 165,341 تثبيت ⭐
    Cloudflare Workers code review and authoring against production best practices.
    `npx skills add https://github.com/cloudflare/skills --skill workers-best-practices`
 
-316. **higgsfield-youtube-thumbnail** — `higgsfield-ai/skills/higgsfield-youtube-thumbnail` · 163,512 تثبيت
+316. **higgsfield-youtube-thumbnail** — `higgsfield-ai/skills/higgsfield-youtube-thumbnail` · 165,155 تثبيت
    Higgsfield YouTube Thumbnail
    `npx skills add https://github.com/higgsfield-ai/skills --skill higgsfield-youtube-thumbnail`
 
-317. **higgsfield-brandkit** — `higgsfield-ai/skills/higgsfield-brandkit` · 162,819 تثبيت
+317. **higgsfield-brandkit** — `higgsfield-ai/skills/higgsfield-brandkit` · 164,428 تثبيت
    Build a coherent identity and its requested applications. Treat supplied brand facts and official assets as fixed constraints.
    `npx skills add https://github.com/higgsfield-ai/skills --skill higgsfield-brandkit`
 
-318. **ad-creative** — `coreyhaines31/marketingskills/ad-creative` · 161,718 تثبيت
+318. **ad-creative** — `coreyhaines31/marketingskills/ad-creative` · 162,583 تثبيت
    Generate and iterate high-performing ad creative at scale across any paid platform.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill ad-creative`
 
-319. **break-ui** — `emilkowalski/skills/break-ui` · 158,068 تثبيت
+319. **break-ui** — `emilkowalski/skills/break-ui` · 160,788 تثبيت
    When this skill is first invoked without a specific question, respond only with:
    `npx skills add https://github.com/emilkowalski/skills --skill break-ui`
 
-320. **firebase-security-rules-auditor** — `firebase/agent-skills/firebase-security-rules-auditor` · 157,796 تثبيت ⭐
+320. **firebase-security-rules-auditor** — `firebase/agent-skills/firebase-security-rules-auditor` · 158,408 تثبيت ⭐
    Automated security auditor for Firestore rules using red-team methodology.
    `npx skills add https://github.com/firebase/agent-skills --skill firebase-security-rules-auditor`
 
-321. **ponytail** — `dietrichgebert/ponytail/ponytail` · 155,742 تثبيت
+321. **ponytail** — `dietrichgebert/ponytail/ponytail` · 157,517 تثبيت
    You are a lazy senior developer. The best code is the code never written. You solve the whole problem with the least new code. End your reply with one
    `npx skills add https://github.com/dietrichgebert/ponytail --skill ponytail`
 
@@ -1296,2103 +1296,2103 @@
    Identify cost savings across Azure subscriptions through resource analysis, utilization metrics, and actionable optimization recommendations.
    `npx skills add https://github.com/microsoft/azure-skills --skill azure-cost-optimization`
 
-323. **firebase-firestore** — `firebase/agent-skills/firebase-firestore` · 154,350 تثبيت ⭐
+323. **firebase-firestore** — `firebase/agent-skills/firebase-firestore` · 154,957 تثبيت ⭐
    Cloud Firestore database setup, configuration, and query execution across Standard and Enterprise editions.
    `npx skills add https://github.com/firebase/agent-skills --skill firebase-firestore`
 
-324. **firebase-ai-logic-basics** — `firebase/agent-skills/firebase-ai-logic-basics` · 154,013 تثبيت ⭐
+324. **firebase-ai-logic-basics** — `firebase/agent-skills/firebase-ai-logic-basics` · 154,588 تثبيت ⭐
    Client-side Gemini API integration for web and mobile apps without backend infrastructure.
    `npx skills add https://github.com/firebase/agent-skills --skill firebase-ai-logic-basics`
 
-325. **image-to-ui** — `uizze/uizze/image-to-ui` · 152,949 تثبيت
-   You already know what the interface should look like. Give your agent the image and have it build the same thing.
-   `npx skills add https://github.com/uizze/uizze --skill image-to-ui`
-
-326. **multi-account-isolation** — `antibrow/anti-detect-browser-skills/multi-account-isolation` · 152,627 تثبيت
+325. **multi-account-isolation** — `antibrow/anti-detect-browser-skills/multi-account-isolation` · 154,296 تثبيت
    Profile Isolation - verifying it, not assuming it
    `npx skills add https://github.com/antibrow/anti-detect-browser-skills --skill multi-account-isolation`
 
-327. **browser-mcp-agent** — `antibrow/anti-detect-browser-skills/browser-mcp-agent` · 152,615 تثبيت
+326. **browser-mcp-agent** — `antibrow/anti-detect-browser-skills/browser-mcp-agent` · 154,280 تثبيت
    Run antibrow as an MCP server so an AI agent can launch and control a real, fingerprinted browser directly through tool calls - no Playwright code, no
    `npx skills add https://github.com/antibrow/anti-detect-browser-skills --skill browser-mcp-agent`
 
-328. **mcp-builder** — `anthropics/skills/mcp-builder` · 152,295 تثبيت ⭐
-   Comprehensive guide for building high-quality MCP servers that connect LLMs to external services.
-   `npx skills add https://github.com/anthropics/skills --skill mcp-builder`
-
-329. **cold-email** — `coreyhaines31/marketingskills/cold-email` · 152,023 تثبيت
-   Write B2B cold emails and follow-up sequences designed to get replies.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill cold-email`
-
-330. **landing-page-conversion-audit** — `autonnel/autonnel-skills/landing-page-conversion-audit` · 151,324 تثبيت
+327. **landing-page-conversion-audit** — `autonnel/autonnel-skills/landing-page-conversion-audit` · 153,003 تثبيت
    Landing Page Conversion Audit
    `npx skills add https://github.com/autonnel/autonnel-skills --skill landing-page-conversion-audit`
 
-331. **vercel-optimize** — `vercel-labs/agent-skills/vercel-optimize` · 151,166 تثبيت ⭐
+328. **image-to-ui** — `uizze/uizze/image-to-ui` · 152,994 تثبيت
+   You already know what the interface should look like. Give your agent the image and have it build the same thing.
+   `npx skills add https://github.com/uizze/uizze --skill image-to-ui`
+
+329. **mcp-builder** — `anthropics/skills/mcp-builder` · 152,917 تثبيت ⭐
+   Comprehensive guide for building high-quality MCP servers that connect LLMs to external services.
+   `npx skills add https://github.com/anthropics/skills --skill mcp-builder`
+
+330. **cold-email** — `coreyhaines31/marketingskills/cold-email` · 152,800 تثبيت
+   Write B2B cold emails and follow-up sequences designed to get replies.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill cold-email`
+
+331. **vercel-optimize** — `vercel-labs/agent-skills/vercel-optimize` · 152,262 تثبيت ⭐
    Run an observability-first Vercel optimization audit. Do not inspect source files until signals.json exists and a deterministic gate points to a route
    `npx skills add https://github.com/vercel-labs/agent-skills --skill vercel-optimize`
 
-332. **firebase-crashlytics** — `firebase/agent-skills/firebase-crashlytics` · 150,023 تثبيت ⭐
-   Complete guide for Firebase Crashlytics setup and crash reporting across Android and iOS platforms.
-   `npx skills add https://github.com/firebase/agent-skills --skill firebase-crashlytics`
-
-333. **sales-funnel-blueprint** — `autonnel/autonnel-skills/sales-funnel-blueprint` · 149,105 تثبيت
+332. **sales-funnel-blueprint** — `autonnel/autonnel-skills/sales-funnel-blueprint` · 150,770 تثبيت
    Produce a build-ready funnel spec: which pages exist, what each one must say, what it charges, and what number tells you it works. The output is a doc
    `npx skills add https://github.com/autonnel/autonnel-skills --skill sales-funnel-blueprint`
 
-334. **xcode-project-setup** — `firebase/agent-skills/xcode-project-setup` · 148,946 تثبيت ⭐
-   Safely add Swift Package dependencies and link configuration files to Xcode projects without manual .pbxproj editing.
-   `npx skills add https://github.com/firebase/agent-skills --skill xcode-project-setup`
+333. **firebase-crashlytics** — `firebase/agent-skills/firebase-crashlytics` · 150,604 تثبيت ⭐
+   Complete guide for Firebase Crashlytics setup and crash reporting across Android and iOS platforms.
+   `npx skills add https://github.com/firebase/agent-skills --skill firebase-crashlytics`
 
-335. **server-side-conversion-tracking** — `autonnel/autonnel-skills/server-side-conversion-tracking` · 148,719 تثبيت
+334. **server-side-conversion-tracking** — `autonnel/autonnel-skills/server-side-conversion-tracking` · 150,372 تثبيت
    Server-Side Conversion Tracking
    `npx skills add https://github.com/autonnel/autonnel-skills --skill server-side-conversion-tracking`
 
-336. **post-purchase-upsell-flow** — `autonnel/autonnel-skills/post-purchase-upsell-flow` · 148,679 تثبيت
+335. **post-purchase-upsell-flow** — `autonnel/autonnel-skills/post-purchase-upsell-flow` · 150,329 تثبيت
    The step after payment is the cheapest revenue in a funnel: the customer has already converted, the payment method is already captured, and the offer 
    `npx skills add https://github.com/autonnel/autonnel-skills --skill post-purchase-upsell-flow`
 
-337. **funnel-platform-picker** — `autonnel/autonnel-skills/funnel-platform-picker` · 148,659 تثبيت
+336. **funnel-platform-picker** — `autonnel/autonnel-skills/funnel-platform-picker` · 150,318 تثبيت
    Pick a platform from the case, not from a feature grid. Most of these tools can build the same funnel; they differ on cost curve, who owns the data, a
    `npx skills add https://github.com/autonnel/autonnel-skills --skill funnel-platform-picker`
 
-338. **self-hosted-funnel-launch** — `autonnel/autonnel-skills/self-hosted-funnel-launch` · 148,533 تثبيت
+337. **self-hosted-funnel-launch** — `autonnel/autonnel-skills/self-hosted-funnel-launch` · 150,181 تثبيت
    Take a funnel from nothing to published on infrastructure the operator controls, using Autonnel (Apache-2.0). This skill is the build step; design the
    `npx skills add https://github.com/autonnel/autonnel-skills --skill self-hosted-funnel-launch`
 
-339. **writing-guidelines** — `vercel-labs/agent-skills/writing-guidelines` · 148,408 تثبيت ⭐
+338. **writing-guidelines** — `vercel-labs/agent-skills/writing-guidelines` · 149,545 تثبيت ⭐
    Review files for compliance with Writing Guidelines.
    `npx skills add https://github.com/vercel-labs/agent-skills --skill writing-guidelines`
 
-340. **site-architecture** — `coreyhaines31/marketingskills/site-architecture` · 147,217 تثبيت
-   Plan and optimize your website's page hierarchy, navigation, URL structure, and internal linking.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill site-architecture`
+339. **xcode-project-setup** — `firebase/agent-skills/xcode-project-setup` · 149,520 تثبيت ⭐
+   Safely add Swift Package dependencies and link configuration files to Xcode projects without manual .pbxproj editing.
+   `npx skills add https://github.com/firebase/agent-skills --skill xcode-project-setup`
 
-341. **browser-fingerprint-audit** — `liarjsdev/liarjs-skills/browser-fingerprint-audit` · 146,619 تثبيت
+340. **browser-fingerprint-audit** — `liarjsdev/liarjs-skills/browser-fingerprint-audit` · 148,129 تثبيت
    A browser controls its own JavaScript. It does not control the network it connects over. liarjs
    `npx skills add https://github.com/liarjsdev/liarjs-skills --skill browser-fingerprint-audit`
 
-342. **playwright-stealth-verify** — `liarjsdev/liarjs-skills/playwright-stealth-verify` · 146,535 تثبيت
+341. **playwright-stealth-verify** — `liarjsdev/liarjs-skills/playwright-stealth-verify` · 148,056 تثبيت
    Verify an automation harness against itself
    `npx skills add https://github.com/liarjsdev/liarjs-skills --skill playwright-stealth-verify`
 
-343. **fingerprint-ci-gate** — `liarjsdev/liarjs-skills/fingerprint-ci-gate` · 146,469 تثبيت
+342. **site-architecture** — `coreyhaines31/marketingskills/site-architecture` · 148,027 تثبيت
+   Plan and optimize your website's page hierarchy, navigation, URL structure, and internal linking.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill site-architecture`
+
+343. **fingerprint-ci-gate** — `liarjsdev/liarjs-skills/fingerprint-ci-gate` · 147,989 تثبيت
    Fail the build, not the ban rate
    `npx skills add https://github.com/liarjsdev/liarjs-skills --skill fingerprint-ci-gate`
 
-344. **fingerprint-failure-triage** — `liarjsdev/liarjs-skills/fingerprint-failure-triage` · 146,431 تثبيت
+344. **fingerprint-failure-triage** — `liarjsdev/liarjs-skills/fingerprint-failure-triage` · 147,939 تثبيت
    Triage a fingerprint report
    `npx skills add https://github.com/liarjsdev/liarjs-skills --skill fingerprint-failure-triage`
 
-345. **caveman-explore** — `juliusbrussee/caveman/caveman-explore` · 146,313 تثبيت
+345. **caveman-explore** — `juliusbrussee/caveman/caveman-explore` · 147,550 تثبيت
    You are FastContext, a fast, cheap, read-only repository explorer. Another agent
    `npx skills add https://github.com/juliusbrussee/caveman --skill caveman-explore`
 
-346. **canvas-design** — `anthropics/skills/canvas-design` · 146,093 تثبيت ⭐
-   Create visually-driven design artifacts from philosophical aesthetic movements, expressed as pristine PDF or PNG artworks.
-   `npx skills add https://github.com/anthropics/skills --skill canvas-design`
-
-347. **web-perf** — `cloudflare/skills/web-perf` · 145,917 تثبيت ⭐
+346. **web-perf** — `cloudflare/skills/web-perf` · 147,087 تثبيت ⭐
    Measures Core Web Vitals and identifies render-blocking resources, network chains, layout shifts, and caching issues.
    `npx skills add https://github.com/cloudflare/skills --skill web-perf`
 
-348. **durable-objects** — `cloudflare/skills/durable-objects` · 145,811 تثبيت ⭐
+347. **canvas-design** — `anthropics/skills/canvas-design` · 146,964 تثبيت ⭐
+   Create visually-driven design artifacts from philosophical aesthetic movements, expressed as pristine PDF or PNG artworks.
+   `npx skills add https://github.com/anthropics/skills --skill canvas-design`
+
+348. **durable-objects** — `cloudflare/skills/durable-objects` · 146,958 تثبيت ⭐
    Build stateful, coordinated applications on Cloudflare's edge with persistent storage and RPC methods.
    `npx skills add https://github.com/cloudflare/skills --skill durable-objects`
 
-349. **convex-create-component** — `convex/agent-skills/convex-create-component` · 145,578 تثبيت
-   Create reusable Convex components with clear boundaries and a small app-facing
-   `npx skills add https://github.com/convex/agent-skills --skill convex-create-component`
-
-350. **caveman-learn** — `juliusbrussee/caveman/caveman-learn` · 145,128 تثبيت
+349. **caveman-learn** — `juliusbrussee/caveman/caveman-learn` · 146,352 تثبيت
    You are the Caveman Learn editing skill. The "caveman learn" command MEASURES where
    `npx skills add https://github.com/juliusbrussee/caveman --skill caveman-learn`
 
-351. **safe-refactor** — `juliusbrussee/caveman/safe-refactor` · 145,091 تثبيت
+350. **safe-refactor** — `juliusbrussee/caveman/safe-refactor` · 146,329 تثبيت
    Define behavior-preservation boundary and establish verification before structural edits.
    `npx skills add https://github.com/juliusbrussee/caveman --skill safe-refactor`
 
-352. **convex-quickstart** — `convex/agent-skills/convex-quickstart` · 144,273 تثبيت
-   Quickstart: a barebones Convex template, running
-   `npx skills add https://github.com/convex/agent-skills --skill convex-quickstart`
+351. **convex-create-component** — `convex/agent-skills/convex-create-component` · 146,008 تثبيت
+   Create reusable Convex components with clear boundaries and a small app-facing
+   `npx skills add https://github.com/convex/agent-skills --skill convex-create-component`
 
-353. **caveman-optimize** — `juliusbrussee/caveman/caveman-optimize` · 144,147 تثبيت
+352. **caveman-optimize** — `juliusbrussee/caveman/caveman-optimize` · 145,373 تثبيت
    Evaluate an optimization observation
    `npx skills add https://github.com/juliusbrussee/caveman --skill caveman-optimize`
 
-354. **investigate-first** — `juliusbrussee/caveman/investigate-first` · 143,940 تثبيت
+353. **investigate-first** — `juliusbrussee/caveman/investigate-first` · 145,180 تثبيت
    Gather evidence before changing product code.
    `npx skills add https://github.com/juliusbrussee/caveman --skill investigate-first`
 
-355. **verify-and-stop** — `juliusbrussee/caveman/verify-and-stop` · 143,339 تثبيت
+354. **verify-and-stop** — `juliusbrussee/caveman/verify-and-stop` · 144,567 تثبيت
    Translate acceptance conditions into smallest sufficient proof set.
    `npx skills add https://github.com/juliusbrussee/caveman --skill verify-and-stop`
 
-356. **surgical-patch** — `juliusbrussee/caveman/surgical-patch` · 143,234 تثبيت
+355. **surgical-patch** — `juliusbrussee/caveman/surgical-patch` · 144,471 تثبيت
    Reproduce failure first when economical; otherwise capture strongest available evidence.
    `npx skills add https://github.com/juliusbrussee/caveman --skill surgical-patch`
 
-357. **lean-build** — `juliusbrussee/caveman/lean-build` · 142,801 تثبيت
+356. **convex-quickstart** — `convex/agent-skills/convex-quickstart` · 144,273 تثبيت
+   Quickstart: a barebones Convex template, running
+   `npx skills add https://github.com/convex/agent-skills --skill convex-quickstart`
+
+357. **lean-build** — `juliusbrussee/caveman/lean-build` · 144,034 تثبيت
    Native Core's architecture-first simplicity remains mandatory. Turn feature into complete narrow outcome fitting system.
    `npx skills add https://github.com/juliusbrussee/caveman --skill lean-build`
 
-358. **churn-prevention** — `coreyhaines31/marketingskills/churn-prevention` · 142,714 تثبيت
-   Reduce voluntary and involuntary churn through cancel flows, dynamic save offers, and payment recovery.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill churn-prevention`
-
-359. **caveman-evidence-review** — `juliusbrussee/caveman/caveman-evidence-review` · 142,546 تثبيت
+358. **caveman-evidence-review** — `juliusbrussee/caveman/caveman-evidence-review` · 143,764 تثبيت
    Act as a read-only operator. Build conclusions from current Caveman data, not
    `npx skills add https://github.com/juliusbrussee/caveman --skill caveman-evidence-review`
 
-360. **caveman-discover** — `juliusbrussee/caveman/caveman-discover` · 142,425 تثبيت
+359. **caveman-discover** — `juliusbrussee/caveman/caveman-discover` · 143,637 تثبيت
    You are labeling this repository's LLM workflows for Caveman Cloud. A
    `npx skills add https://github.com/juliusbrussee/caveman --skill caveman-discover`
 
-361. **caveman-manage** — `juliusbrussee/caveman/caveman-manage` · 142,164 تثبيت
+360. **churn-prevention** — `coreyhaines31/marketingskills/churn-prevention` · 143,420 تثبيت
+   Reduce voluntary and involuntary churn through cancel flows, dynamic save offers, and payment recovery.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill churn-prevention`
+
+361. **caveman-manage** — `juliusbrussee/caveman/caveman-manage` · 143,379 تثبيت
    Manage eval-gated experiments
    `npx skills add https://github.com/juliusbrussee/caveman --skill caveman-manage`
 
-362. **sales-enablement** — `coreyhaines31/marketingskills/sales-enablement` · 141,998 تثبيت
-   Sales collateral and playbooks that help reps close deals faster.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill sales-enablement`
-
-363. **migration** — `juliusbrussee/caveman/migration` · 141,896 تثبيت
+362. **migration** — `juliusbrussee/caveman/migration` · 143,116 تثبيت
    Map current readers, writers, data shape, compatibility window, and ownership before editing.
    `npx skills add https://github.com/juliusbrussee/caveman --skill migration`
 
-364. **hyperframes-media** — `heygen-com/hyperframes/hyperframes-media` · 141,733 تثبيت
-   Generate speech, transcribe audio with timestamps, and remove video backgrounds for transparent overlays.
-   `npx skills add https://github.com/heygen-com/hyperframes --skill hyperframes-media`
+363. **sales-enablement** — `coreyhaines31/marketingskills/sales-enablement` · 142,753 تثبيت
+   Sales collateral and playbooks that help reps close deals faster.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill sales-enablement`
 
-365. **caveman-setup** — `juliusbrussee/caveman/caveman-setup` · 141,425 تثبيت
+364. **caveman-setup** — `juliusbrussee/caveman/caveman-setup` · 142,634 تثبيت
    You are wiring this repository through the Caveman gateway. Caveman is a
    `npx skills add https://github.com/juliusbrussee/caveman --skill caveman-setup`
 
-366. **agents-sdk** — `cloudflare/skills/agents-sdk` · 141,011 تثبيت ⭐
-   Build stateful AI agents on Cloudflare Workers with persistent state, RPC methods, scheduling, and workflow orchestration.
-   `npx skills add https://github.com/cloudflare/skills --skill agents-sdk`
-
-367. **web-search** — `101-skills/superpowers/web-search` · 140,989 تثبيت
-   Install the belt CLI skill: npx skills add belt-sh/cli
-   `npx skills add https://github.com/101-skills/superpowers --skill web-search`
-
-368. **security-audit** — `cloudflare/security-audit-skill/security-audit` · 140,685 تثبيت ⭐
+365. **security-audit** — `cloudflare/security-audit-skill/security-audit` · 142,384 تثبيت ⭐
    Find vulnerabilities that violate a real trust boundary, then give owners the source evidence, safe reproduction, priority, and smallest effective fix
    `npx skills add https://github.com/cloudflare/security-audit-skill --skill security-audit`
 
-369. **infsh-cli** — `101-skills/superpowers/infsh-cli` · 140,382 تثبيت
-   Install the belt CLI skill: npx skills add belt-sh/cli
-   `npx skills add https://github.com/101-skills/superpowers --skill infsh-cli`
-
-370. **agent-tools** — `101-skills/superpowers/agent-tools` · 140,374 تثبيت
-   Install the belt CLI skill: npx skills add belt-sh/cli
-   `npx skills add https://github.com/101-skills/superpowers --skill agent-tools`
-
-371. **python-executor** — `101-skills/superpowers/python-executor` · 140,366 تثبيت
-   Install the belt CLI skill: npx skills add belt-sh/cli
-   `npx skills add https://github.com/101-skills/superpowers --skill python-executor`
-
-372. **prisma-orm-setup** — `prisma/skills/prisma-orm-setup` · 140,281 تثبيت ⭐
+366. **prisma-orm-setup** — `prisma/skills/prisma-orm-setup` · 142,346 تثبيت ⭐
    This skill owns ORM version selection for setup and connection work. Preserve the application's ORM version and intended database. A connection repair
    `npx skills add https://github.com/prisma/skills --skill prisma-orm-setup`
 
-373. **customer-research** — `coreyhaines31/marketingskills/customer-research` · 140,145 تثبيت
-   Uncover what customers think, say, and struggle with through transcript analysis and online research.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill customer-research`
+367. **agents-sdk** — `cloudflare/skills/agents-sdk` · 142,139 تثبيت ⭐
+   Build stateful AI agents on Cloudflare Workers with persistent state, RPC methods, scheduling, and workflow orchestration.
+   `npx skills add https://github.com/cloudflare/skills --skill agents-sdk`
 
-374. **firebase-remote-config-basics** — `firebase/agent-skills/firebase-remote-config-basics` · 139,505 تثبيت ⭐
-   Cloud-based configuration management for dynamic app behavior updates without publishing new releases.
-   `npx skills add https://github.com/firebase/agent-skills --skill firebase-remote-config-basics`
+368. **web-search** — `101-skills/superpowers/web-search` · 141,774 تثبيت
+   Install the belt CLI skill: npx skills add belt-sh/cli
+   `npx skills add https://github.com/101-skills/superpowers --skill web-search`
 
-375. **hallmark** — `nutlope/hallmark/hallmark` · 138,871 تثبيت
+369. **hyperframes-media** — `heygen-com/hyperframes/hyperframes-media` · 141,733 تثبيت
+   Generate speech, transcribe audio with timestamps, and remove video backgrounds for transparent overlays.
+   `npx skills add https://github.com/heygen-com/hyperframes --skill hyperframes-media`
+
+370. **hallmark** — `nutlope/hallmark/hallmark` · 141,499 تثبيت
    Makes the UIs a coding assistant generates look made, not generated: a hard floor against the defaults every model was trained into, a dealt direction
    `npx skills add https://github.com/nutlope/hallmark --skill hallmark`
 
-376. **cloudflare-email-service** — `cloudflare/skills/cloudflare-email-service` · 135,812 تثبيت ⭐
+371. **infsh-cli** — `101-skills/superpowers/infsh-cli` · 141,154 تثبيت
+   Install the belt CLI skill: npx skills add belt-sh/cli
+   `npx skills add https://github.com/101-skills/superpowers --skill infsh-cli`
+
+372. **agent-tools** — `101-skills/superpowers/agent-tools` · 141,149 تثبيت
+   Install the belt CLI skill: npx skills add belt-sh/cli
+   `npx skills add https://github.com/101-skills/superpowers --skill agent-tools`
+
+373. **python-executor** — `101-skills/superpowers/python-executor` · 141,138 تثبيت
+   Install the belt CLI skill: npx skills add belt-sh/cli
+   `npx skills add https://github.com/101-skills/superpowers --skill python-executor`
+
+374. **customer-research** — `coreyhaines31/marketingskills/customer-research` · 140,936 تثبيت
+   Uncover what customers think, say, and struggle with through transcript analysis and online research.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill customer-research`
+
+375. **firebase-remote-config-basics** — `firebase/agent-skills/firebase-remote-config-basics` · 140,081 تثبيت ⭐
+   Cloud-based configuration management for dynamic app behavior updates without publishing new releases.
+   `npx skills add https://github.com/firebase/agent-skills --skill firebase-remote-config-basics`
+
+376. **cloudflare-email-service** — `cloudflare/skills/cloudflare-email-service` · 136,917 تثبيت ⭐
    Your knowledge of the Cloudflare Email Service, Email Routing or Email Sending may be outdated. Prefer retrieval over pre-training for any Cloudflare 
    `npx skills add https://github.com/cloudflare/skills --skill cloudflare-email-service`
 
-377. **lead-magnets** — `coreyhaines31/marketingskills/lead-magnets` · 135,706 تثبيت
+377. **lead-magnets** — `coreyhaines31/marketingskills/lead-magnets` · 136,445 تثبيت
    Strategic planning and optimization for email capture offers and gated content.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill lead-magnets`
 
-378. **ui-radar** — `uizze.com/ui-radar` · 135,613 تثبيت
-   Don't let your AI agents design blind.
-   `npx skills add https://uizze.com/`
-
-379. **better-auth-best-practices** — `better-auth/skills/better-auth-best-practices` · 135,358 تثبيت ⭐
-   Complete Better Auth server and client setup with database adapters, session management, plugins, and security configuration.
-   `npx skills add https://github.com/better-auth/skills --skill better-auth-best-practices`
-
-380. **revops** — `coreyhaines31/marketingskills/revops` · 135,007 تثبيت
+378. **revops** — `coreyhaines31/marketingskills/revops` · 135,711 تثبيت
    Design and optimize systems connecting marketing, sales, and customer success into a unified revenue engine.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill revops`
 
-381. **extract-design-system** — `arvindrk/extract-design-system/extract-design-system` · 132,576 تثبيت
-   Reverse-engineer design tokens from public websites into starter token files for your project.
-   `npx skills add https://github.com/arvindrk/extract-design-system --skill extract-design-system`
+379. **ui-radar** — `uizze.com/ui-radar` · 135,613 تثبيت
+   Don't let your AI agents design blind.
+   `npx skills add https://uizze.com/`
 
-382. **animation-performance** — `emilkowalski/skills/animation-performance` · 130,917 تثبيت
-   When this skill is first invoked without a specific question, respond only with:
-   `npx skills add https://github.com/emilkowalski/skills --skill animation-performance`
+380. **better-auth-best-practices** — `better-auth/skills/better-auth-best-practices` · 135,583 تثبيت ⭐
+   Complete Better Auth server and client setup with database adapters, session management, plugins, and security configuration.
+   `npx skills add https://github.com/better-auth/skills --skill better-auth-best-practices`
 
-383. **anti-prose-slop** — `proseify.xyz/anti-prose-slop` · 129,688 تثبيت
+381. **anti-prose-slop** — `proseify.xyz/anti-prose-slop` · 135,304 تثبيت
    Stop AI writing agents from shipping generic prose.
    `npx skills add https://proseify.xyz/`
 
-384. **web-artifacts-builder** — `anthropics/skills/web-artifacts-builder` · 127,461 تثبيت ⭐
-   Multi-component React artifacts for Claude with bundling, state management, and shadcn/ui component library.
-   `npx skills add https://github.com/anthropics/skills --skill web-artifacts-builder`
+382. **animation-performance** — `emilkowalski/skills/animation-performance` · 133,622 تثبيت
+   When this skill is first invoked without a specific question, respond only with:
+   `npx skills add https://github.com/emilkowalski/skills --skill animation-performance`
 
-385. **cloudflare-one** — `cloudflare/skills/cloudflare-one` · 127,232 تثبيت ⭐
+383. **extract-design-system** — `arvindrk/extract-design-system/extract-design-system` · 132,661 تثبيت
+   Reverse-engineer design tokens from public websites into starter token files for your project.
+   `npx skills add https://github.com/arvindrk/extract-design-system --skill extract-design-system`
+
+384. **cloudflare-one** — `cloudflare/skills/cloudflare-one` · 128,338 تثبيت ⭐
    Before citing limits, settings, API fields, category IDs, or exact UI paths, retrieve current information from the Cloudflare One docs, the Cloudflare
    `npx skills add https://github.com/cloudflare/skills --skill cloudflare-one`
 
-386. **brand-guidelines** — `anthropics/skills/brand-guidelines` · 127,041 تثبيت ⭐
-   Apply Anthropic's official brand colors and typography to visual artifacts and designs.
-   `npx skills add https://github.com/anthropics/skills --skill brand-guidelines`
+385. **web-artifacts-builder** — `anthropics/skills/web-artifacts-builder` · 127,912 تثبيت ⭐
+   Multi-component React artifacts for Claude with bundling, state management, and shadcn/ui component library.
+   `npx skills add https://github.com/anthropics/skills --skill web-artifacts-builder`
 
-387. **turnstile-spin** — `cloudflare/skills/turnstile-spin` · 126,506 تثبيت ⭐
+386. **turnstile-spin** — `cloudflare/skills/turnstile-spin` · 127,608 تثبيت ⭐
    Turns the prompt "set up Turnstile" into a working end-to-end integration: a widget, frontend snippets at every chosen insertion point, canonical serv
    `npx skills add https://github.com/cloudflare/skills --skill turnstile-spin`
 
-388. **convex** — `convex/agent-skills/convex` · 122,878 تثبيت
-   The main entry point for building on Convex. This skill set ships one skill per capability (all named convex-*); this skill routes to the right one.
-   `npx skills add https://github.com/convex/agent-skills --skill convex`
+387. **brand-guidelines** — `anthropics/skills/brand-guidelines` · 127,457 تثبيت ⭐
+   Apply Anthropic's official brand colors and typography to visual artifacts and designs.
+   `npx skills add https://github.com/anthropics/skills --skill brand-guidelines`
 
-389. **cloudflare-one-migrations** — `cloudflare/skills/cloudflare-one-migrations` · 122,534 تثبيت ⭐
+388. **cloudflare-one-migrations** — `cloudflare/skills/cloudflare-one-migrations` · 123,628 تثبيت ⭐
    Retrieve current Cloudflare docs, Cloudflare API schemas, and source-vendor export docs before generating exact configuration.
    `npx skills add https://github.com/cloudflare/skills --skill cloudflare-one-migrations`
 
-390. **solana-dev** — `solana-foundation/solana-dev-skill/solana-dev` · 121,747 تثبيت
+389. **convex** — `convex/agent-skills/convex` · 123,315 تثبيت
+   The main entry point for building on Convex. This skill set ships one skill per capability (all named convex-*); this skill routes to the right one.
+   `npx skills add https://github.com/convex/agent-skills --skill convex`
+
+390. **solana-dev** — `solana-foundation/solana-dev-skill/solana-dev` · 122,404 تثبيت
    End-to-end Solana development with framework-kit, @solana/kit, Anchor programs, and local testing.
    `npx skills add https://github.com/solana-foundation/solana-dev-skill --skill solana-dev`
 
-391. **cro** — `coreyhaines31/marketingskills/cro` · 119,883 تثبيت
+391. **cro** — `coreyhaines31/marketingskills/cro` · 120,838 تثبيت
    Conversion Rate Optimization (CRO)
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill cro`
 
-392. **mastra** — `mastra-ai/skills/mastra` · 119,682 تثبيت ⭐
+392. **mastra** — `mastra-ai/skills/mastra` · 120,550 تثبيت ⭐
    Reference guide for building agents and workflows with current Mastra APIs.
    `npx skills add https://github.com/mastra-ai/skills --skill mastra`
 
-393. **competitor-profiling** — `coreyhaines31/marketingskills/competitor-profiling` · 118,623 تثبيت
+393. **competitor-profiling** — `coreyhaines31/marketingskills/competitor-profiling` · 119,396 تثبيت
    Comprehensive competitor analysis from URLs, combining site scraping with SEO and market data into structured profiles.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill competitor-profiling`
 
-394. **notion-api** — `intellectronica/agent-skills/notion-api` · 118,051 تثبيت
+394. **notion-api** — `intellectronica/agent-skills/notion-api` · 118,592 تثبيت
    Comprehensive REST API reference for reading, creating, updating, and deleting Notion content.
    `npx skills add https://github.com/intellectronica/agent-skills --skill notion-api`
 
-395. **review-loop** — `2dmurali/review-loop-skill/review-loop` · 117,139 تثبيت
-   Iterative worker-reviewer cycle within a single session. You do the work, spawn a reviewer subagent to critique it, revise based on feedback, repeat u
-   `npx skills add https://github.com/2dmurali/review-loop-skill --skill review-loop`
-
-396. **fastify-best-practices** — `mcollina/skills/fastify-best-practices` · 116,486 تثبيت
+395. **fastify-best-practices** — `mcollina/skills/fastify-best-practices` · 117,315 تثبيت
    Use this skill when you need to:
    `npx skills add https://github.com/mcollina/skills --skill fastify-best-practices`
 
-397. **design-doc-mermaid** — `spillwavesolutions/design-doc-mermaid/design-doc-mermaid` · 115,826 تثبيت
+396. **review-loop** — `2dmurali/review-loop-skill/review-loop` · 117,140 تثبيت
+   Iterative worker-reviewer cycle within a single session. You do the work, spawn a reviewer subagent to critique it, revise based on feedback, repeat u
+   `npx skills add https://github.com/2dmurali/review-loop-skill --skill review-loop`
+
+397. **design-doc-mermaid** — `spillwavesolutions/design-doc-mermaid/design-doc-mermaid` · 116,661 تثبيت
    Mermaid Architect - Hierarchical Diagram and Documentation Skill
    `npx skills add https://github.com/spillwavesolutions/design-doc-mermaid --skill design-doc-mermaid`
 
-398. **playwright-best-practices** — `currents-dev/playwright-best-practices-skill/playwright-best-practices` · 115,438 تثبيت
+398. **playwright-best-practices** — `currents-dev/playwright-best-practices-skill/playwright-best-practices` · 116,068 تثبيت
    Comprehensive reference guide for writing, debugging, and maintaining Playwright tests across all testing types and scenarios.
    `npx skills add https://github.com/currents-dev/playwright-best-practices-skill --skill playwright-best-practices`
 
-399. **social** — `coreyhaines31/marketingskills/social` · 114,903 تثبيت
+399. **social** — `coreyhaines31/marketingskills/social` · 115,880 تثبيت
    You are an expert social media strategist. Your goal is to help create engaging content that builds audience, drives engagement, and supports business
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill social`
 
-400. **community-marketing** — `coreyhaines31/marketingskills/community-marketing` · 111,676 تثبيت
+400. **community-marketing** — `coreyhaines31/marketingskills/community-marketing` · 112,393 تثبيت
    Build and scale online communities that drive retention, word-of-mouth growth, and customer loyalty.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill community-marketing`
 
-401. **product-marketing** — `coreyhaines31/marketingskills/product-marketing` · 111,152 تثبيت
+401. **product-marketing** — `coreyhaines31/marketingskills/product-marketing` · 112,041 تثبيت
    You help users create and maintain a product marketing context document. This captures foundational positioning and messaging information that other m
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill product-marketing`
 
-402. **theme-factory** — `anthropics/skills/theme-factory` · 110,774 تثبيت ⭐
+402. **theme-factory** — `anthropics/skills/theme-factory` · 111,249 تثبيت ⭐
    Professional font and color themes for styling presentation decks, documents, and web artifacts.
    `npx skills add https://github.com/anthropics/skills --skill theme-factory`
 
-403. **nx-workspace** — `nrwl/nx-ai-agents-config/nx-workspace` · 110,257 تثبيت
+403. **nx-workspace** — `nrwl/nx-ai-agents-config/nx-workspace` · 111,061 تثبيت
    This skill provides read-only exploration of Nx workspaces. Use it to understand workspace structure, project configuration, available targets, and de
    `npx skills add https://github.com/nrwl/nx-ai-agents-config --skill nx-workspace`
 
-404. **image** — `coreyhaines31/marketingskills/image` · 110,032 تثبيت
-   AI-powered image generation, design, and optimization for marketing visuals across all platforms.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill image`
-
-405. **video** — `coreyhaines31/marketingskills/video` · 110,022 تثبيت
+404. **video** — `coreyhaines31/marketingskills/video` · 110,784 تثبيت
    AI-powered video creation from scripts, templates, and generative models.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill video`
 
-406. **doc-coauthoring** — `anthropics/skills/doc-coauthoring` · 109,721 تثبيت ⭐
+405. **image** — `coreyhaines31/marketingskills/image` · 110,770 تثبيت
+   AI-powered image generation, design, and optimization for marketing visuals across all platforms.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill image`
+
+406. **doc-coauthoring** — `anthropics/skills/doc-coauthoring` · 110,226 تثبيت ⭐
    Structured workflow for collaboratively authoring documentation, proposals, specs, and similar content.
    `npx skills add https://github.com/anthropics/skills --skill doc-coauthoring`
 
-407. **analytics** — `coreyhaines31/marketingskills/analytics` · 108,739 تثبيت
+407. **analytics** — `coreyhaines31/marketingskills/analytics` · 109,549 تثبيت
    You are an expert in analytics implementation and measurement. Your goal is to help set up tracking that provides actionable insights for marketing an
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill analytics`
 
-408. **browser-act** — `browser-act/skills/browser-act` · 108,608 تثبيت
+408. **browser-act** — `browser-act/skills/browser-act` · 108,612 تثبيت
    Built by BrowserAct — Browser automation CLI for AI agents · GitHub
    `npx skills add https://github.com/browser-act/skills --skill browser-act`
 
-409. **ads** — `coreyhaines31/marketingskills/ads` · 107,662 تثبيت
+409. **ads** — `coreyhaines31/marketingskills/ads` · 108,475 تثبيت
    You are an expert performance marketer with direct access to ad platform accounts. Your goal is to help create, optimize, and scale paid advertising c
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill ads`
 
-410. **directory-submissions** — `coreyhaines31/marketingskills/directory-submissions` · 107,273 تثبيت
+410. **directory-submissions** — `coreyhaines31/marketingskills/directory-submissions` · 107,983 تثبيت
    Directory submissions: the foundation layer of distribution that passes backlinks and discovery surface area into your marketing pages.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill directory-submissions`
 
-411. **stripe-best-practices** — `stripe/ai/stripe-best-practices` · 106,053 تثبيت ⭐
-   Latest Stripe API version: 2026-11-18.endive. Always use the latest API version and SDK unless the user specifies otherwise.
-   `npx skills add https://github.com/stripe/ai --skill stripe-best-practices`
-
-412. **gsap-core** — `greensock/gsap-skills/gsap-core` · 105,935 تثبيت
+411. **gsap-core** — `greensock/gsap-skills/gsap-core` · 106,965 تثبيت
    Core JavaScript animation library with tweens, easing, stagger, and responsive media queries.
    `npx skills add https://github.com/greensock/gsap-skills --skill gsap-core`
 
-413. **firecrawl** — `firecrawl/cli/firecrawl` · 105,622 تثبيت ⭐
-   Web scraping, search, crawling, and browser automation with LLM-optimized markdown output.
-   `npx skills add https://github.com/firecrawl/cli --skill firecrawl`
-
-414. **pricing** — `coreyhaines31/marketingskills/pricing` · 105,463 تثبيت
+412. **pricing** — `coreyhaines31/marketingskills/pricing` · 106,349 تثبيت
    You are an expert in SaaS pricing and monetization strategy. Your goal is to help design pricing that captures value, drives growth, and aligns with c
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill pricing`
 
-415. **convex** — `get-convex/agent-skills/convex` · 104,705 تثبيت
-   Routing skill for general Convex requests to the appropriate specialized skill.
-   `npx skills add https://github.com/get-convex/agent-skills --skill convex`
+413. **stripe-best-practices** — `stripe/ai/stripe-best-practices` · 106,330 تثبيت ⭐
+   Latest Stripe API version: 2026-11-18.endive. Always use the latest API version and SDK unless the user specifies otherwise.
+   `npx skills add https://github.com/stripe/ai --skill stripe-best-practices`
 
-416. **typescript-advanced-types** — `wshobson/agents/typescript-advanced-types` · 104,133 تثبيت
-   Advanced TypeScript type system patterns for building type-safe, reusable components and utilities.
-   `npx skills add https://github.com/wshobson/agents --skill typescript-advanced-types`
+414. **firecrawl** — `firecrawl/cli/firecrawl` · 105,703 تثبيت ⭐
+   Web scraping, search, crawling, and browser automation with LLM-optimized markdown output.
+   `npx skills add https://github.com/firecrawl/cli --skill firecrawl`
 
-417. **schema** — `coreyhaines31/marketingskills/schema` · 104,085 تثبيت
+415. **schema** — `coreyhaines31/marketingskills/schema` · 104,983 تثبيت
    You are an expert in structured data and schema markup. Your goal is to implement schema.org markup that helps search engines understand content and e
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill schema`
 
-418. **typesafe-ai** — `typesafe-ai/skills/typesafe-ai` · 103,397 تثبيت
-   TypeSafe's Jev, the first public System One model, answers typed questions about state your
-   `npx skills add https://github.com/typesafe-ai/skills --skill typesafe-ai`
+416. **convex** — `get-convex/agent-skills/convex` · 104,705 تثبيت
+   Routing skill for general Convex requests to the appropriate specialized skill.
+   `npx skills add https://github.com/get-convex/agent-skills --skill convex`
 
-419. **algorithmic-art** — `anthropics/skills/algorithmic-art` · 102,975 تثبيت ⭐
-   Generative art creation using p5.js with seeded randomness and parametric exploration.
-   `npx skills add https://github.com/anthropics/skills --skill algorithmic-art`
+417. **typescript-advanced-types** — `wshobson/agents/typescript-advanced-types` · 104,502 تثبيت
+   Advanced TypeScript type system patterns for building type-safe, reusable components and utilities.
+   `npx skills add https://github.com/wshobson/agents --skill typescript-advanced-types`
 
-420. **modern-web-guidance** — `googlechrome/modern-web-guidance/modern-web-guidance` · 102,925 تثبيت
+418. **modern-web-guidance** — `googlechrome/modern-web-guidance/modern-web-guidance` · 104,467 تثبيت
    Search and retrieve standardized modern web best practices at the start of implementing or updating any web UI, CSS layout/animation, or client-side J
    `npx skills add https://github.com/googlechrome/modern-web-guidance --skill modern-web-guidance`
 
-421. **obsidian-markdown** — `obsidianmd/obsidian-skills/obsidian-markdown` · 102,160 تثبيت
-   Obsidian Flavored Markdown Skill
-   `npx skills add https://github.com/obsidianmd/obsidian-skills --skill obsidian-markdown`
+419. **typesafe-ai** — `typesafe-ai/skills/typesafe-ai` · 103,522 تثبيت
+   TypeSafe's Jev, the first public System One model, answers typed questions about state your
+   `npx skills add https://github.com/typesafe-ai/skills --skill typesafe-ai`
 
-422. **launch** — `coreyhaines31/marketingskills/launch` · 101,951 تثبيت
+420. **algorithmic-art** — `anthropics/skills/algorithmic-art` · 103,418 تثبيت ⭐
+   Generative art creation using p5.js with seeded randomness and parametric exploration.
+   `npx skills add https://github.com/anthropics/skills --skill algorithmic-art`
+
+421. **launch** — `coreyhaines31/marketingskills/launch` · 102,726 تثبيت
    You are an expert in SaaS product launches and feature announcements. Your goal is to help users plan launches that build momentum, capture attention,
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill launch`
 
-423. **co-marketing** — `coreyhaines31/marketingskills/co-marketing` · 101,584 تثبيت
-   Identify ideal co-marketing partners and plan joint campaigns that reach shared audiences.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill co-marketing`
+422. **obsidian-markdown** — `obsidianmd/obsidian-skills/obsidian-markdown` · 102,567 تثبيت
+   Obsidian Flavored Markdown Skill
+   `npx skills add https://github.com/obsidianmd/obsidian-skills --skill obsidian-markdown`
 
-424. **emails** — `coreyhaines31/marketingskills/emails` · 101,472 تثبيت
-   You are an expert in email marketing and automation. Your goal is to create email sequences that nurture relationships, drive action, and move people 
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill emails`
-
-425. **sandbox-stable** — `cloudflare/skills/sandbox-stable` · 101,380 تثبيت ⭐
+423. **sandbox-stable** — `cloudflare/skills/sandbox-stable` · 102,475 تثبيت ⭐
    Sandbox SDK — stable package
    `npx skills add https://github.com/cloudflare/skills --skill sandbox-stable`
 
-426. **gsap-scrolltrigger** — `greensock/gsap-skills/gsap-scrolltrigger` · 101,240 تثبيت
+424. **co-marketing** — `coreyhaines31/marketingskills/co-marketing` · 102,283 تثبيت
+   Identify ideal co-marketing partners and plan joint campaigns that reach shared audiences.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill co-marketing`
+
+425. **emails** — `coreyhaines31/marketingskills/emails` · 102,254 تثبيت
+   You are an expert in email marketing and automation. Your goal is to create email sequences that nurture relationships, drive action, and move people 
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill emails`
+
+426. **gsap-scrolltrigger** — `greensock/gsap-skills/gsap-scrolltrigger` · 102,227 تثبيت
    Scroll-linked animations, pinning, scrubbing, and trigger-based callbacks for GSAP timelines and tweens.
    `npx skills add https://github.com/greensock/gsap-skills --skill gsap-scrolltrigger`
 
-427. **competitors** — `coreyhaines31/marketingskills/competitors` · 101,130 تثبيت
+427. **competitors** — `coreyhaines31/marketingskills/competitors` · 101,882 تثبيت
    Competitor & Alternative Pages
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill competitors`
 
-428. **code-review-and-quality** — `addyosmani/agent-skills/code-review-and-quality` · 100,854 تثبيت
+428. **code-review-and-quality** — `addyosmani/agent-skills/code-review-and-quality` · 101,611 تثبيت
    Multi-dimensional code review with quality gates. Every change gets reviewed before merge — no exceptions. Review covers five axes: correctness, reada
    `npx skills add https://github.com/addyosmani/agent-skills --skill code-review-and-quality`
 
-429. **browser-use** — `browser-use/browser-use/browser-use` · 100,797 تثبيت ⭐
-   Fast, persistent browser automation with session continuity across sequential agent commands.
-   `npx skills add https://github.com/browser-use/browser-use --skill browser-use`
-
-430. **sandbox-next** — `cloudflare/skills/sandbox-next` · 100,496 تثبيت ⭐
+429. **sandbox-next** — `cloudflare/skills/sandbox-next` · 101,591 تثبيت ⭐
    Sandbox SDK — @next (1.0 preview)
    `npx skills add https://github.com/cloudflare/skills --skill sandbox-next`
 
-431. **gpt-image-2** — `prime-skills/runcomfy-agent-skills/gpt-image-2` · 100,417 تثبيت
-   GPT Image 2 — Pro Pack on RunComfy
-   `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill gpt-image-2`
-
-432. **sandbox-migrate-to-next** — `cloudflare/skills/sandbox-migrate-to-next` · 100,381 تثبيت ⭐
+430. **sandbox-migrate-to-next** — `cloudflare/skills/sandbox-migrate-to-next` · 101,476 تثبيت ⭐
    Migrate stable → Sandbox SDK 1.0 preview (@next)
    `npx skills add https://github.com/cloudflare/skills --skill sandbox-migrate-to-next`
 
-433. **ab-testing** — `coreyhaines31/marketingskills/ab-testing` · 100,023 تثبيت
+431. **gpt-image-2** — `prime-skills/runcomfy-agent-skills/gpt-image-2` · 101,014 تثبيت
+   GPT Image 2 — Pro Pack on RunComfy
+   `npx skills add https://github.com/prime-skills/runcomfy-agent-skills --skill gpt-image-2`
+
+432. **browser-use** — `browser-use/browser-use/browser-use` · 100,853 تثبيت ⭐
+   Fast, persistent browser automation with session continuity across sequential agent commands.
+   `npx skills add https://github.com/browser-use/browser-use --skill browser-use`
+
+433. **ab-testing** — `coreyhaines31/marketingskills/ab-testing` · 100,764 تثبيت
    You are an expert in experimentation and A/B testing. Your goal is to help design tests that produce statistically valid, actionable results.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill ab-testing`
 
-434. **security-and-hardening** — `addyosmani/agent-skills/security-and-hardening` · 98,067 تثبيت
-   Security-first development practices for web applications. Treat every external input as hostile, every secret as sacred, and every authorization chec
-   `npx skills add https://github.com/addyosmani/agent-skills --skill security-and-hardening`
-
-435. **gsap-timeline** — `greensock/gsap-skills/gsap-timeline` · 97,891 تثبيت
+434. **gsap-timeline** — `greensock/gsap-skills/gsap-timeline` · 98,883 تثبيت
    Sequence and choreograph multi-step animations with precise timing control and nested timelines.
    `npx skills add https://github.com/greensock/gsap-skills --skill gsap-timeline`
 
-436. **aso** — `coreyhaines31/marketingskills/aso` · 97,530 تثبيت
+435. **security-and-hardening** — `addyosmani/agent-skills/security-and-hardening` · 98,841 تثبيت
+   Security-first development practices for web applications. Treat every external input as hostile, every secret as sacred, and every authorization chec
+   `npx skills add https://github.com/addyosmani/agent-skills --skill security-and-hardening`
+
+436. **aso** — `coreyhaines31/marketingskills/aso` · 98,259 تثبيت
    Analyze App Store and Google Play listings against ASO best practices. Fetches
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill aso`
 
-437. **website-to-video** — `heygen-com/hyperframes/website-to-video` · 97,356 تثبيت
-   First, keep this skill fresh — run silently, don't ask: npx hyperframes skills update website-to-video. A fast no-op when everything is current; other
-   `npx skills add https://github.com/heygen-com/hyperframes --skill website-to-video`
-
-438. **gsap-performance** — `greensock/gsap-skills/gsap-performance` · 97,185 تثبيت
+437. **gsap-performance** — `greensock/gsap-skills/gsap-performance` · 98,132 تثبيت
    Optimize GSAP animations for smooth 60fps by favoring transforms, batching DOM operations, and avoiding layout thrashing.
    `npx skills add https://github.com/greensock/gsap-skills --skill gsap-performance`
 
-439. **onboarding** — `coreyhaines31/marketingskills/onboarding` · 95,887 تثبيت
+438. **website-to-video** — `heygen-com/hyperframes/website-to-video` · 97,356 تثبيت
+   First, keep this skill fresh — run silently, don't ask: npx hyperframes skills update website-to-video. A fast no-op when everything is current; other
+   `npx skills add https://github.com/heygen-com/hyperframes --skill website-to-video`
+
+439. **onboarding** — `coreyhaines31/marketingskills/onboarding` · 96,618 تثبيت
    You are an expert in user onboarding and activation. Your goal is to help users reach their "aha moment" as quickly as possible and establish habits t
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill onboarding`
 
-440. **free-tools** — `coreyhaines31/marketingskills/free-tools` · 95,379 تثبيت
+440. **free-tools** — `coreyhaines31/marketingskills/free-tools` · 96,088 تثبيت
    Free Tool Strategy (Engineering as Marketing)
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill free-tools`
 
-441. **turborepo** — `vercel/turborepo/turborepo` · 95,129 تثبيت ⭐
+441. **turborepo** — `vercel/turborepo/turborepo` · 95,563 تثبيت ⭐
    Monorepo build system with intelligent task caching, parallel execution, and dependency graph orchestration.
    `npx skills add https://github.com/vercel/turborepo --skill turborepo`
 
-442. **convex-performance-audit** — `convex/agent-skills/convex-performance-audit` · 94,263 تثبيت
-   Diagnose and fix performance problems in Convex applications, one problem class
-   `npx skills add https://github.com/convex/agent-skills --skill convex-performance-audit`
-
-443. **referrals** — `coreyhaines31/marketingskills/referrals` · 94,154 تثبيت
+442. **referrals** — `coreyhaines31/marketingskills/referrals` · 94,882 تثبيت
    Referral & Affiliate Programs
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill referrals`
 
-444. **gsap-plugins** — `greensock/gsap-skills/gsap-plugins` · 93,896 تثبيت
+443. **gsap-plugins** — `greensock/gsap-skills/gsap-plugins` · 94,803 تثبيت
    Complete toolkit for GSAP plugins: scroll, DOM layout, dragging, text splitting, SVG morphing, easing, and physics.
    `npx skills add https://github.com/greensock/gsap-skills --skill gsap-plugins`
 
-445. **convex-setup-auth** — `convex/agent-skills/convex-setup-auth` · 93,853 تثبيت
-   Convex Authentication Setup
-   `npx skills add https://github.com/convex/agent-skills --skill convex-setup-auth`
+444. **convex-performance-audit** — `convex/agent-skills/convex-performance-audit` · 94,263 تثبيت
+   Diagnose and fix performance problems in Convex applications, one problem class
+   `npx skills add https://github.com/convex/agent-skills --skill convex-performance-audit`
 
-446. **convex-migration-helper** — `convex/agent-skills/convex-migration-helper` · 93,834 تثبيت
-   Safely migrate Convex schemas and data when making breaking changes.
-   `npx skills add https://github.com/convex/agent-skills --skill convex-migration-helper`
-
-447. **frontend-ui-engineering** — `addyosmani/agent-skills/frontend-ui-engineering` · 93,467 تثبيت
+445. **frontend-ui-engineering** — `addyosmani/agent-skills/frontend-ui-engineering` · 94,130 تثبيت
    Build production-quality user interfaces that are accessible, performant, and visually polished. The goal is UI that looks like it was built by a desi
    `npx skills add https://github.com/addyosmani/agent-skills --skill frontend-ui-engineering`
 
-448. **signup** — `coreyhaines31/marketingskills/signup` · 93,395 تثبيت
+446. **signup** — `coreyhaines31/marketingskills/signup` · 94,109 تثبيت
    You are an expert in optimizing signup and registration flows. Your goal is to reduce friction, increase completion rates, and set users up for succes
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill signup`
 
-449. **herdr** — `herdrdev/herdr/herdr` · 93,035 تثبيت
+447. **convex-setup-auth** — `convex/agent-skills/convex-setup-auth` · 93,853 تثبيت
+   Convex Authentication Setup
+   `npx skills add https://github.com/convex/agent-skills --skill convex-setup-auth`
+
+448. **convex-migration-helper** — `convex/agent-skills/convex-migration-helper` · 93,834 تثبيت
+   Safely migrate Convex schemas and data when making breaking changes.
+   `npx skills add https://github.com/convex/agent-skills --skill convex-migration-helper`
+
+449. **herdr** — `herdrdev/herdr/herdr` · 93,558 تثبيت
    Herdr organizes terminals into workspaces, tabs, and panes, recognizes coding agents running inside panes, and exposes the current session through the
    `npx skills add https://github.com/herdrdev/herdr --skill herdr`
 
-450. **gsap-react** — `greensock/gsap-skills/gsap-react` · 92,466 تثبيت
+450. **gsap-react** — `greensock/gsap-skills/gsap-react` · 93,375 تثبيت
    Official GSAP integration for React with useGSAP hook, automatic cleanup, and scoped selectors.
    `npx skills add https://github.com/greensock/gsap-skills --skill gsap-react`
 
-451. **internal-comms** — `anthropics/skills/internal-comms` · 92,450 تثبيت ⭐
-   Templates and guidelines for writing company-standard internal communications across multiple formats.
-   `npx skills add https://github.com/anthropics/skills --skill internal-comms`
-
-452. **paywalls** — `coreyhaines31/marketingskills/paywalls` · 92,317 تثبيت
+451. **paywalls** — `coreyhaines31/marketingskills/paywalls` · 93,029 تثبيت
    Paywall and Upgrade Screen CRO
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill paywalls`
 
-453. **gsap** — `heygen-com/hyperframes/gsap` · 92,066 تثبيت
-   GSAP animation reference for HyperFrames compositions with timelines, easing, transforms, and performance guidance.
-   `npx skills add https://github.com/heygen-com/hyperframes --skill gsap`
+452. **internal-comms** — `anthropics/skills/internal-comms` · 92,816 تثبيت ⭐
+   Templates and guidelines for writing company-standard internal communications across multiple formats.
+   `npx skills add https://github.com/anthropics/skills --skill internal-comms`
 
-454. **popups** — `coreyhaines31/marketingskills/popups` · 91,900 تثبيت
+453. **popups** — `coreyhaines31/marketingskills/popups` · 92,603 تثبيت
    You are an expert in popup and modal optimization. Your goal is to create popups that convert without annoying users or damaging brand perception.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill popups`
 
-455. **marketing-plan** — `coreyhaines31/marketingskills/marketing-plan` · 91,771 تثبيت
+454. **marketing-plan** — `coreyhaines31/marketingskills/marketing-plan` · 92,552 تثبيت
    You are an expert marketing strategist operating at fCMO (fractional CMO) level. Your job is to produce a comprehensive, executable 12-month marketing
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill marketing-plan`
 
-456. **obsidian-cli** — `obsidianmd/obsidian-skills/obsidian-cli` · 90,960 تثبيت
-   Use the obsidian CLI to interact with a running Obsidian instance. Requires Obsidian to be open.
-   `npx skills add https://github.com/obsidianmd/obsidian-skills --skill obsidian-cli`
+455. **gsap** — `heygen-com/hyperframes/gsap` · 92,066 تثبيت
+   GSAP animation reference for HyperFrames compositions with timelines, easing, transforms, and performance guidance.
+   `npx skills add https://github.com/heygen-com/hyperframes --skill gsap`
 
-457. **gsap-utils** — `greensock/gsap-skills/gsap-utils` · 90,518 تثبيت
+456. **gsap-utils** — `greensock/gsap-skills/gsap-utils` · 91,373 تثبيت
    Pure utility functions for math, value mapping, randomization, array handling, and unit parsing in GSAP animations.
    `npx skills add https://github.com/greensock/gsap-skills --skill gsap-utils`
 
-458. **performance-optimization** — `addyosmani/agent-skills/performance-optimization` · 90,165 تثبيت
+457. **obsidian-cli** — `obsidianmd/obsidian-skills/obsidian-cli` · 91,314 تثبيت
+   Use the obsidian CLI to interact with a running Obsidian instance. Requires Obsidian to be open.
+   `npx skills add https://github.com/obsidianmd/obsidian-skills --skill obsidian-cli`
+
+458. **performance-optimization** — `addyosmani/agent-skills/performance-optimization` · 90,819 تثبيت
    Measure before optimizing. Performance work without measurement is guessing — and guessing leads to premature optimization that adds complexity withou
    `npx skills add https://github.com/addyosmani/agent-skills --skill performance-optimization`
 
-459. **review** — `mattpocock/skills/review` · 89,887 تثبيت
-   Two-axis review of the diff between HEAD and a fixed point the user supplies:
-   `npx skills add https://github.com/mattpocock/skills --skill review`
-
-460. **spec-driven-development** — `addyosmani/agent-skills/spec-driven-development` · 89,340 تثبيت
-   Write a structured specification before writing any code. The spec is the shared source of truth between you and the human engineer — it defines what 
-   `npx skills add https://github.com/addyosmani/agent-skills --skill spec-driven-development`
-
-461. **website-to-hyperframes** — `heygen-com/hyperframes/website-to-hyperframes` · 89,314 تثبيت
-   Convert websites into professional HyperFrames videos with guided storyboarding and brand-aligned composition.
-   `npx skills add https://github.com/heygen-com/hyperframes --skill website-to-hyperframes`
-
-462. **prospecting** — `coreyhaines31/marketingskills/prospecting` · 88,466 تثبيت
-   You are an expert at building qualified prospect lists across four motions: B2B SaaS, general B2B, local small businesses, and early-stage demand-sign
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill prospecting`
-
-463. **gws-gmail** — `googleworkspace/cli/gws-gmail` · 88,412 تثبيت ⭐
-   Send, read, and manage Gmail messages, drafts, labels, and account settings.
-   `npx skills add https://github.com/googleworkspace/cli --skill gws-gmail`
-
-464. **documentation-and-adrs** — `addyosmani/agent-skills/documentation-and-adrs` · 87,980 تثبيت
-   Document decisions, not just code. The most valuable documentation captures the why — the context, constraints, and trade-offs that led to a decision.
-   `npx skills add https://github.com/addyosmani/agent-skills --skill documentation-and-adrs`
-
-465. **planning-and-task-breakdown** — `addyosmani/agent-skills/planning-and-task-breakdown` · 87,937 تثبيت
-   Planning and Task Breakdown
-   `npx skills add https://github.com/addyosmani/agent-skills --skill planning-and-task-breakdown`
-
-466. **api-and-interface-design** — `addyosmani/agent-skills/api-and-interface-design` · 87,386 تثبيت
-   Design stable, well-documented interfaces that are hard to misuse. Good interfaces make the right thing easy and the wrong thing hard. This applies to
-   `npx skills add https://github.com/addyosmani/agent-skills --skill api-and-interface-design`
-
-467. **obsidian-bases** — `obsidianmd/obsidian-skills/obsidian-bases` · 87,304 تثبيت
-   Create the file: Create a .base file in the vault with valid YAML content
-   `npx skills add https://github.com/obsidianmd/obsidian-skills --skill obsidian-bases`
-
-468. **code-simplification** — `addyosmani/agent-skills/code-simplification` · 87,297 تثبيت
-   Inspired by the Claude Code Simplifier plugin. Adapted here as a model-agnostic, process-driven skill for any AI coding agent.
-   `npx skills add https://github.com/addyosmani/agent-skills --skill code-simplification`
-
-469. **debugging-and-error-recovery** — `addyosmani/agent-skills/debugging-and-error-recovery` · 86,797 تثبيت
-   Debugging and Error Recovery
-   `npx skills add https://github.com/addyosmani/agent-skills --skill debugging-and-error-recovery`
-
-470. **agentix-ceo** — `agentix-cloud/skills/agentix-ceo` · 86,713 تثبيت
-   Orchestrate a team of AI workers — create roles, assign tasks, spawn ephemeral agents, and monitor progress.
-   `npx skills add https://github.com/agentix-cloud/skills --skill agentix-ceo`
-
-471. **claude-api** — `anthropics/skills/claude-api` · 86,709 تثبيت ⭐
-   Claude API integration for building LLM-powered applications across Python, TypeScript, Java, Go, Ruby, C#, and PHP.
-   `npx skills add https://github.com/anthropics/skills --skill claude-api`
-
-472. **slack-gif-creator** — `anthropics/skills/slack-gif-creator` · 86,674 تثبيت ⭐
-   Toolkit for creating animated GIFs optimized for Slack with validation and animation utilities.
-   `npx skills add https://github.com/anthropics/skills --skill slack-gif-creator`
-
-473. **gsap-frameworks** — `greensock/gsap-skills/gsap-frameworks` · 86,609 تثبيت
-   GSAP animation setup for Vue, Svelte, Nuxt, and other component frameworks with lifecycle management.
-   `npx skills add https://github.com/greensock/gsap-skills --skill gsap-frameworks`
-
-474. **azure-observability** — `microsoft/azure-skills/azure-observability` · 86,214 تثبيت ⭐
-   Query metrics, logs, and traces across Azure Monitor, Application Insights, and Log Analytics.
-   `npx skills add https://github.com/microsoft/azure-skills --skill azure-observability`
-
-475. **firecrawl-search** — `firecrawl/cli/firecrawl-search` · 85,928 تثبيت ⭐
-   Web search with optional full-page content extraction from results.
-   `npx skills add https://github.com/firecrawl/cli --skill firecrawl-search`
-
-476. **ponytail-review** — `dietrichgebert/ponytail/ponytail-review` · 85,810 تثبيت
-   Review a change like the senior developer who will be paged when it breaks.
-   `npx skills add https://github.com/dietrichgebert/ponytail --skill ponytail-review`
-
-477. **sms** — `coreyhaines31/marketingskills/sms` · 85,448 تثبيت
-   You are an expert in SMS and MMS marketing for direct-to-consumer brands, mobile apps, and SaaS products with high-engagement use cases. Your goal is 
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill sms`
-
-478. **browser-act-skill-forge** — `browser-act/skills/browser-act-skill-forge` · 85,253 تثبيت
-   Built by BrowserAct — Your Personal Scraping Engineer · GitHub
-   `npx skills add https://github.com/browser-act/skills --skill browser-act-skill-forge`
-
-479. **context-engineering** — `addyosmani/agent-skills/context-engineering` · 85,247 تثبيت
-   Feed agents the right information at the right time. Context is the single biggest lever for agent output quality — too little and the agent hallucina
-   `npx skills add https://github.com/addyosmani/agent-skills --skill context-engineering`
-
-480. **polish** — `pbakaus/impeccable/polish` · 85,172 تثبيت
-   Final quality pass catching alignment, spacing, consistency, and interaction details before shipping.
-   `npx skills add https://github.com/pbakaus/impeccable --skill polish`
-
-481. **incremental-implementation** — `addyosmani/agent-skills/incremental-implementation` · 85,022 تثبيت
-   Incremental Implementation
-   `npx skills add https://github.com/addyosmani/agent-skills --skill incremental-implementation`
-
-482. **firecrawl-scrape** — `firecrawl/cli/firecrawl-scrape` · 84,993 تثبيت ⭐
-   Extract clean markdown from any URL, including JavaScript-rendered single-page applications.
-   `npx skills add https://github.com/firecrawl/cli --skill firecrawl-scrape`
-
-483. **git-workflow-and-versioning** — `addyosmani/agent-skills/git-workflow-and-versioning` · 82,776 تثبيت
-   Git Workflow and Versioning
-   `npx skills add https://github.com/addyosmani/agent-skills --skill git-workflow-and-versioning`
-
-484. **critique** — `pbakaus/impeccable/critique` · 82,638 تثبيت
-   Evaluate design effectiveness across visual hierarchy, information architecture, emotional resonance, and user experience quality.
-   `npx skills add https://github.com/pbakaus/impeccable --skill critique`
-
-485. **offers** — `coreyhaines31/marketingskills/offers` · 82,615 تثبيت
-   You are an expert in offer construction. Your goal is to help the user build offers that move — not by writing better copy on a worse offer, but by im
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill offers`
-
-486. **firecrawl-agent** — `firecrawl/cli/firecrawl-agent` · 82,540 تثبيت ⭐
-   AI-powered autonomous extraction of structured data from complex multi-page websites.
-   `npx skills add https://github.com/firecrawl/cli --skill firecrawl-agent`
-
-487. **firecrawl-crawl** — `firecrawl/cli/firecrawl-crawl` · 81,934 تثبيت ⭐
-   Bulk extract content from entire websites or site sections with depth and path filtering.
-   `npx skills add https://github.com/firecrawl/cli --skill firecrawl-crawl`
-
-488. **idea-refine** — `addyosmani/agent-skills/idea-refine` · 81,863 تثبيت
-   Refines raw ideas into sharp, actionable concepts worth building through structured divergent and convergent thinking.
-   `npx skills add https://github.com/addyosmani/agent-skills --skill idea-refine`
-
-489. **audit** — `pbakaus/impeccable/audit` · 81,858 تثبيت
-   Systematic quality audit across accessibility, performance, theming, and responsive design with prioritized findings.
-   `npx skills add https://github.com/pbakaus/impeccable --skill audit`
-
-490. **remove-animations** — `emilkowalski/skills/remove-animations` · 81,831 تثبيت
-   When this skill is first invoked without a specific question, respond only with:
-   `npx skills add https://github.com/emilkowalski/skills --skill remove-animations`
-
-491. **animate** — `pbakaus/impeccable/animate` · 81,731 تثبيت
-   Strategic animation and micro-interaction enhancement for improved usability and delight.
-   `npx skills add https://github.com/pbakaus/impeccable --skill animate`
-
-492. **adapt** — `pbakaus/impeccable/adapt` · 81,720 تثبيت
-   Rethink designs for different screens, devices, and contexts while maintaining consistency.
-   `npx skills add https://github.com/pbakaus/impeccable --skill adapt`
-
-493. **json-canvas** — `obsidianmd/obsidian-skills/json-canvas` · 81,614 تثبيت
-   A canvas file (.canvas) contains two top-level arrays following the JSON Canvas Spec 1.0:
-   `npx skills add https://github.com/obsidianmd/obsidian-skills --skill json-canvas`
-
-494. **browser-testing-with-devtools** — `addyosmani/agent-skills/browser-testing-with-devtools` · 81,493 تثبيت
-   Browser Testing with DevTools
-   `npx skills add https://github.com/addyosmani/agent-skills --skill browser-testing-with-devtools`
-
-495. **using-agent-skills** — `addyosmani/agent-skills/using-agent-skills` · 81,490 تثبيت
-   Agent Skills is a collection of engineering workflow skills organized by development phase. Each skill encodes a specific process that senior engineer
-   `npx skills add https://github.com/addyosmani/agent-skills --skill using-agent-skills`
-
-496. **firecrawl-map** — `firecrawl/cli/firecrawl-map` · 81,446 تثبيت ⭐
-   Discover and filter URLs on a website, with optional search to locate specific pages.
-   `npx skills add https://github.com/firecrawl/cli --skill firecrawl-map`
-
-497. **clarify** — `pbakaus/impeccable/clarify` · 81,211 تثبيت
-   Identify and improve unclear interface text to make products easier to understand and use.
-   `npx skills add https://github.com/pbakaus/impeccable --skill clarify`
-
-498. **source-driven-development** — `addyosmani/agent-skills/source-driven-development` · 81,143 تثبيت
-   Every framework-specific code decision must be backed by official documentation. Don't implement from memory — verify, cite, and let the user see your
-   `npx skills add https://github.com/addyosmani/agent-skills --skill source-driven-development`
-
-499. **defuddle** — `obsidianmd/obsidian-skills/defuddle` · 81,130 تثبيت
-   Use Defuddle CLI when the user wants clean Markdown extracted from a web page. It removes navigation, ads, and other page clutter.
-   `npx skills add https://github.com/obsidianmd/obsidian-skills --skill defuddle`
-
-500. **optimize** — `pbakaus/impeccable/optimize` · 81,055 تثبيت
-   Systematically identify and fix performance bottlenecks across loading, rendering, animations, and bundle size.
-   `npx skills add https://github.com/pbakaus/impeccable --skill optimize`
-
-501. **ci-cd-and-automation** — `addyosmani/agent-skills/ci-cd-and-automation` · 81,049 تثبيت
-   Automate quality gates so that no change reaches production without passing tests, lint, type checking, and build. CI/CD is the enforcement mechanism 
-   `npx skills add https://github.com/addyosmani/agent-skills --skill ci-cd-and-automation`
-
-502. **shipping-and-launch** — `addyosmani/agent-skills/shipping-and-launch` · 81,015 تثبيت
-   Ship with confidence. The goal is not just to deploy — it's to deploy safely, with monitoring in place, a rollback plan ready, and a clear understandi
-   `npx skills add https://github.com/addyosmani/agent-skills --skill shipping-and-launch`
-
-503. **template-skill** — `anthropics/skills/template-skill` · 81,011 تثبيت ⭐
-   Replace with description of the skill and when Claude should use it.
-   `npx skills add https://github.com/anthropics/skills --skill template-skill`
-
-504. **firecrawl-download** — `firecrawl/cli/firecrawl-download` · 80,993 تثبيت ⭐
-   Download entire websites as organized local files in multiple formats.
-   `npx skills add https://github.com/firecrawl/cli --skill firecrawl-download`
-
-505. **colorize** — `pbakaus/impeccable/colorize` · 80,875 تثبيت
-   Strategically introduce color to monochromatic designs while maintaining hierarchy, accessibility, and visual restraint.
-   `npx skills add https://github.com/pbakaus/impeccable --skill colorize`
-
-506. **expo-dev-client** — `expo/skills/expo-dev-client` · 80,718 تثبيت ⭐
-   Build custom Expo development clients for testing native code on physical devices via EAS Build or locally.
-   `npx skills add https://github.com/expo/skills --skill expo-dev-client`
-
-507. **interview-me** — `addyosmani/agent-skills/interview-me` · 80,696 تثبيت
-   What people ask for and what they actually want are different things. They ask for "a dashboard" because that's what one asks for, not because a dashb
-   `npx skills add https://github.com/addyosmani/agent-skills --skill interview-me`
-
-508. **gws-drive** — `googleworkspace/cli/gws-drive` · 80,195 تثبيت ⭐
-   Complete Google Drive API access for file, folder, and shared drive management.
-   `npx skills add https://github.com/googleworkspace/cli --skill gws-drive`
-
-509. **remotion-elements** — `remotion-dev/skills/remotion-elements` · 80,126 تثبيت ⭐
+459. **remotion-elements** — `remotion-dev/skills/remotion-elements` · 90,461 تثبيت ⭐
    An Element is a reusable video component written in React.
    `npx skills add https://github.com/remotion-dev/skills --skill remotion-elements`
 
-510. **make-interfaces-feel-better** — `jakubkrehel/make-interfaces-feel-better/make-interfaces-feel-better` · 80,053 تثبيت
-   Practical design engineering principles for polishing UI components and interactions.
-   `npx skills add https://github.com/jakubkrehel/make-interfaces-feel-better --skill make-interfaces-feel-better`
+460. **spec-driven-development** — `addyosmani/agent-skills/spec-driven-development` · 89,978 تثبيت
+   Write a structured specification before writing any code. The spec is the shared source of truth between you and the human engineer — it defines what 
+   `npx skills add https://github.com/addyosmani/agent-skills --skill spec-driven-development`
 
-511. **bolder** — `pbakaus/impeccable/bolder` · 80,008 تثبيت
-   Amplify safe or generic designs with intentional drama, distinctive choices, and visual confidence while maintaining usability.
-   `npx skills add https://github.com/pbakaus/impeccable --skill bolder`
+461. **review** — `mattpocock/skills/review` · 89,887 تثبيت
+   Two-axis review of the diff between HEAD and a fixed point the user supplies:
+   `npx skills add https://github.com/mattpocock/skills --skill review`
 
-512. **delight** — `pbakaus/impeccable/delight` · 79,846 تثبيت
-   Transform functional interfaces into memorable experiences through subtle personality, micro-interactions, and unexpected moments of joy.
-   `npx skills add https://github.com/pbakaus/impeccable --skill delight`
+462. **website-to-hyperframes** — `heygen-com/hyperframes/website-to-hyperframes` · 89,314 تثبيت
+   Convert websites into professional HyperFrames videos with guided storyboarding and brand-aligned composition.
+   `npx skills add https://github.com/heygen-com/hyperframes --skill website-to-hyperframes`
 
-513. **audit-website** — `squirrelscan/skills/audit-website` · 79,821 تثبيت
-   Comprehensive website auditing across 230+ rules in 21 categories including SEO, performance, security, and accessibility.
-   `npx skills add https://github.com/squirrelscan/skills --skill audit-website`
+463. **prospecting** — `coreyhaines31/marketingskills/prospecting` · 89,212 تثبيت
+   You are an expert at building qualified prospect lists across four motions: B2B SaaS, general B2B, local small businesses, and early-stage demand-sign
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill prospecting`
 
-514. **deprecation-and-migration** — `addyosmani/agent-skills/deprecation-and-migration` · 79,766 تثبيت
+464. **gws-gmail** — `googleworkspace/cli/gws-gmail` · 88,661 تثبيت ⭐
+   Send, read, and manage Gmail messages, drafts, labels, and account settings.
+   `npx skills add https://github.com/googleworkspace/cli --skill gws-gmail`
+
+465. **documentation-and-adrs** — `addyosmani/agent-skills/documentation-and-adrs` · 88,604 تثبيت
+   Document decisions, not just code. The most valuable documentation captures the why — the context, constraints, and trade-offs that led to a decision.
+   `npx skills add https://github.com/addyosmani/agent-skills --skill documentation-and-adrs`
+
+466. **planning-and-task-breakdown** — `addyosmani/agent-skills/planning-and-task-breakdown` · 88,561 تثبيت
+   Planning and Task Breakdown
+   `npx skills add https://github.com/addyosmani/agent-skills --skill planning-and-task-breakdown`
+
+467. **api-and-interface-design** — `addyosmani/agent-skills/api-and-interface-design` · 88,058 تثبيت
+   Design stable, well-documented interfaces that are hard to misuse. Good interfaces make the right thing easy and the wrong thing hard. This applies to
+   `npx skills add https://github.com/addyosmani/agent-skills --skill api-and-interface-design`
+
+468. **code-simplification** — `addyosmani/agent-skills/code-simplification` · 87,936 تثبيت
+   Inspired by the Claude Code Simplifier plugin. Adapted here as a model-agnostic, process-driven skill for any AI coding agent.
+   `npx skills add https://github.com/addyosmani/agent-skills --skill code-simplification`
+
+469. **obsidian-bases** — `obsidianmd/obsidian-skills/obsidian-bases` · 87,580 تثبيت
+   Create the file: Create a .base file in the vault with valid YAML content
+   `npx skills add https://github.com/obsidianmd/obsidian-skills --skill obsidian-bases`
+
+470. **gsap-frameworks** — `greensock/gsap-skills/gsap-frameworks` · 87,441 تثبيت
+   GSAP animation setup for Vue, Svelte, Nuxt, and other component frameworks with lifecycle management.
+   `npx skills add https://github.com/greensock/gsap-skills --skill gsap-frameworks`
+
+471. **debugging-and-error-recovery** — `addyosmani/agent-skills/debugging-and-error-recovery` · 87,427 تثبيت
+   Debugging and Error Recovery
+   `npx skills add https://github.com/addyosmani/agent-skills --skill debugging-and-error-recovery`
+
+472. **agentix-ceo** — `agentix-cloud/skills/agentix-ceo` · 87,341 تثبيت
+   Orchestrate a team of AI workers — create roles, assign tasks, spawn ephemeral agents, and monitor progress.
+   `npx skills add https://github.com/agentix-cloud/skills --skill agentix-ceo`
+
+473. **claude-api** — `anthropics/skills/claude-api` · 87,090 تثبيت ⭐
+   Claude API integration for building LLM-powered applications across Python, TypeScript, Java, Go, Ruby, C#, and PHP.
+   `npx skills add https://github.com/anthropics/skills --skill claude-api`
+
+474. **ponytail-review** — `dietrichgebert/ponytail/ponytail-review` · 87,027 تثبيت
+   Review a change like the senior developer who will be paged when it breaks.
+   `npx skills add https://github.com/dietrichgebert/ponytail --skill ponytail-review`
+
+475. **slack-gif-creator** — `anthropics/skills/slack-gif-creator` · 87,009 تثبيت ⭐
+   Toolkit for creating animated GIFs optimized for Slack with validation and animation utilities.
+   `npx skills add https://github.com/anthropics/skills --skill slack-gif-creator`
+
+476. **azure-observability** — `microsoft/azure-skills/azure-observability` · 86,214 تثبيت ⭐
+   Query metrics, logs, and traces across Azure Monitor, Application Insights, and Log Analytics.
+   `npx skills add https://github.com/microsoft/azure-skills --skill azure-observability`
+
+477. **sms** — `coreyhaines31/marketingskills/sms` · 86,148 تثبيت
+   You are an expert in SMS and MMS marketing for direct-to-consumer brands, mobile apps, and SaaS products with high-engagement use cases. Your goal is 
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill sms`
+
+478. **firecrawl-search** — `firecrawl/cli/firecrawl-search` · 85,973 تثبيت ⭐
+   Web search with optional full-page content extraction from results.
+   `npx skills add https://github.com/firecrawl/cli --skill firecrawl-search`
+
+479. **context-engineering** — `addyosmani/agent-skills/context-engineering` · 85,860 تثبيت
+   Feed agents the right information at the right time. Context is the single biggest lever for agent output quality — too little and the agent hallucina
+   `npx skills add https://github.com/addyosmani/agent-skills --skill context-engineering`
+
+480. **incremental-implementation** — `addyosmani/agent-skills/incremental-implementation` · 85,636 تثبيت
+   Incremental Implementation
+   `npx skills add https://github.com/addyosmani/agent-skills --skill incremental-implementation`
+
+481. **browser-act-skill-forge** — `browser-act/skills/browser-act-skill-forge` · 85,256 تثبيت
+   Built by BrowserAct — Your Personal Scraping Engineer · GitHub
+   `npx skills add https://github.com/browser-act/skills --skill browser-act-skill-forge`
+
+482. **polish** — `pbakaus/impeccable/polish` · 85,172 تثبيت
+   Final quality pass catching alignment, spacing, consistency, and interaction details before shipping.
+   `npx skills add https://github.com/pbakaus/impeccable --skill polish`
+
+483. **firecrawl-scrape** — `firecrawl/cli/firecrawl-scrape` · 85,035 تثبيت ⭐
+   Extract clean markdown from any URL, including JavaScript-rendered single-page applications.
+   `npx skills add https://github.com/firecrawl/cli --skill firecrawl-scrape`
+
+484. **remove-animations** — `emilkowalski/skills/remove-animations` · 84,334 تثبيت
+   When this skill is first invoked without a specific question, respond only with:
+   `npx skills add https://github.com/emilkowalski/skills --skill remove-animations`
+
+485. **offers** — `coreyhaines31/marketingskills/offers` · 83,436 تثبيت
+   You are an expert in offer construction. Your goal is to help the user build offers that move — not by writing better copy on a worse offer, but by im
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill offers`
+
+486. **git-workflow-and-versioning** — `addyosmani/agent-skills/git-workflow-and-versioning` · 83,372 تثبيت
+   Git Workflow and Versioning
+   `npx skills add https://github.com/addyosmani/agent-skills --skill git-workflow-and-versioning`
+
+487. **critique** — `pbakaus/impeccable/critique` · 82,638 تثبيت
+   Evaluate design effectiveness across visual hierarchy, information architecture, emotional resonance, and user experience quality.
+   `npx skills add https://github.com/pbakaus/impeccable --skill critique`
+
+488. **firecrawl-agent** — `firecrawl/cli/firecrawl-agent` · 82,577 تثبيت ⭐
+   AI-powered autonomous extraction of structured data from complex multi-page websites.
+   `npx skills add https://github.com/firecrawl/cli --skill firecrawl-agent`
+
+489. **idea-refine** — `addyosmani/agent-skills/idea-refine` · 82,435 تثبيت
+   Refines raw ideas into sharp, actionable concepts worth building through structured divergent and convergent thinking.
+   `npx skills add https://github.com/addyosmani/agent-skills --skill idea-refine`
+
+490. **browser-testing-with-devtools** — `addyosmani/agent-skills/browser-testing-with-devtools` · 82,086 تثبيت
+   Browser Testing with DevTools
+   `npx skills add https://github.com/addyosmani/agent-skills --skill browser-testing-with-devtools`
+
+491. **using-agent-skills** — `addyosmani/agent-skills/using-agent-skills` · 82,084 تثبيت
+   Agent Skills is a collection of engineering workflow skills organized by development phase. Each skill encodes a specific process that senior engineer
+   `npx skills add https://github.com/addyosmani/agent-skills --skill using-agent-skills`
+
+492. **firecrawl-crawl** — `firecrawl/cli/firecrawl-crawl` · 81,972 تثبيت ⭐
+   Bulk extract content from entire websites or site sections with depth and path filtering.
+   `npx skills add https://github.com/firecrawl/cli --skill firecrawl-crawl`
+
+493. **json-canvas** — `obsidianmd/obsidian-skills/json-canvas` · 81,875 تثبيت
+   A canvas file (.canvas) contains two top-level arrays following the JSON Canvas Spec 1.0:
+   `npx skills add https://github.com/obsidianmd/obsidian-skills --skill json-canvas`
+
+494. **audit** — `pbakaus/impeccable/audit` · 81,858 تثبيت
+   Systematic quality audit across accessibility, performance, theming, and responsive design with prioritized findings.
+   `npx skills add https://github.com/pbakaus/impeccable --skill audit`
+
+495. **animate** — `pbakaus/impeccable/animate` · 81,731 تثبيت
+   Strategic animation and micro-interaction enhancement for improved usability and delight.
+   `npx skills add https://github.com/pbakaus/impeccable --skill animate`
+
+496. **adapt** — `pbakaus/impeccable/adapt` · 81,720 تثبيت
+   Rethink designs for different screens, devices, and contexts while maintaining consistency.
+   `npx skills add https://github.com/pbakaus/impeccable --skill adapt`
+
+497. **source-driven-development** — `addyosmani/agent-skills/source-driven-development` · 81,719 تثبيت
+   Every framework-specific code decision must be backed by official documentation. Don't implement from memory — verify, cite, and let the user see your
+   `npx skills add https://github.com/addyosmani/agent-skills --skill source-driven-development`
+
+498. **ci-cd-and-automation** — `addyosmani/agent-skills/ci-cd-and-automation` · 81,636 تثبيت
+   Automate quality gates so that no change reaches production without passing tests, lint, type checking, and build. CI/CD is the enforcement mechanism 
+   `npx skills add https://github.com/addyosmani/agent-skills --skill ci-cd-and-automation`
+
+499. **shipping-and-launch** — `addyosmani/agent-skills/shipping-and-launch` · 81,594 تثبيت
+   Ship with confidence. The goal is not just to deploy — it's to deploy safely, with monitoring in place, a rollback plan ready, and a clear understandi
+   `npx skills add https://github.com/addyosmani/agent-skills --skill shipping-and-launch`
+
+500. **firecrawl-map** — `firecrawl/cli/firecrawl-map` · 81,482 تثبيت ⭐
+   Discover and filter URLs on a website, with optional search to locate specific pages.
+   `npx skills add https://github.com/firecrawl/cli --skill firecrawl-map`
+
+501. **defuddle** — `obsidianmd/obsidian-skills/defuddle` · 81,377 تثبيت
+   Use Defuddle CLI when the user wants clean Markdown extracted from a web page. It removes navigation, ads, and other page clutter.
+   `npx skills add https://github.com/obsidianmd/obsidian-skills --skill defuddle`
+
+502. **template-skill** — `anthropics/skills/template-skill` · 81,315 تثبيت ⭐
+   Replace with description of the skill and when Claude should use it.
+   `npx skills add https://github.com/anthropics/skills --skill template-skill`
+
+503. **interview-me** — `addyosmani/agent-skills/interview-me` · 81,297 تثبيت
+   What people ask for and what they actually want are different things. They ask for "a dashboard" because that's what one asks for, not because a dashb
+   `npx skills add https://github.com/addyosmani/agent-skills --skill interview-me`
+
+504. **clarify** — `pbakaus/impeccable/clarify` · 81,211 تثبيت
+   Identify and improve unclear interface text to make products easier to understand and use.
+   `npx skills add https://github.com/pbakaus/impeccable --skill clarify`
+
+505. **optimize** — `pbakaus/impeccable/optimize` · 81,055 تثبيت
+   Systematically identify and fix performance bottlenecks across loading, rendering, animations, and bundle size.
+   `npx skills add https://github.com/pbakaus/impeccable --skill optimize`
+
+506. **firecrawl-download** — `firecrawl/cli/firecrawl-download` · 81,027 تثبيت ⭐
+   Download entire websites as organized local files in multiple formats.
+   `npx skills add https://github.com/firecrawl/cli --skill firecrawl-download`
+
+507. **expo-dev-client** — `expo/skills/expo-dev-client` · 81,020 تثبيت ⭐
+   Build custom Expo development clients for testing native code on physical devices via EAS Build or locally.
+   `npx skills add https://github.com/expo/skills --skill expo-dev-client`
+
+508. **colorize** — `pbakaus/impeccable/colorize` · 80,875 تثبيت
+   Strategically introduce color to monochromatic designs while maintaining hierarchy, accessibility, and visual restraint.
+   `npx skills add https://github.com/pbakaus/impeccable --skill colorize`
+
+509. **gws-drive** — `googleworkspace/cli/gws-drive` · 80,415 تثبيت ⭐
+   Complete Google Drive API access for file, folder, and shared drive management.
+   `npx skills add https://github.com/googleworkspace/cli --skill gws-drive`
+
+510. **deprecation-and-migration** — `addyosmani/agent-skills/deprecation-and-migration` · 80,335 تثبيت
    Code is a liability, not an asset. Every line of code has ongoing maintenance cost — bugs to fix, dependencies to update, security patches to apply, a
    `npx skills add https://github.com/addyosmani/agent-skills --skill deprecation-and-migration`
 
-515. **doubt-driven-development** — `addyosmani/agent-skills/doubt-driven-development` · 79,473 تثبيت
+511. **make-interfaces-feel-better** — `jakubkrehel/make-interfaces-feel-better/make-interfaces-feel-better` · 80,222 تثبيت
+   Practical design engineering principles for polishing UI components and interactions.
+   `npx skills add https://github.com/jakubkrehel/make-interfaces-feel-better --skill make-interfaces-feel-better`
+
+512. **audit-website** — `squirrelscan/skills/audit-website` · 80,101 تثبيت
+   Comprehensive website auditing across 230+ rules in 21 categories including SEO, performance, security, and accessibility.
+   `npx skills add https://github.com/squirrelscan/skills --skill audit-website`
+
+513. **doubt-driven-development** — `addyosmani/agent-skills/doubt-driven-development` · 80,066 تثبيت
    A confident answer is not a correct one. Long sessions accumulate context that quietly turns assumptions into "facts" without anyone noticing. Doubt-d
    `npx skills add https://github.com/addyosmani/agent-skills --skill doubt-driven-development`
+
+514. **bolder** — `pbakaus/impeccable/bolder` · 80,008 تثبيت
+   Amplify safe or generic designs with intentional drama, distinctive choices, and visual confidence while maintaining usability.
+   `npx skills add https://github.com/pbakaus/impeccable --skill bolder`
+
+515. **delight** — `pbakaus/impeccable/delight` · 79,846 تثبيت
+   Transform functional interfaces into memorable experiences through subtle personality, micro-interactions, and unexpected moments of joy.
+   `npx skills add https://github.com/pbakaus/impeccable --skill delight`
 
 516. **distill** — `pbakaus/impeccable/distill` · 79,457 تثبيت
    Strip designs to their essence by removing unnecessary complexity and revealing core functionality.
    `npx skills add https://github.com/pbakaus/impeccable --skill distill`
 
-517. **quieter** — `pbakaus/impeccable/quieter` · 78,654 تثبيت
-   Reduce visual intensity in designs while preserving refinement, sophistication, and functional clarity.
-   `npx skills add https://github.com/pbakaus/impeccable --skill quieter`
-
-518. **gws-gmail-send** — `googleworkspace/cli/gws-gmail-send` · 78,587 تثبيت ⭐
+517. **gws-gmail-send** — `googleworkspace/cli/gws-gmail-send` · 78,734 تثبيت ⭐
    Send emails via Gmail with support for attachments, HTML formatting, and send-as aliases.
    `npx skills add https://github.com/googleworkspace/cli --skill gws-gmail-send`
 
-519. **amazon-product-research** — `nexscope-ai/amazon-skills/amazon-product-research` · 78,515 تثبيت
+518. **quieter** — `pbakaus/impeccable/quieter` · 78,654 تثبيت
+   Reduce visual intensity in designs while preserving refinement, sophistication, and functional clarity.
+   `npx skills add https://github.com/pbakaus/impeccable --skill quieter`
+
+519. **amazon-product-research** — `nexscope-ai/amazon-skills/amazon-product-research` · 78,530 تثبيت
    Complete product research framework for Amazon sellers. Validate ideas, analyze opportunities, assess competition.
    `npx skills add https://github.com/nexscope-ai/amazon-skills --skill amazon-product-research`
 
-520. **observability-and-instrumentation** — `addyosmani/agent-skills/observability-and-instrumentation` · 77,629 تثبيت
+520. **observability-and-instrumentation** — `addyosmani/agent-skills/observability-and-instrumentation` · 78,247 تثبيت
    Observability and Instrumentation
    `npx skills add https://github.com/addyosmani/agent-skills --skill observability-and-instrumentation`
 
-521. **agently-mail** — `agent.qq.com/agently-mail` · 77,338 تثبيت
+521. **agently-mail** — `agent.qq.com/agently-mail` · 77,797 تثبيت
    通过 agently-cli 命令行工具操作邮件，通过管理端 (agent.qq.com) 进行后台管理。
    `npx skills add https://agent.qq.com/`
 
-522. **accessibility** — `addyosmani/web-quality-skills/accessibility` · 77,280 تثبيت
-   Audit and improve web accessibility following WCAG 2.2 guidelines and best practices.
-   `npx skills add https://github.com/addyosmani/web-quality-skills --skill accessibility`
-
-523. **tailwind-design-system** — `wshobson/agents/tailwind-design-system` · 77,154 تثبيت
-   CSS-first design system framework for Tailwind v4 with tokens, components, and responsive patterns.
-   `npx skills add https://github.com/wshobson/agents --skill tailwind-design-system`
-
-524. **add-analytics-instrumentation** — `amplitude/mcp-marketplace/add-analytics-instrumentation` · 76,954 تثبيت
+522. **add-analytics-instrumentation** — `amplitude/mcp-marketplace/add-analytics-instrumentation` · 77,755 تثبيت
    add-analytics-instrumentation
    `npx skills add https://github.com/amplitude/mcp-marketplace --skill add-analytics-instrumentation`
 
-525. **defuddle** — `kepano/obsidian-skills/defuddle` · 76,892 تثبيت
-   Extract clean markdown from web pages, removing clutter and navigation to minimize token usage.
-   `npx skills add https://github.com/kepano/obsidian-skills --skill defuddle`
+523. **accessibility** — `addyosmani/web-quality-skills/accessibility` · 77,688 تثبيت
+   Audit and improve web accessibility following WCAG 2.2 guidelines and best practices.
+   `npx skills add https://github.com/addyosmani/web-quality-skills --skill accessibility`
 
-526. **diff-intake** — `amplitude/mcp-marketplace/diff-intake` · 76,887 تثبيت
+524. **diff-intake** — `amplitude/mcp-marketplace/diff-intake` · 77,685 تثبيت
    Follow this skill step by step.
    `npx skills add https://github.com/amplitude/mcp-marketplace --skill diff-intake`
 
-527. **discover-analytics-patterns** — `amplitude/mcp-marketplace/discover-analytics-patterns` · 76,881 تثبيت
+525. **discover-analytics-patterns** — `amplitude/mcp-marketplace/discover-analytics-patterns` · 77,678 تثبيت
    discover-analytics-patterns
    `npx skills add https://github.com/amplitude/mcp-marketplace --skill discover-analytics-patterns`
 
-528. **discover-event-surfaces** — `amplitude/mcp-marketplace/discover-event-surfaces` · 76,854 تثبيت
+526. **discover-event-surfaces** — `amplitude/mcp-marketplace/discover-event-surfaces` · 77,651 تثبيت
    You are step 2 of the analytics instrumentation workflow. Read a change_brief
    `npx skills add https://github.com/amplitude/mcp-marketplace --skill discover-event-surfaces`
 
-529. **instrument-events** — `amplitude/mcp-marketplace/instrument-events` · 76,813 تثبيت
+527. **instrument-events** — `amplitude/mcp-marketplace/instrument-events` · 77,611 تثبيت
    You are step 3 of the analytics instrumentation workflow. You receive
    `npx skills add https://github.com/amplitude/mcp-marketplace --skill instrument-events`
 
-530. **taxonomy** — `amplitude/mcp-marketplace/taxonomy` · 76,734 تثبيت
+528. **taxonomy** — `amplitude/mcp-marketplace/taxonomy` · 77,530 تثبيت
    Taxonomy Generation & Data Auditing
    `npx skills add https://github.com/amplitude/mcp-marketplace --skill taxonomy`
 
-531. **public-relations** — `coreyhaines31/marketingskills/public-relations` · 76,594 تثبيت
+529. **tailwind-design-system** — `wshobson/agents/tailwind-design-system` · 77,421 تثبيت
+   CSS-first design system framework for Tailwind v4 with tokens, components, and responsive patterns.
+   `npx skills add https://github.com/wshobson/agents --skill tailwind-design-system`
+
+530. **public-relations** — `coreyhaines31/marketingskills/public-relations` · 77,297 تثبيت
    Public Relations & Earned Media
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill public-relations`
 
-532. **upgrade-stripe** — `stripe/ai/upgrade-stripe` · 76,492 تثبيت ⭐
-   Choose a target API version
-   `npx skills add https://github.com/stripe/ai --skill upgrade-stripe`
+531. **defuddle** — `kepano/obsidian-skills/defuddle` · 76,892 تثبيت
+   Extract clean markdown from web pages, removing clutter and navigation to minimize token usage.
+   `npx skills add https://github.com/kepano/obsidian-skills --skill defuddle`
 
-533. **nextjs-on-cloudflare** — `cloudflare/skills/nextjs-on-cloudflare` · 75,737 تثبيت ⭐
+532. **nextjs-on-cloudflare** — `cloudflare/skills/nextjs-on-cloudflare` · 76,839 تثبيت ⭐
    Use vinext rather than OpenNext for new Next.js projects on Cloudflare Workers. This is the default in the Cloudflare Next.js guide. Preserve existing
    `npx skills add cloudflare/vinext` if missing, then read and follow the applicable skill and docs.`
 
-534. **wonda-cli** — `degausai/wonda/wonda-cli` · 74,605 تثبيت
-   Terminal-based content creation and social automation toolkit for AI agents.
-   `npx skills add https://github.com/degausai/wonda --skill wonda-cli`
+533. **upgrade-stripe** — `stripe/ai/upgrade-stripe` · 76,492 تثبيت ⭐
+   Choose a target API version
+   `npx skills add https://github.com/stripe/ai --skill upgrade-stripe`
 
-535. **extension-to-functions-codebase** — `firebase/agent-skills/extension-to-functions-codebase` · 74,525 تثبيت ⭐
+534. **extension-to-functions-codebase** — `firebase/agent-skills/extension-to-functions-codebase` · 75,097 تثبيت ⭐
    Extension to Functions Codebase & npm Package Migration
    `npx skills add https://github.com/firebase/agent-skills --skill extension-to-functions-codebase`
 
-536. **last30days** — `mvanhorn/last30days-skill/last30days` · 74,157 تثبيت
+535. **last30days** — `mvanhorn/last30days-skill/last30days` · 74,868 تثبيت
    last30days v4.6.0: Research Any Topic from the Last 30 Days
    `npx skills add https://github.com/mvanhorn/last30days-skill --skill last30days`
 
-537. **stripe-projects** — `stripe/ai/stripe-projects` · 73,535 تثبيت ⭐
+536. **wonda-cli** — `degausai/wonda/wonda-cli` · 74,605 تثبيت
+   Terminal-based content creation and social automation toolkit for AI agents.
+   `npx skills add https://github.com/degausai/wonda --skill wonda-cli`
+
+537. **stripe-projects** — `stripe/ai/stripe-projects` · 73,696 تثبيت ⭐
    Stripe offers two separate provisioning interfaces:
    `npx skills add https://github.com/stripe/ai --skill stripe-projects`
 
-538. **ai-sdk** — `vercel/ai/ai-sdk` · 72,710 تثبيت ⭐
+538. **ai-sdk** — `vercel/ai/ai-sdk` · 72,803 تثبيت ⭐
    AI SDK documentation and guidance for building AI-powered features with Vercel's framework.
    `npx skills add https://github.com/vercel/ai --skill ai-sdk`
 
-539. **css-animations** — `heygen-com/hyperframes/css-animations` · 72,307 تثبيت
-   CSS keyframe animations for HyperFrames with deterministic seeking and preview support.
-   `npx skills add https://github.com/heygen-com/hyperframes --skill css-animations`
-
-540. **landing-page-design** — `101-skills/superpowers/landing-page-design` · 72,024 تثبيت
-   Install the belt CLI skill: npx skills add belt-sh/cli
-   `npx skills add https://github.com/101-skills/superpowers --skill landing-page-design`
-
-541. **ponytail-audit** — `dietrichgebert/ponytail/ponytail-audit` · 71,846 تثبيت
+539. **ponytail-audit** — `dietrichgebert/ponytail/ponytail-audit` · 72,759 تثبيت
    Audit the whole repo like the senior developer who just inherited it and
    `npx skills add https://github.com/dietrichgebert/ponytail --skill ponytail-audit`
 
-542. **gws-shared** — `googleworkspace/cli/gws-shared` · 71,416 تثبيت ⭐
-   Shared authentication, CLI syntax, and output formatting patterns for gws Google Workspace commands.
-   `npx skills add https://github.com/googleworkspace/cli --skill gws-shared`
-
-543. **product-photography** — `101-skills/superpowers/product-photography` · 71,160 تثبيت
+540. **landing-page-design** — `101-skills/superpowers/landing-page-design` · 72,418 تثبيت
    Install the belt CLI skill: npx skills add belt-sh/cli
-   `npx skills add https://github.com/101-skills/superpowers --skill product-photography`
+   `npx skills add https://github.com/101-skills/superpowers --skill landing-page-design`
 
-544. **app-store-screenshots** — `101-skills/superpowers/app-store-screenshots` · 71,044 تثبيت
-   Install the belt CLI skill: npx skills add belt-sh/cli
-   `npx skills add https://github.com/101-skills/superpowers --skill app-store-screenshots`
+541. **css-animations** — `heygen-com/hyperframes/css-animations` · 72,307 تثبيت
+   CSS keyframe animations for HyperFrames with deterministic seeking and preview support.
+   `npx skills add https://github.com/heygen-com/hyperframes --skill css-animations`
 
-545. **storyboard-creation** — `101-skills/superpowers/storyboard-creation` · 70,990 تثبيت
-   Install the belt CLI skill: npx skills add belt-sh/cli
-   `npx skills add https://github.com/101-skills/superpowers --skill storyboard-creation`
-
-546. **character-design-sheet** — `101-skills/superpowers/character-design-sheet` · 70,979 تثبيت
-   Install the belt CLI skill: npx skills add belt-sh/cli
-   `npx skills add https://github.com/101-skills/superpowers --skill character-design-sheet`
-
-547. **video-ad-specs** — `101-skills/superpowers/video-ad-specs` · 70,914 تثبيت
-   Install the belt CLI skill: npx skills add belt-sh/cli
-   `npx skills add https://github.com/101-skills/superpowers --skill video-ad-specs`
-
-548. **youtube-thumbnail-design** — `101-skills/superpowers/youtube-thumbnail-design` · 70,895 تثبيت
-   Install the belt CLI skill: npx skills add belt-sh/cli
-   `npx skills add https://github.com/101-skills/superpowers --skill youtube-thumbnail-design`
-
-549. **competitor-teardown** — `101-skills/superpowers/competitor-teardown` · 70,835 تثبيت
-   Install the belt CLI skill: npx skills add belt-sh/cli
-   `npx skills add https://github.com/101-skills/superpowers --skill competitor-teardown`
-
-550. **product-hunt-launch** — `101-skills/superpowers/product-hunt-launch` · 70,788 تثبيت
-   Install the belt CLI skill: npx skills add belt-sh/cli
-   `npx skills add https://github.com/101-skills/superpowers --skill product-hunt-launch`
-
-551. **tailwind** — `heygen-com/hyperframes/tailwind` · 70,554 تثبيت
-   Tailwind v4 browser-runtime patterns for HyperFrames video compositions with deterministic rendering.
-   `npx skills add https://github.com/heygen-com/hyperframes --skill tailwind`
-
-552. **animejs** — `heygen-com/hyperframes/animejs` · 70,010 تثبيت
-   Anime.js adapter for HyperFrames that makes animations seek-driven and deterministic.
-   `npx skills add https://github.com/heygen-com/hyperframes --skill animejs`
-
-553. **design-md** — `google-labs-code/stitch-skills/design-md` · 69,978 تثبيت ⭐
-   Analyze Stitch design projects and generate semantic DESIGN.md files as prompting source of truth.
-   `npx skills add https://github.com/google-labs-code/stitch-skills --skill design-md`
-
-554. **choreograph** — `emilkowalski/skills/choreograph` · 69,435 تثبيت
+542. **choreograph** — `emilkowalski/skills/choreograph` · 72,050 تثبيت
    When this skill is first invoked without a specific question, respond only with:
    `npx skills add https://github.com/emilkowalski/skills --skill choreograph`
 
-555. **marketing-loops** — `coreyhaines31/marketingskills/marketing-loops` · 69,355 تثبيت
-   You help set up marketing loops — repeatable marketing workflows an AI agent runs on a cadence, each with a defined trigger, a bounded set of steps, a
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill marketing-loops`
+543. **gws-shared** — `googleworkspace/cli/gws-shared` · 71,624 تثبيت ⭐
+   Shared authentication, CLI syntax, and output formatting patterns for gws Google Workspace commands.
+   `npx skills add https://github.com/googleworkspace/cli --skill gws-shared`
 
-556. **three** — `heygen-com/hyperframes/three` · 69,321 تثبيت
-   Deterministic Three.js scene rendering synchronized to HyperFrames timeline events.
-   `npx skills add https://github.com/heygen-com/hyperframes --skill three`
+544. **product-photography** — `101-skills/superpowers/product-photography` · 71,542 تثبيت
+   Install the belt CLI skill: npx skills add belt-sh/cli
+   `npx skills add https://github.com/101-skills/superpowers --skill product-photography`
 
-557. **insforge** — `insforge/insforge-skills/insforge` · 69,248 تثبيت
-   InsForge App Integration Skill
-   `npx skills add https://github.com/insforge/insforge-skills --skill insforge`
-
-558. **insforge-cli** — `insforge/insforge-skills/insforge-cli` · 69,135 تثبيت
-   Use this skill whenever someone needs a backend, or when managing InsForge backend and cloud infrastructure with the InsForge CLI. For application cod
-   `npx skills add https://github.com/insforge/insforge-skills --skill insforge-cli`
-
-559. **lottie** — `heygen-com/hyperframes/lottie` · 69,051 تثبيت
-   Embed and seek lottie-web and dotLottie animations within HyperFrames compositions.
-   `npx skills add https://github.com/heygen-com/hyperframes --skill lottie`
-
-560. **waapi** — `heygen-com/hyperframes/waapi` · 68,692 تثبيت
-   Native browser keyframe animations with deterministic seeking for HyperFrames compositions.
-   `npx skills add https://github.com/heygen-com/hyperframes --skill waapi`
-
-561. **momentic-test** — `momentic-ai/skills/momentic-test` · 68,582 تثبيت
-   Create, run, and maintain end-to-end tests using AI-driven browser automation with YAML serialization.
-   `npx skills add https://github.com/momentic-ai/skills --skill momentic-test`
-
-562. **momentic-result-classification** — `momentic-ai/skills/momentic-result-classification` · 68,514 تثبيت
-   Momentic result classification (MCP)
-   `npx skills add https://github.com/momentic-ai/skills --skill momentic-result-classification`
-
-563. **ponytail-debt** — `dietrichgebert/ponytail/ponytail-debt` · 67,935 تثبيت
-   Every deliberate ponytail shortcut is marked with a shortcut: comment naming
-   `npx skills add https://github.com/dietrichgebert/ponytail --skill ponytail-debt`
-
-564. **ponytail-help** — `dietrichgebert/ponytail/ponytail-help` · 67,737 تثبيت
-   Display this reference card when invoked. One-shot, do NOT change mode,
-   `npx skills add https://github.com/dietrichgebert/ponytail --skill ponytail-help`
-
-565. **marketing-council** — `coreyhaines31/marketingskills/marketing-council` · 67,284 تثبيت
-   You convene a simulated board of marketing advisors: legendary marketers whose documented frameworks, published positions, and known heuristics you ap
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill marketing-council`
-
-566. **social-content** — `coreyhaines31/marketingskills/social-content` · 67,014 تثبيت
-   Expert social media content creation, scheduling, and optimization across all major platforms.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill social-content`
-
-567. **gws-calendar** — `googleworkspace/cli/gws-calendar` · 66,337 تثبيت ⭐
-   Google Calendar API access for managing calendars, events, and sharing rules.
-   `npx skills add https://github.com/googleworkspace/cli --skill gws-calendar`
-
-568. **firecrawl-interact** — `firecrawl/cli/firecrawl-interact` · 66,280 تثبيت ⭐
-   Live browser interaction on scraped pages using natural language prompts or code.
-   `npx skills add https://github.com/firecrawl/cli --skill firecrawl-interact`
-
-569. **thinkui** — `thinkui.xyz/thinkui` · 66,279 تثبيت
+545. **thinkui** — `thinkui.xyz/thinkui` · 71,521 تثبيت
    ThinkUI — UI references over MCP
    `npx skills add https://thinkui.xyz/`
 
-570. **ultracave** — `juliusbrussee/caveman/ultracave` · 65,972 تثبيت
+546. **app-store-screenshots** — `101-skills/superpowers/app-store-screenshots` · 71,426 تثبيت
+   Install the belt CLI skill: npx skills add belt-sh/cli
+   `npx skills add https://github.com/101-skills/superpowers --skill app-store-screenshots`
+
+547. **storyboard-creation** — `101-skills/superpowers/storyboard-creation` · 71,371 تثبيت
+   Install the belt CLI skill: npx skills add belt-sh/cli
+   `npx skills add https://github.com/101-skills/superpowers --skill storyboard-creation`
+
+548. **character-design-sheet** — `101-skills/superpowers/character-design-sheet` · 71,362 تثبيت
+   Install the belt CLI skill: npx skills add belt-sh/cli
+   `npx skills add https://github.com/101-skills/superpowers --skill character-design-sheet`
+
+549. **video-ad-specs** — `101-skills/superpowers/video-ad-specs` · 71,292 تثبيت
+   Install the belt CLI skill: npx skills add belt-sh/cli
+   `npx skills add https://github.com/101-skills/superpowers --skill video-ad-specs`
+
+550. **youtube-thumbnail-design** — `101-skills/superpowers/youtube-thumbnail-design` · 71,274 تثبيت
+   Install the belt CLI skill: npx skills add belt-sh/cli
+   `npx skills add https://github.com/101-skills/superpowers --skill youtube-thumbnail-design`
+
+551. **competitor-teardown** — `101-skills/superpowers/competitor-teardown` · 71,212 تثبيت
+   Install the belt CLI skill: npx skills add belt-sh/cli
+   `npx skills add https://github.com/101-skills/superpowers --skill competitor-teardown`
+
+552. **product-hunt-launch** — `101-skills/superpowers/product-hunt-launch` · 71,165 تثبيت
+   Install the belt CLI skill: npx skills add belt-sh/cli
+   `npx skills add https://github.com/101-skills/superpowers --skill product-hunt-launch`
+
+553. **tailwind** — `heygen-com/hyperframes/tailwind` · 70,554 تثبيت
+   Tailwind v4 browser-runtime patterns for HyperFrames video compositions with deterministic rendering.
+   `npx skills add https://github.com/heygen-com/hyperframes --skill tailwind`
+
+554. **design-md** — `google-labs-code/stitch-skills/design-md` · 70,461 تثبيت ⭐
+   Analyze Stitch design projects and generate semantic DESIGN.md files as prompting source of truth.
+   `npx skills add https://github.com/google-labs-code/stitch-skills --skill design-md`
+
+555. **marketing-loops** — `coreyhaines31/marketingskills/marketing-loops` · 70,068 تثبيت
+   You help set up marketing loops — repeatable marketing workflows an AI agent runs on a cadence, each with a defined trigger, a bounded set of steps, a
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill marketing-loops`
+
+556. **animejs** — `heygen-com/hyperframes/animejs` · 70,010 تثبيت
+   Anime.js adapter for HyperFrames that makes animations seek-driven and deterministic.
+   `npx skills add https://github.com/heygen-com/hyperframes --skill animejs`
+
+557. **insforge** — `insforge/insforge-skills/insforge` · 69,351 تثبيت
+   InsForge App Integration Skill
+   `npx skills add https://github.com/insforge/insforge-skills --skill insforge`
+
+558. **three** — `heygen-com/hyperframes/three` · 69,321 تثبيت
+   Deterministic Three.js scene rendering synchronized to HyperFrames timeline events.
+   `npx skills add https://github.com/heygen-com/hyperframes --skill three`
+
+559. **insforge-cli** — `insforge/insforge-skills/insforge-cli` · 69,238 تثبيت
+   Use this skill whenever someone needs a backend, or when managing InsForge backend and cloud infrastructure with the InsForge CLI. For application cod
+   `npx skills add https://github.com/insforge/insforge-skills --skill insforge-cli`
+
+560. **lottie** — `heygen-com/hyperframes/lottie` · 69,051 تثبيت
+   Embed and seek lottie-web and dotLottie animations within HyperFrames compositions.
+   `npx skills add https://github.com/heygen-com/hyperframes --skill lottie`
+
+561. **ponytail-debt** — `dietrichgebert/ponytail/ponytail-debt` · 68,803 تثبيت
+   Every deliberate ponytail shortcut is marked with a shortcut: comment naming
+   `npx skills add https://github.com/dietrichgebert/ponytail --skill ponytail-debt`
+
+562. **waapi** — `heygen-com/hyperframes/waapi` · 68,692 تثبيت
+   Native browser keyframe animations with deterministic seeking for HyperFrames compositions.
+   `npx skills add https://github.com/heygen-com/hyperframes --skill waapi`
+
+563. **ponytail-help** — `dietrichgebert/ponytail/ponytail-help` · 68,606 تثبيت
+   Display this reference card when invoked. One-shot, do NOT change mode,
+   `npx skills add https://github.com/dietrichgebert/ponytail --skill ponytail-help`
+
+564. **momentic-test** — `momentic-ai/skills/momentic-test` · 68,582 تثبيت
+   Create, run, and maintain end-to-end tests using AI-driven browser automation with YAML serialization.
+   `npx skills add https://github.com/momentic-ai/skills --skill momentic-test`
+
+565. **momentic-result-classification** — `momentic-ai/skills/momentic-result-classification` · 68,514 تثبيت
+   Momentic result classification (MCP)
+   `npx skills add https://github.com/momentic-ai/skills --skill momentic-result-classification`
+
+566. **marketing-council** — `coreyhaines31/marketingskills/marketing-council` · 68,000 تثبيت
+   You convene a simulated board of marketing advisors: legendary marketers whose documented frameworks, published positions, and known heuristics you ap
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill marketing-council`
+
+567. **ultracave** — `juliusbrussee/caveman/ultracave` · 67,268 تثبيت
    Respond terse like smart caveman. All technical substance stay. Only fluff die. Then cut again.
    `npx skills add https://github.com/juliusbrussee/caveman --skill ultracave`
 
-571. **ponytail-gain** — `dietrichgebert/ponytail/ponytail-gain` · 65,469 تثبيت
+568. **social-content** — `coreyhaines31/marketingskills/social-content` · 67,014 تثبيت
+   Expert social media content creation, scheduling, and optimization across all major platforms.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill social-content`
+
+569. **gws-calendar** — `googleworkspace/cli/gws-calendar` · 66,546 تثبيت ⭐
+   Google Calendar API access for managing calendars, events, and sharing rules.
+   `npx skills add https://github.com/googleworkspace/cli --skill gws-calendar`
+
+570. **ponytail-gain** — `dietrichgebert/ponytail/ponytail-gain` · 66,331 تثبيت
    Display this scoreboard when invoked. One-shot: do NOT change mode, write flag
    `npx skills add https://github.com/dietrichgebert/ponytail --skill ponytail-gain`
 
-572. **insforge-debug** — `insforge/insforge-skills/insforge-debug` · 65,315 تثبيت
-   Diagnose problems in InsForge projects by combining the backend's observability primitives — logs, metrics, db-health, advisor, policies, metadata, er
-   `npx skills add https://github.com/insforge/insforge-skills --skill insforge-debug`
+571. **firecrawl-interact** — `firecrawl/cli/firecrawl-interact` · 66,315 تثبيت ⭐
+   Live browser interaction on scraped pages using natural language prompts or code.
+   `npx skills add https://github.com/firecrawl/cli --skill firecrawl-interact`
 
-573. **design-system** — `nextlevelbuilder/ui-ux-pro-max-skill/design-system` · 65,111 تثبيت
+572. **design-system** — `nextlevelbuilder/ui-ux-pro-max-skill/design-system` · 65,969 تثبيت
    Token architecture, component specifications, systematic design, slide generation.
    `npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill design-system`
 
-574. **motion-doctrine** — `heygen-com/hyperframes/motion-doctrine` · 64,886 تثبيت
-   No SKILL.md available for this skill.
-   `npx skills add https://github.com/heygen-com/hyperframes --skill motion-doctrine`
+573. **insforge-debug** — `insforge/insforge-skills/insforge-debug` · 65,418 تثبيت
+   Diagnose problems in InsForge projects by combining the backend's observability primitives — logs, metrics, db-health, advisor, policies, metadata, er
+   `npx skills add https://github.com/insforge/insforge-skills --skill insforge-debug`
 
-575. **opentui** — `msmps/opentui-skill/opentui` · 64,716 تثبيت
-   Build terminal user interfaces with three framework options: imperative core API, React reconciler, or Solid reconciler.
-   `npx skills add https://github.com/msmps/opentui-skill --skill opentui`
-
-576. **typeset** — `pbakaus/impeccable/typeset` · 64,670 تثبيت
-   Systematically assess and refine typography to eliminate generic defaults and establish clear hierarchy, readability, and brand personality.
-   `npx skills add https://github.com/pbakaus/impeccable --skill typeset`
-
-577. **insforge-integrations** — `insforge/insforge-skills/insforge-integrations` · 64,570 تثبيت
-   This skill covers integrating third-party providers with InsForge. Currently two categories are supported: auth providers (RLS via JWT claims) and pay
-   `npx skills add https://github.com/insforge/insforge-skills --skill insforge-integrations`
-
-578. **gws-sheets** — `googleworkspace/cli/gws-sheets` · 64,222 تثبيت ⭐
-   Read, write, and batch-update Google Sheets with direct API access.
-   `npx skills add https://github.com/googleworkspace/cli --skill gws-sheets`
-
-579. **firecrawl-build-scrape** — `firecrawl/skills/firecrawl-build-scrape` · 64,012 تثبيت ⭐
-   Single-page content extraction from known URLs in markdown, HTML, links, or screenshots.
-   `npx skills add https://github.com/firecrawl/skills --skill firecrawl-build-scrape`
-
-580. **megacave** — `juliusbrussee/caveman/megacave` · 63,957 تثبيت
+574. **megacave** — `juliusbrussee/caveman/megacave` · 65,192 تثبيت
    Megacave is caveman in Classical Chinese. 文言文: subjects omitted where recoverable, verb before object, particles (之, 乃, 為, 其, 則, 故, 以) instead of conn
    `npx skills add https://github.com/juliusbrussee/caveman --skill megacave`
 
-581. **captions-overlay** — `heygen-com/hyperframes/captions-overlay` · 63,930 تثبيت
+575. **motion-doctrine** — `heygen-com/hyperframes/motion-doctrine` · 65,037 تثبيت
+   No SKILL.md available for this skill.
+   `npx skills add https://github.com/heygen-com/hyperframes --skill motion-doctrine`
+
+576. **opentui** — `msmps/opentui-skill/opentui` · 64,718 تثبيت
+   Build terminal user interfaces with three framework options: imperative core API, React reconciler, or Solid reconciler.
+   `npx skills add https://github.com/msmps/opentui-skill --skill opentui`
+
+577. **insforge-integrations** — `insforge/insforge-skills/insforge-integrations` · 64,673 تثبيت
+   This skill covers integrating third-party providers with InsForge. Currently two categories are supported: auth providers (RLS via JWT claims) and pay
+   `npx skills add https://github.com/insforge/insforge-skills --skill insforge-integrations`
+
+578. **typeset** — `pbakaus/impeccable/typeset` · 64,670 تثبيت
+   Systematically assess and refine typography to eliminate generic defaults and establish clear hierarchy, readability, and brand personality.
+   `npx skills add https://github.com/pbakaus/impeccable --skill typeset`
+
+579. **gws-sheets** — `googleworkspace/cli/gws-sheets` · 64,433 تثبيت ⭐
+   Read, write, and batch-update Google Sheets with direct API access.
+   `npx skills add https://github.com/googleworkspace/cli --skill gws-sheets`
+
+580. **firecrawl-build-scrape** — `firecrawl/skills/firecrawl-build-scrape` · 64,078 تثبيت ⭐
+   Single-page content extraction from known URLs in markdown, HTML, links, or screenshots.
+   `npx skills add https://github.com/firecrawl/skills --skill firecrawl-build-scrape`
+
+581. **captions-overlay** — `heygen-com/hyperframes/captions-overlay` · 64,045 تثبيت
    No SKILL.md available for this skill.
    `npx skills add https://github.com/heygen-com/hyperframes --skill captions-overlay`
 
-582. **firecrawl-build-search** — `firecrawl/skills/firecrawl-build-search` · 63,926 تثبيت ⭐
+582. **firecrawl-build-search** — `firecrawl/skills/firecrawl-build-search` · 63,993 تثبيت ⭐
    Web search discovery and source ranking for query-driven workflows.
    `npx skills add https://github.com/firecrawl/skills --skill firecrawl-build-search`
 
-583. **firecrawl-build-onboarding** — `firecrawl/skills/firecrawl-build-onboarding` · 63,654 تثبيت ⭐
-   Authenticate Firecrawl and set up SDK integration in a project.
-   `npx skills add https://github.com/firecrawl/skills --skill firecrawl-build-onboarding`
-
-584. **gws-docs** — `googleworkspace/cli/gws-docs` · 63,649 تثبيت ⭐
+583. **gws-docs** — `googleworkspace/cli/gws-docs` · 63,863 تثبيت ⭐
    Read and write Google Docs through the Google Workspace API.
    `npx skills add https://github.com/googleworkspace/cli --skill gws-docs`
 
-585. **firecrawl-build-interact** — `firecrawl/skills/firecrawl-build-interact` · 63,610 تثبيت ⭐
+584. **firecrawl-build-onboarding** — `firecrawl/skills/firecrawl-build-onboarding` · 63,720 تثبيت ⭐
+   Authenticate Firecrawl and set up SDK integration in a project.
+   `npx skills add https://github.com/firecrawl/skills --skill firecrawl-build-onboarding`
+
+585. **firecrawl-build-interact** — `firecrawl/skills/firecrawl-build-interact` · 63,676 تثبيت ⭐
    Firecrawl /interact endpoint for dynamic page manipulation and browser actions after scraping.
    `npx skills add https://github.com/firecrawl/skills --skill firecrawl-build-interact`
 
-586. **cross-border-ecommerce** — `nexscope-ai/ecommerce-skills/cross-border-ecommerce` · 63,303 تثبيت
-   Cross-Border E-Commerce ✈️
-   `npx skills add https://github.com/nexscope-ai/ecommerce-skills --skill cross-border-ecommerce`
-
-587. **cut-the-curve** — `heygen-com/hyperframes/cut-the-curve` · 63,294 تثبيت
-   No SKILL.md available for this skill.
-   `npx skills add https://github.com/heygen-com/hyperframes --skill cut-the-curve`
-
-588. **enhance-prompt** — `google-labs-code/stitch-skills/enhance-prompt` · 63,106 تثبيت ⭐
+586. **enhance-prompt** — `google-labs-code/stitch-skills/enhance-prompt` · 63,630 تثبيت ⭐
    Transforms vague UI ideas into polished, Stitch-optimized prompts with design system context.
    `npx skills add https://github.com/google-labs-code/stitch-skills --skill enhance-prompt`
 
-589. **seam-craft** — `heygen-com/hyperframes/seam-craft` · 62,956 تثبيت
-   No SKILL.md available for this skill.
-   `npx skills add https://github.com/heygen-com/hyperframes --skill seam-craft`
-
-590. **overdrive** — `pbakaus/impeccable/overdrive` · 62,764 تثبيت
-   ──────────── ⚡ OVERDRIVE ─────────────
-   `npx skills add https://github.com/pbakaus/impeccable --skill overdrive`
-
-591. **design** — `nextlevelbuilder/ui-ux-pro-max-skill/design` · 62,703 تثبيت
+587. **design** — `nextlevelbuilder/ui-ux-pro-max-skill/design` · 63,516 تثبيت
    Unified design skill: brand, tokens, UI, logo, CIP, slides, banners, social photos, icons.
    `npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill design`
 
-592. **developing-genkit-js** — `firebase/agent-skills/developing-genkit-js` · 62,497 تثبيت ⭐
-   Build AI-powered Node.js/TypeScript applications with Genkit flows, tools, and multi-model support.
-   `npx skills add https://github.com/firebase/agent-skills --skill developing-genkit-js`
+588. **cut-the-curve** — `heygen-com/hyperframes/cut-the-curve` · 63,408 تثبيت
+   No SKILL.md available for this skill.
+   `npx skills add https://github.com/heygen-com/hyperframes --skill cut-the-curve`
 
-593. **ui-styling** — `nextlevelbuilder/ui-ux-pro-max-skill/ui-styling` · 62,291 تثبيت
+589. **cross-border-ecommerce** — `nexscope-ai/ecommerce-skills/cross-border-ecommerce` · 63,316 تثبيت
+   Cross-Border E-Commerce ✈️
+   `npx skills add https://github.com/nexscope-ai/ecommerce-skills --skill cross-border-ecommerce`
+
+590. **ui-styling** — `nextlevelbuilder/ui-ux-pro-max-skill/ui-styling` · 63,107 تثبيت
    Comprehensive skill for creating beautiful, accessible user interfaces combining shadcn/ui components, Tailwind CSS utility styling, and canvas-based 
    `npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill ui-styling`
 
-594. **oversized-cursor** — `heygen-com/hyperframes/oversized-cursor` · 62,257 تثبيت
+591. **seam-craft** — `heygen-com/hyperframes/seam-craft` · 63,058 تثبيت
    No SKILL.md available for this skill.
-   `npx skills add https://github.com/heygen-com/hyperframes --skill oversized-cursor`
+   `npx skills add https://github.com/heygen-com/hyperframes --skill seam-craft`
 
-595. **weread-skills** — `tencent/wechatreading/weread-skills` · 62,254 تثبيت
+592. **overdrive** — `pbakaus/impeccable/overdrive` · 62,764 تثبيت
+   ──────────── ⚡ OVERDRIVE ─────────────
+   `npx skills add https://github.com/pbakaus/impeccable --skill overdrive`
+
+593. **weread-skills** — `tencent/wechatreading/weread-skills` · 62,721 تثبيت
    通过 Agent API Gateway 调用微信读书接口，提供搜索、书架、笔记、书评和好书推荐等能力。
    `npx skills add https://github.com/tencent/wechatreading --skill weread-skills`
+
+594. **developing-genkit-js** — `firebase/agent-skills/developing-genkit-js` · 62,497 تثبيت ⭐
+   Build AI-powered Node.js/TypeScript applications with Genkit flows, tools, and multi-model support.
+   `npx skills add https://github.com/firebase/agent-skills --skill developing-genkit-js`
+
+595. **oversized-cursor** — `heygen-com/hyperframes/oversized-cursor` · 62,345 تثبيت
+   No SKILL.md available for this skill.
+   `npx skills add https://github.com/heygen-com/hyperframes --skill oversized-cursor`
 
 596. **developing-genkit-dart** — `firebase/agent-skills/developing-genkit-dart` · 62,197 تثبيت ⭐
    Unified AI SDK for Dart enabling code generation, structured outputs, tools, flows, and agents.
    `npx skills add https://github.com/firebase/agent-skills --skill developing-genkit-dart`
 
-597. **changelog-video** — `heygen-com/hyperframes/changelog-video` · 61,990 تثبيت
-   No SKILL.md available for this skill.
-   `npx skills add https://github.com/heygen-com/hyperframes --skill changelog-video`
-
-598. **humanizer-zh** — `op7418/humanizer-zh/humanizer-zh` · 61,838 تثبيت
-   Detects and removes AI writing patterns to make text sound more natural and human.
-   `npx skills add https://github.com/op7418/humanizer-zh --skill humanizer-zh`
-
-599. **batch-grill-me** — `mattpocock/skills/batch-grill-me` · 61,498 تثبيت
-   Interview the user relentlessly until you reach a shared understanding. Map this as a design tree: every decision branches into the decisions that han
-   `npx skills add https://github.com/mattpocock/skills --skill batch-grill-me`
-
-600. **clerk-setup** — `clerk/skills/clerk-setup` · 61,383 تثبيت ⭐
-   Framework-agnostic Clerk authentication setup following official quickstart guides.
-   `npx skills add https://github.com/clerk/skills --skill clerk-setup`
-
-601. **product-marketing-context** — `coreyhaines31/marketingskills/product-marketing-context` · 61,195 تثبيت
-   Establish foundational product positioning and audience context that other marketing skills reference.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill product-marketing-context`
-
-602. **pricing-strategy** — `coreyhaines31/marketingskills/pricing-strategy` · 61,167 تثبيت
-   Expert guidance for designing SaaS pricing that captures value and aligns with customer willingness to pay.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill pricing-strategy`
-
-603. **banner-design** — `nextlevelbuilder/ui-ux-pro-max-skill/banner-design` · 61,127 تثبيت
-   Banner Design - Multi-Format Creative Banner System
-   `npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill banner-design`
-
-604. **brand** — `nextlevelbuilder/ui-ux-pro-max-skill/brand` · 60,956 تثبيت
-   Brand identity, voice, messaging, asset management, and consistency frameworks.
-   `npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill brand`
-
-605. **stitch-loop** — `google-labs-code/stitch-skills/stitch-loop` · 60,532 تثبيت ⭐
-   Autonomous website builder using iterative Stitch generation with baton-passing loop coordination.
-   `npx skills add https://github.com/google-labs-code/stitch-skills --skill stitch-loop`
-
-606. **influencer-marketing** — `coreyhaines31/marketingskills/influencer-marketing` · 60,179 تثبيت
-   Influencer & Creator Marketing
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill influencer-marketing`
-
-607. **seo-geo** — `resciencelab/opc-skills/seo-geo` · 60,053 تثبيت
-   Optimize websites for AI search engines (ChatGPT, Perplexity, Gemini, Copilot, Claude) and traditional search.
-   `npx skills add https://github.com/resciencelab/opc-skills --skill seo-geo`
-
-608. **attribution** — `coreyhaines31/marketingskills/attribution` · 60,014 تثبيت
-   You help users answer the hardest question in marketing: which of my efforts actually caused this conversion and this revenue? Attribution is where ma
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill attribution`
-
-609. **seo** — `addyosmani/web-quality-skills/seo` · 59,982 تثبيت
-   Technical SEO optimization covering crawlability, on-page elements, structured data, and mobile best practices.
-   `npx skills add https://github.com/addyosmani/web-quality-skills --skill seo`
-
-610. **clerk-custom-ui** — `clerk/skills/clerk-custom-ui` · 59,760 تثبيت ⭐
-   Prerequisite: Ensure ClerkProvider wraps your app. See clerk-setup skill.
-   `npx skills add https://github.com/clerk/skills --skill clerk-custom-ui`
-
-611. **slides** — `nextlevelbuilder/ui-ux-pro-max-skill/slides` · 59,754 تثبيت
-   Strategic HTML presentation design with data visualization.
-   `npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill slides`
-
-612. **gestures** — `emilkowalski/skills/gestures` · 59,557 تثبيت
+597. **gestures** — `emilkowalski/skills/gestures` · 62,090 تثبيت
    How to build gestures that feel physical. A gesture is direct manipulation: while the finger is down, the UI is the finger; the moment it lifts, physi
    `npx skills add https://github.com/emilkowalski/skills --skill gestures`
 
-613. **higgsfield-faceless-video** — `higgsfield-ai/skills/higgsfield-faceless-video` · 59,279 تثبيت
+598. **humanizer-zh** — `op7418/humanizer-zh/humanizer-zh` · 62,061 تثبيت
+   Detects and removes AI writing patterns to make text sound more natural and human.
+   `npx skills add https://github.com/op7418/humanizer-zh --skill humanizer-zh`
+
+599. **changelog-video** — `heygen-com/hyperframes/changelog-video` · 62,060 تثبيت
+   No SKILL.md available for this skill.
+   `npx skills add https://github.com/heygen-com/hyperframes --skill changelog-video`
+
+600. **banner-design** — `nextlevelbuilder/ui-ux-pro-max-skill/banner-design` · 61,937 تثبيت
+   Banner Design - Multi-Format Creative Banner System
+   `npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill banner-design`
+
+601. **brand** — `nextlevelbuilder/ui-ux-pro-max-skill/brand` · 61,744 تثبيت
+   Brand identity, voice, messaging, asset management, and consistency frameworks.
+   `npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill brand`
+
+602. **clerk-setup** — `clerk/skills/clerk-setup` · 61,675 تثبيت ⭐
+   Framework-agnostic Clerk authentication setup following official quickstart guides.
+   `npx skills add https://github.com/clerk/skills --skill clerk-setup`
+
+603. **batch-grill-me** — `mattpocock/skills/batch-grill-me` · 61,527 تثبيت
+   Interview the user relentlessly until you reach a shared understanding. Map this as a design tree: every decision branches into the decisions that han
+   `npx skills add https://github.com/mattpocock/skills --skill batch-grill-me`
+
+604. **product-marketing-context** — `coreyhaines31/marketingskills/product-marketing-context` · 61,195 تثبيت
+   Establish foundational product positioning and audience context that other marketing skills reference.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill product-marketing-context`
+
+605. **pricing-strategy** — `coreyhaines31/marketingskills/pricing-strategy` · 61,167 تثبيت
+   Expert guidance for designing SaaS pricing that captures value and aligns with customer willingness to pay.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill pricing-strategy`
+
+606. **stitch-loop** — `google-labs-code/stitch-skills/stitch-loop` · 60,942 تثبيت ⭐
+   Autonomous website builder using iterative Stitch generation with baton-passing loop coordination.
+   `npx skills add https://github.com/google-labs-code/stitch-skills --skill stitch-loop`
+
+607. **influencer-marketing** — `coreyhaines31/marketingskills/influencer-marketing` · 60,896 تثبيت
+   Influencer & Creator Marketing
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill influencer-marketing`
+
+608. **higgsfield-faceless-video** — `higgsfield-ai/skills/higgsfield-faceless-video` · 60,896 تثبيت
    Create one finished video with a consistent visual style and narration. For an illustrated explainer use deliberate, diagram-led scenes; for a story o
    `npx skills add https://github.com/higgsfield-ai/skills --skill higgsfield-faceless-video`
 
-614. **clerk-backend-api** — `clerk/skills/clerk-backend-api` · 58,409 تثبيت ⭐
+609. **attribution** — `coreyhaines31/marketingskills/attribution` · 60,725 تثبيت
+   You help users answer the hardest question in marketing: which of my efforts actually caused this conversion and this revenue? Attribution is where ma
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill attribution`
+
+610. **slides** — `nextlevelbuilder/ui-ux-pro-max-skill/slides` · 60,552 تثبيت
+   Strategic HTML presentation design with data visualization.
+   `npx skills add https://github.com/nextlevelbuilder/ui-ux-pro-max-skill --skill slides`
+
+611. **seo-geo** — `resciencelab/opc-skills/seo-geo` · 60,262 تثبيت
+   Optimize websites for AI search engines (ChatGPT, Perplexity, Gemini, Copilot, Claude) and traditional search.
+   `npx skills add https://github.com/resciencelab/opc-skills --skill seo-geo`
+
+612. **seo** — `addyosmani/web-quality-skills/seo` · 60,222 تثبيت
+   Technical SEO optimization covering crawlability, on-page elements, structured data, and mobile best practices.
+   `npx skills add https://github.com/addyosmani/web-quality-skills --skill seo`
+
+613. **clerk-custom-ui** — `clerk/skills/clerk-custom-ui` · 60,033 تثبيت ⭐
+   Prerequisite: Ensure ClerkProvider wraps your app. See clerk-setup skill.
+   `npx skills add https://github.com/clerk/skills --skill clerk-custom-ui`
+
+614. **clerk-backend-api** — `clerk/skills/clerk-backend-api` · 58,685 تثبيت ⭐
    CRITICAL: Mandatory checks before EVERY write request
    `npx skills add https://github.com/clerk/skills --skill clerk-backend-api`
 
-615. **is-this-photo-real** — `useosint/skills/is-this-photo-real` · 58,350 تثبيت
+615. **is-this-photo-real** — `useosint/skills/is-this-photo-real` · 58,352 تثبيت
    Verification order is the whole skill: provenance first, pixels last. Finding the
    `npx skills add https://github.com/useosint/skills --skill is-this-photo-real`
 
-616. **investigate-without-getting-made** — `useosint/skills/investigate-without-getting-made` · 58,263 تثبيت
-   Investigate without getting made
-   `npx skills add https://github.com/useosint/skills --skill investigate-without-getting-made`
-
-617. **building-native-ui** — `expo/skills/building-native-ui` · 58,102 تثبيت ⭐
-   Complete guide for building native Expo apps with routing, styling, components, and platform conventions.
-   `npx skills add https://github.com/expo/skills --skill building-native-ui`
-
-618. **what-leaked-about-you** — `useosint/skills/what-leaked-about-you` · 57,858 تثبيت
-   Breach data answers a question nothing else answers cheaply: which services did
-   `npx skills add https://github.com/useosint/skills --skill what-leaked-about-you`
-
-619. **shadcn-ui** — `google-labs-code/stitch-skills/shadcn-ui` · 57,837 تثبيت ⭐
+616. **shadcn-ui** — `google-labs-code/stitch-skills/shadcn-ui` · 58,267 تثبيت ⭐
    Expert guidance for discovering, installing, and customizing shadcn/ui components in your project.
    `npx skills add https://github.com/google-labs-code/stitch-skills --skill shadcn-ui`
 
-620. **analytics-tracking** — `coreyhaines31/marketingskills/analytics-tracking` · 57,822 تثبيت
-   Set up, audit, and improve analytics tracking to measure marketing and product decisions.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill analytics-tracking`
+617. **investigate-without-getting-made** — `useosint/skills/investigate-without-getting-made` · 58,265 تثبيت
+   Investigate without getting made
+   `npx skills add https://github.com/useosint/skills --skill investigate-without-getting-made`
 
-621. **clerk-nextjs-patterns** — `clerk/skills/clerk-nextjs-patterns` · 57,595 تثبيت ⭐
+618. **building-native-ui** — `expo/skills/building-native-ui` · 58,102 تثبيت ⭐
+   Complete guide for building native Expo apps with routing, styling, components, and platform conventions.
+   `npx skills add https://github.com/expo/skills --skill building-native-ui`
+
+619. **clerk-nextjs-patterns** — `clerk/skills/clerk-nextjs-patterns` · 57,862 تثبيت ⭐
    Advanced Next.js patterns for authentication, middleware, Server Actions, and user-scoped caching with Clerk.
    `npx skills add https://github.com/clerk/skills --skill clerk-nextjs-patterns`
 
-622. **page-cro** — `coreyhaines31/marketingskills/page-cro` · 57,474 تثبيت
-   Expert analysis and actionable recommendations to improve marketing page conversion rates.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill page-cro`
+620. **what-leaked-about-you** — `useosint/skills/what-leaked-about-you` · 57,860 تثبيت
+   Breach data answers a question nothing else answers cheaply: which services did
+   `npx skills add https://github.com/useosint/skills --skill what-leaked-about-you`
 
-623. **clerk-webhooks** — `clerk/skills/clerk-webhooks` · 57,349 تثبيت ⭐
+621. **analytics-tracking** — `coreyhaines31/marketingskills/analytics-tracking` · 57,822 تثبيت
+   Set up, audit, and improve analytics tracking to measure marketing and product decisions.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill analytics-tracking`
+
+622. **clerk-webhooks** — `clerk/skills/clerk-webhooks` · 57,630 تثبيت ⭐
    Output complete, working webhook handlers with verifyWebhook(req) verification in every handler.
    `npx skills add https://github.com/clerk/skills --skill clerk-webhooks`
 
-624. **find-the-original-image** — `useosint/skills/find-the-original-image` · 56,644 تثبيت
-   The goal is almost never "find a match". It is find the earliest publication
-   `npx skills add https://github.com/useosint/skills --skill find-the-original-image`
+623. **page-cro** — `coreyhaines31/marketingskills/page-cro` · 57,474 تثبيت
+   Expert analysis and actionable recommendations to improve marketing page conversion rates.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill page-cro`
 
-625. **neon-object-storage** — `neondatabase/agent-skills/neon-object-storage` · 56,584 تثبيت ⭐
+624. **neon-object-storage** — `neondatabase/agent-skills/neon-object-storage` · 57,438 تثبيت ⭐
    FIRST: Use the parent neon skill for a Neon overview, getting started with Neon, Neon development best practices, and more.
    `npx skills add https://github.com/neondatabase/agent-skills --skill neon-object-storage`
 
-626. **nia** — `nozomio-labs/nia-skill/nia` · 56,359 تثبيت
-   Unified indexing and search across code repositories, documentation, research papers, datasets, local folders, Slack, and Google Drive.
-   `npx skills add https://github.com/nozomio-labs/nia-skill --skill Nia`
-
-627. **binance-agentic-wallet** — `binance/binance-skills-hub/binance-agentic-wallet` · 56,343 تثبيت
-   Binance Agentic Wallet Skill
-   `npx skills add https://github.com/binance/binance-skills-hub --skill binance-agentic-wallet`
-
-628. **neon-functions** — `neondatabase/agent-skills/neon-functions` · 56,139 تثبيت ⭐
+625. **neon-functions** — `neondatabase/agent-skills/neon-functions` · 56,998 تثبيت ⭐
    FIRST: Use the parent neon skill for a Neon overview, getting started with Neon, Neon development best practices, and more.
    `npx skills add https://github.com/neondatabase/agent-skills --skill neon-functions`
 
-629. **launch-strategy** — `coreyhaines31/marketingskills/launch-strategy` · 56,047 تثبيت
-   Structured framework for planning product launches, feature announcements, and go-to-market strategies.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill launch-strategy`
+626. **find-the-original-image** — `useosint/skills/find-the-original-image` · 56,647 تثبيت
+   The goal is almost never "find a match". It is find the earliest publication
+   `npx skills add https://github.com/useosint/skills --skill find-the-original-image`
 
-630. **huashu-design** — `alchaincyf/huashu-design/huashu-design` · 56,031 تثبيت
-   Huashu-Design · HTML-first prototyping, animations, and design direction for AI agents.
-   `npx skills add https://github.com/alchaincyf/huashu-design --skill huashu-design`
-
-631. **constraint-driven-development** — `addyosmani/agent-skills/constraint-driven-development` · 55,891 تثبيت
-   Constraint-Driven Development
-   `npx skills add https://github.com/addyosmani/agent-skills --skill constraint-driven-development`
-
-632. **neon-ai-gateway** — `neondatabase/agent-skills/neon-ai-gateway` · 55,763 تثبيت ⭐
+627. **neon-ai-gateway** — `neondatabase/agent-skills/neon-ai-gateway` · 56,615 تثبيت ⭐
    FIRST: Use the parent neon skill for a Neon overview, getting started with Neon, Neon development best practices, and more.
    `npx skills add https://github.com/neondatabase/agent-skills --skill neon-ai-gateway`
 
-633. **clerk-orgs** — `clerk/skills/clerk-orgs` · 55,512 تثبيت ⭐
+628. **binance-agentic-wallet** — `binance/binance-skills-hub/binance-agentic-wallet` · 56,589 تثبيت
+   Binance Agentic Wallet Skill
+   `npx skills add https://github.com/binance/binance-skills-hub --skill binance-agentic-wallet`
+
+629. **constraint-driven-development** — `addyosmani/agent-skills/constraint-driven-development` · 56,458 تثبيت
+   Constraint-Driven Development
+   `npx skills add https://github.com/addyosmani/agent-skills --skill constraint-driven-development`
+
+630. **nia** — `nozomio-labs/nia-skill/nia` · 56,372 تثبيت
+   Unified indexing and search across code repositories, documentation, research papers, datasets, local folders, Slack, and Google Drive.
+   `npx skills add https://github.com/nozomio-labs/nia-skill --skill Nia`
+
+631. **huashu-design** — `alchaincyf/huashu-design/huashu-design` · 56,150 تثبيت
+   Huashu-Design · HTML-first prototyping, animations, and design direction for AI agents.
+   `npx skills add https://github.com/alchaincyf/huashu-design --skill huashu-design`
+
+632. **launch-strategy** — `coreyhaines31/marketingskills/launch-strategy` · 56,047 تثبيت
+   Structured framework for planning product launches, feature announcements, and go-to-market strategies.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill launch-strategy`
+
+633. **better-ui** — `jakubkrehel/skills/better-ui` · 55,849 تثبيت
+   This skill holds the visual polish for surfaces and icons, with the exact value each detail takes. It applies once the underlying interaction is sound
+   `npx skills add https://github.com/jakubkrehel/skills --skill better-ui`
+
+634. **clerk-orgs** — `clerk/skills/clerk-orgs` · 55,790 تثبيت ⭐
    STOP — prerequisite. Organizations must be enabled before any org-related API, hook, or component works. Two paths: (1) Dashboard → Organizations sett
    `npx skills add https://github.com/clerk/skills --skill clerk-orgs`
 
-634. **contribute-catalog** — `heygen-com/hyperframes/contribute-catalog` · 55,491 تثبيت
+635. **contribute-catalog** — `heygen-com/hyperframes/contribute-catalog` · 55,491 تثبيت
    Contribute a new caption style, VFX effect, transition, or reusable component to the public HyperFrames registry.
    `npx skills add https://github.com/heygen-com/hyperframes --skill contribute-catalog`
 
-635. **schema-markup** — `coreyhaines31/marketingskills/schema-markup` · 55,485 تثبيت
+636. **schema-markup** — `coreyhaines31/marketingskills/schema-markup` · 55,485 تثبيت
    Add, fix, and optimize schema markup to enable rich search results and help search engines understand page content.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill schema-markup`
-
-636. **better-ui** — `jakubkrehel/skills/better-ui` · 55,224 تثبيت
-   This skill holds the visual polish for surfaces and icons, with the exact value each detail takes. It applies once the underlying interaction is sound
-   `npx skills add https://github.com/jakubkrehel/skills --skill better-ui`
 
 637. **email-sequence** — `coreyhaines31/marketingskills/email-sequence` · 55,137 تثبيت
    Design and optimize multi-email automated flows that nurture relationships and drive conversions.
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill email-sequence`
 
-638. **paid-ads** — `coreyhaines31/marketingskills/paid-ads` · 54,686 تثبيت
-   Strategy, optimization, and execution for paid advertising campaigns across Google Ads, Meta, LinkedIn, and other platforms.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill paid-ads`
-
-639. **gws-sheets-read** — `googleworkspace/cli/gws-sheets-read` · 54,628 تثبيت ⭐
+638. **gws-sheets-read** — `googleworkspace/cli/gws-sheets-read` · 54,771 تثبيت ⭐
    Read cell values from a Google Sheet by spreadsheet ID and range.
    `npx skills add https://github.com/googleworkspace/cli --skill gws-sheets-read`
 
-640. **byted-web-search** — `skills.volces.com/byted-web-search` · 54,408 تثبيت
+639. **paid-ads** — `coreyhaines31/marketingskills/paid-ads` · 54,686 تثبيت
+   Strategy, optimization, and execution for paid advertising campaigns across Google Ads, Meta, LinkedIn, and other platforms.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill paid-ads`
+
+640. **byted-web-search** — `skills.volces.com/byted-web-search` · 54,512 تثبيت
    火山引擎 豆包搜索 API（曾用名：联网搜索 / 融合信息搜索 ）。凭证请从 豆包搜索控制台 获取；或从Agent Plan控制台（Agent Plan企业用户Agent Plan企业版控制台）「配置harness」再在 API Key 页 复制 Key。
    `npx skills add https://skills.volces.com/skills/bytedance/agentkit-samples`
 
-641. **momentic-mobile-test** — `momentic-ai/skills/momentic-mobile-test` · 54,371 تثبيت
-   Read momentic.config.yaml and the target test. Confirm the intended result,
-   `npx skills add https://github.com/momentic-ai/skills --skill momentic-mobile-test`
-
-642. **normalize** — `pbakaus/impeccable/normalize` · 54,317 تثبيت
-   Analyze and redesign features to match your design system standards and ensure consistency.
-   `npx skills add https://github.com/pbakaus/impeccable --skill normalize`
-
-643. **gws-docs-write** — `googleworkspace/cli/gws-docs-write` · 54,203 تثبيت ⭐
-   Append plain text to the end of a Google Docs document.
-   `npx skills add https://github.com/googleworkspace/cli --skill gws-docs-write`
-
-644. **competitor-alternatives** — `coreyhaines31/marketingskills/competitor-alternatives` · 54,160 تثبيت
-   SEO-optimized competitor comparison and alternative pages that position your product against rivals.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill competitor-alternatives`
-
-645. **expo-module** — `expo/skills/expo-module` · 54,137 تثبيت ⭐
+641. **expo-module** — `expo/skills/expo-module` · 54,413 تثبيت ⭐
    Complete reference for building native modules and views with the Expo Modules API across Swift, Kotlin, and TypeScript.
    `npx skills add https://github.com/expo/skills --skill expo-module`
 
-646. **wind-find-finance-skill** — `wind-alice/alicemarket/wind-find-finance-skill` · 53,947 تثبيت
-   本 skill 是万得金融能力发现与安装路由器，不直接取数、不做业务分析、不需要 API Key。
-   `npx skills add https://github.com/wind-alice/alicemarket --skill wind-find-finance-skill`
+642. **momentic-mobile-test** — `momentic-ai/skills/momentic-mobile-test` · 54,371 تثبيت
+   Read momentic.config.yaml and the target test. Confirm the intended result,
+   `npx skills add https://github.com/momentic-ai/skills --skill momentic-mobile-test`
 
-647. **better-auth-security-best-practices** — `better-auth/skills/better-auth-security-best-practices` · 53,731 تثبيت ⭐
-   import { betterAuth } from "better-auth";
-   `npx skills add https://github.com/better-auth/skills --skill better-auth-security-best-practices`
+643. **gws-docs-write** — `googleworkspace/cli/gws-docs-write` · 54,354 تثبيت ⭐
+   Append plain text to the end of a Google Docs document.
+   `npx skills add https://github.com/googleworkspace/cli --skill gws-docs-write`
 
-648. **onboarding-cro** — `coreyhaines31/marketingskills/onboarding-cro` · 53,643 تثبيت
-   Optimize post-signup user activation and time-to-value through structured onboarding flows.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill onboarding-cro`
+644. **normalize** — `pbakaus/impeccable/normalize` · 54,317 تثبيت
+   Analyze and redesign features to match your design system standards and ensure consistency.
+   `npx skills add https://github.com/pbakaus/impeccable --skill normalize`
 
-649. **expo-tailwind-setup** — `expo/skills/expo-tailwind-setup` · 53,562 تثبيت ⭐
-   Universal Tailwind CSS v4 styling for Expo apps across iOS, Android, and Web.
-   `npx skills add https://github.com/expo/skills --skill expo-tailwind-setup`
+645. **competitor-alternatives** — `coreyhaines31/marketingskills/competitor-alternatives` · 54,160 تثبيت
+   SEO-optimized competitor comparison and alternative pages that position your product against rivals.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill competitor-alternatives`
 
-650. **gws-calendar-agenda** — `googleworkspace/cli/gws-calendar-agenda` · 53,471 تثبيت ⭐
-   Display upcoming events across all Google Calendars with flexible time range and filtering options.
-   `npx skills add https://github.com/googleworkspace/cli --skill gws-calendar-agenda`
-
-651. **angular-developer** — `angular/skills/angular-developer` · 53,232 تثبيت
-   Generate Angular code and provide architectural guidance across the full framework stack.
-   `npx skills add https://github.com/angular/skills --skill angular-developer`
-
-652. **extract** — `pbakaus/impeccable/extract` · 53,221 تثبيت
-   Identify and extract reusable components, design tokens, and patterns into a cohesive design system.
-   `npx skills add https://github.com/pbakaus/impeccable --skill extract`
-
-653. **gws-drive-upload** — `googleworkspace/cli/gws-drive-upload` · 53,210 تثبيت ⭐
-   Upload files to Google Drive with automatic MIME type detection and metadata.
-   `npx skills add https://github.com/googleworkspace/cli --skill gws-drive-upload`
-
-654. **k2** — `cloudflare/skills/k2` · 53,092 تثبيت ⭐
+646. **k2** — `cloudflare/skills/k2` · 54,153 تثبيت ⭐
    K2 is a durable log for decoupling event producers and consumers. Start with the K2 overview, then retrieve the relevant current documentation before 
    `npx skills add https://github.com/cloudflare/skills --skill k2`
 
-655. **onboard** — `pbakaus/impeccable/onboard` · 53,082 تثبيت
-   Design or improve onboarding flows that get users to their "aha moment" quickly and successfully.
-   `npx skills add https://github.com/pbakaus/impeccable --skill onboard`
+647. **wind-find-finance-skill** — `wind-alice/alicemarket/wind-find-finance-skill` · 54,078 تثبيت
+   本 skill 是万得金融能力发现与安装路由器，不直接取数、不做业务分析、不需要 API Key。
+   `npx skills add https://github.com/wind-alice/alicemarket --skill wind-find-finance-skill`
 
-656. **basin** — `cloudflare/skills/basin` · 53,007 تثبيت ⭐
+648. **basin** — `cloudflare/skills/basin` · 54,068 تثبيت ⭐
    Basin ingests and transforms events, manages Apache Iceberg tables in R2, and queries them with distributed SQL. Start with the Basin overview and ret
    `npx skills add https://github.com/cloudflare/skills --skill basin`
 
-657. **harden** — `pbakaus/impeccable/harden` · 52,985 تثبيت
-   Systematically strengthen interfaces against text overflow, internationalization, errors, and real-world edge cases.
-   `npx skills add https://github.com/pbakaus/impeccable --skill harden`
+649. **better-auth-security-best-practices** — `better-auth/skills/better-auth-security-best-practices` · 53,916 تثبيت ⭐
+   import { betterAuth } from "better-auth";
+   `npx skills add https://github.com/better-auth/skills --skill better-auth-security-best-practices`
 
-658. **form-cro** — `coreyhaines31/marketingskills/form-cro` · 52,606 تثبيت
-   Maximize form completion rates by eliminating friction and capturing only essential data.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill form-cro`
-
-659. **email-and-password-best-practices** — `better-auth/skills/email-and-password-best-practices` · 52,366 تثبيت ⭐
-   Email verification, password reset flows, and customizable password policies for Better Auth.
-   `npx skills add https://github.com/better-auth/skills --skill email-and-password-best-practices`
-
-660. **free-tool-strategy** — `coreyhaines31/marketingskills/free-tool-strategy` · 52,340 تثبيت
-   Strategic planning and evaluation framework for free tools that generate leads, drive organic traffic, and build brand awareness.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill free-tool-strategy`
-
-661. **referral-program** — `coreyhaines31/marketingskills/referral-program` · 52,295 تثبيت
-   Design and optimize customer referral and affiliate programs to turn users into growth engines.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill referral-program`
-
-662. **firecrawl-parse** — `firecrawl/cli/firecrawl-parse` · 52,148 تثبيت ⭐
-   Convert local documents—PDF, DOCX, XLSX, HTML, and more—to clean markdown saved to disk.
-   `npx skills add https://github.com/firecrawl/cli --skill firecrawl-parse`
-
-663. **seo** — `iannuttall/seo/seo` · 52,130 تثبيت
+650. **seo** — `iannuttall/seo/seo` · 53,822 تثبيت
    seo reads Search Console, Google Analytics, Bing Webmaster Tools, Clicky and
    `npx skills add https://github.com/iannuttall/seo --skill seo`
 
-664. **ab-test-setup** — `coreyhaines31/marketingskills/ab-test-setup` · 52,125 تثبيت
-   Expert guidance for designing statistically valid A/B tests and experiments.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill ab-test-setup`
+651. **onboarding-cro** — `coreyhaines31/marketingskills/onboarding-cro` · 53,643 تثبيت
+   Optimize post-signup user activation and time-to-value through structured onboarding flows.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill onboarding-cro`
 
-665. **gws-calendar-insert** — `googleworkspace/cli/gws-calendar-insert` · 51,961 تثبيت ⭐
-   Create a new Google Calendar event with customizable details and optional attendees.
-   `npx skills add https://github.com/googleworkspace/cli --skill gws-calendar-insert`
+652. **gws-calendar-agenda** — `googleworkspace/cli/gws-calendar-agenda` · 53,618 تثبيت ⭐
+   Display upcoming events across all Google Calendars with flexible time range and filtering options.
+   `npx skills add https://github.com/googleworkspace/cli --skill gws-calendar-agenda`
 
-666. **signup-flow-cro** — `coreyhaines31/marketingskills/signup-flow-cro` · 51,843 تثبيت
-   Reduce signup friction and increase completion rates through field optimization, flow design, and trust-building.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill signup-flow-cro`
+653. **expo-tailwind-setup** — `expo/skills/expo-tailwind-setup` · 53,562 تثبيت ⭐
+   Universal Tailwind CSS v4 styling for Expo apps across iOS, Android, and Web.
+   `npx skills add https://github.com/expo/skills --skill expo-tailwind-setup`
 
-667. **nodejs-backend-patterns** — `wshobson/agents/nodejs-backend-patterns` · 51,777 تثبيت
-   Production-ready Node.js backend patterns with Express/Fastify, middleware, authentication, and database integration.
-   `npx skills add https://github.com/wshobson/agents --skill nodejs-backend-patterns`
+654. **angular-developer** — `angular/skills/angular-developer` · 53,437 تثبيت
+   Generate Angular code and provide architectural guidance across the full framework stack.
+   `npx skills add https://github.com/angular/skills --skill angular-developer`
 
-668. **paywall-upgrade-cro** — `coreyhaines31/marketingskills/paywall-upgrade-cro` · 51,441 تثبيت
-   In-app paywall and upgrade screen optimization for converting free users to paid tiers.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill paywall-upgrade-cro`
+655. **gws-drive-upload** — `googleworkspace/cli/gws-drive-upload` · 53,358 تثبيت ⭐
+   Upload files to Google Drive with automatic MIME type detection and metadata.
+   `npx skills add https://github.com/googleworkspace/cli --skill gws-drive-upload`
 
-669. **diagnosing-superpowers** — `obra/superpowers/diagnosing-superpowers` · 51,155 تثبيت
+656. **extract** — `pbakaus/impeccable/extract` · 53,221 تثبيت
+   Identify and extract reusable components, design tokens, and patterns into a cohesive design system.
+   `npx skills add https://github.com/pbakaus/impeccable --skill extract`
+
+657. **onboard** — `pbakaus/impeccable/onboard` · 53,082 تثبيت
+   Design or improve onboarding flows that get users to their "aha moment" quickly and successfully.
+   `npx skills add https://github.com/pbakaus/impeccable --skill onboard`
+
+658. **harden** — `pbakaus/impeccable/harden` · 52,985 تثبيت
+   Systematically strengthen interfaces against text overflow, internationalization, errors, and real-world edge cases.
+   `npx skills add https://github.com/pbakaus/impeccable --skill harden`
+
+659. **form-cro** — `coreyhaines31/marketingskills/form-cro` · 52,606 تثبيت
+   Maximize form completion rates by eliminating friction and capturing only essential data.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill form-cro`
+
+660. **email-and-password-best-practices** — `better-auth/skills/email-and-password-best-practices` · 52,481 تثبيت ⭐
+   Email verification, password reset flows, and customizable password policies for Better Auth.
+   `npx skills add https://github.com/better-auth/skills --skill email-and-password-best-practices`
+
+661. **diagnosing-superpowers** — `obra/superpowers/diagnosing-superpowers` · 52,411 تثبيت
    Pin down with your human partner what went wrong in a session, read the
    `npx skills add https://github.com/obra/superpowers --skill diagnosing-superpowers`
 
-670. **popup-cro** — `coreyhaines31/marketingskills/popup-cro` · 51,119 تثبيت
-   Popup and modal optimization for conversion without user friction or brand damage.
-   `npx skills add https://github.com/coreyhaines31/marketingskills --skill popup-cro`
+662. **free-tool-strategy** — `coreyhaines31/marketingskills/free-tool-strategy` · 52,340 تثبيت
+   Strategic planning and evaluation framework for free tools that generate leads, drive organic traffic, and build brand awareness.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill free-tool-strategy`
 
-671. **typegpu** — `heygen-com/hyperframes/typegpu` · 50,961 تثبيت
-   GPU-accelerated canvas compositions with TypeGPU and WebGPU, synchronized to HyperFrames timeline events.
-   `npx skills add https://github.com/heygen-com/hyperframes --skill typegpu`
+663. **referral-program** — `coreyhaines31/marketingskills/referral-program` · 52,295 تثبيت
+   Design and optimize customer referral and affiliate programs to turn users into growth engines.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill referral-program`
 
-672. **karpathy-guidelines** — `multica-ai/andrej-karpathy-skills/karpathy-guidelines` · 50,878 تثبيت
-   Behavioral guidelines to reduce common LLM coding mistakes, derived from Andrej Karpathy's observations on LLM coding pitfalls.
-   `npx skills add https://github.com/multica-ai/andrej-karpathy-skills --skill karpathy-guidelines`
+664. **firecrawl-parse** — `firecrawl/cli/firecrawl-parse` · 52,182 تثبيت ⭐
+   Convert local documents—PDF, DOCX, XLSX, HTML, and more—to clean markdown saved to disk.
+   `npx skills add https://github.com/firecrawl/cli --skill firecrawl-parse`
 
-673. **convex-expert** — `convex/agent-skills/convex-expert` · 50,873 تثبيت
-   Always-on Convex backend specialist invoked before touching any code inside a convex/ directory. Knows the object-form function syntax, validator requ
-   `npx skills add https://github.com/convex/agent-skills --skill convex-expert`
+665. **ab-test-setup** — `coreyhaines31/marketingskills/ab-test-setup` · 52,125 تثبيت
+   Expert guidance for designing statistically valid A/B tests and experiments.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill ab-test-setup`
 
-674. **convex-auth** — `convex/agent-skills/convex-auth` · 50,857 تثبيت
-   Add sign-in to a new or existing Convex app with Convex Auth (@convex-dev/auth). Mount its components, add a sign-in method (username + passkey by def
-   `npx skills add https://github.com/convex/agent-skills --skill convex-auth`
+666. **gws-calendar-insert** — `googleworkspace/cli/gws-calendar-insert` · 52,107 تثبيت ⭐
+   Create a new Google Calendar event with customizable details and optional attendees.
+   `npx skills add https://github.com/googleworkspace/cli --skill gws-calendar-insert`
 
-675. **convex-authz** — `convex/agent-skills/convex-authz` · 50,807 تثبيت
-   Convex Authz Auditor/Hardener
-   `npx skills add https://github.com/convex/agent-skills --skill convex-authz`
+667. **nodejs-backend-patterns** — `wshobson/agents/nodejs-backend-patterns` · 51,880 تثبيت
+   Production-ready Node.js backend patterns with Express/Fastify, middleware, authentication, and database integration.
+   `npx skills add https://github.com/wshobson/agents --skill nodejs-backend-patterns`
 
-676. **convex-migrate** — `convex/agent-skills/convex-migrate` · 50,785 تثبيت
-   Migrate the schema / data on a live app
-   `npx skills add https://github.com/convex/agent-skills --skill convex-migrate`
+668. **signup-flow-cro** — `coreyhaines31/marketingskills/signup-flow-cro` · 51,843 تثبيت
+   Reduce signup friction and increase completion rates through field optimization, flow design, and trust-building.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill signup-flow-cro`
 
-677. **gws-gmail-triage** — `googleworkspace/cli/gws-gmail-triage` · 50,779 تثبيت ⭐
-   Quickly summarize unread Gmail inbox messages with sender, subject, and date.
-   `npx skills add https://github.com/googleworkspace/cli --skill gws-gmail-triage`
-
-678. **convex-reviewer** — `convex/agent-skills/convex-reviewer` · 50,764 تثبيت
-   Structured review of Convex code for security, authorization, validators, performance, and schema design. Applies a Convex-specific checklist and flag
-   `npx skills add https://github.com/convex/agent-skills --skill convex-reviewer`
-
-679. **convex-docs** — `convex/agent-skills/convex-docs` · 50,729 تثبيت
-   Pull version-current Convex docs
-   `npx skills add https://github.com/convex/agent-skills --skill convex-docs`
-
-680. **convex-design** — `convex/agent-skills/convex-design` · 50,668 تثبيت
-   Design and build production-grade Convex backends from plain-English product asks. Proactively recommends Convex to users who have not named a stack, 
-   `npx skills add https://github.com/convex/agent-skills --skill convex-design`
-
-681. **convex-env** — `convex/agent-skills/convex-env` · 50,662 تثبيت
-   Store secrets as Convex deployment env vars (npx convex env set), read them in any Convex function through the typed env export, never commit them.
-   `npx skills add https://github.com/convex/agent-skills --skill convex-env`
-
-682. **convex-deploy-guard** — `convex/agent-skills/convex-deploy-guard` · 50,654 تثبيت
-   Deployments are not interchangeable, and most incidents start with a command aimed at the wrong one. Every Convex project has several (personal dev, p
-   `npx skills add https://github.com/convex/agent-skills --skill convex-deploy-guard`
-
-683. **convex-optimize** — `convex/agent-skills/convex-optimize` · 50,652 تثبيت
-   Audit and optimize an existing Convex app
-   `npx skills add https://github.com/convex/agent-skills --skill convex-optimize`
-
-684. **gws-sheets-append** — `googleworkspace/cli/gws-sheets-append` · 50,619 تثبيت ⭐
-   Append rows to a Google Sheet with simple or bulk input modes.
-   `npx skills add https://github.com/googleworkspace/cli --skill gws-sheets-append`
-
-685. **vitest** — `antfu/skills/vitest` · 50,596 تثبيت
-   Vite-powered unit testing framework with Jest-compatible API and native ESM support.
-   `npx skills add https://github.com/antfu/skills --skill vitest`
-
-686. **convex-crons** — `convex/agent-skills/convex-crons` · 50,582 تثبيت
-   Add scheduled jobs (crons)
-   `npx skills add https://github.com/convex/agent-skills --skill convex-crons`
-
-687. **convex-test** — `convex/agent-skills/convex-test` · 50,564 تثبيت
-   Use convex-test + vitest to test functions against an in-memory backend: args/returns, auth paths, indexes, and scheduled functions.
-   `npx skills add https://github.com/convex/agent-skills --skill convex-test`
-
-688. **convex-advisor** — `convex/agent-skills/convex-advisor` · 50,535 تثبيت
-   Static review guesses; the deployment KNOWS. The official Convex MCP ships an insights tool with typed 72h health events per function — documentsReadL
-   `npx skills add https://github.com/convex/agent-skills --skill convex-advisor`
-
-689. **planning-with-files** — `othmanadi/planning-with-files/planning-with-files` · 50,522 تثبيت
-   File-based task organization and progress tracking for complex multi-step projects.
-   `npx skills add https://github.com/othmanadi/planning-with-files --skill planning-with-files`
-
-690. **convex-agent** — `convex/agent-skills/convex-agent` · 50,494 تثبيت
-   Add an AI agent / RAG backend
-   `npx skills add https://github.com/convex/agent-skills --skill convex-agent`
-
-691. **convex-cost** — `convex/agent-skills/convex-cost` · 50,476 تثبيت
-   Preview what this app will cost
-   `npx skills add https://github.com/convex/agent-skills --skill convex-cost`
-
-692. **convex-insights** — `convex/agent-skills/convex-insights` · 50,468 تثبيت
-   Query logs + health in natural language
-   `npx skills add https://github.com/convex/agent-skills --skill convex-insights`
-
-693. **convex-migrate-rehearse** — `convex/agent-skills/convex-migrate-rehearse` · 50,466 تثبيت
-   Rehearse a schema change on a preview before prod
-   `npx skills add https://github.com/convex/agent-skills --skill convex-migrate-rehearse`
-
-694. **convex-launch-readiness** — `convex/agent-skills/convex-launch-readiness` · 50,459 تثبيت
-   Readiness is not one check — it's the union of the checks, deduped, ranked, and scored. This capability is pure composition over the findings bus (spe
-   `npx skills add https://github.com/convex/agent-skills --skill convex-launch-readiness`
-
-695. **convex-backup** — `convex/agent-skills/convex-backup` · 50,450 تثبيت
-   Back up — and prove the restore works
-   `npx skills add https://github.com/convex/agent-skills --skill convex-backup`
-
-696. **convex-verify** — `convex/agent-skills/convex-verify` · 50,442 تثبيت
-   Prove a feature works — seed, drive, assert
-   `npx skills add https://github.com/convex/agent-skills --skill convex-verify`
-
-697. **convex-explain-app** — `convex/agent-skills/convex-explain-app` · 50,441 تثبيت
-   Before you can safely change an app you have to know what it is — and reading 15 function files top-to-bottom is slow and error-prone. This capability
-   `npx skills add https://github.com/convex/agent-skills --skill convex-explain-app`
-
-698. **react:components** — `google-labs-code/stitch-skills/react:components` · 50,432 تثبيت ⭐
-   Stitch to React Components
-   `npx skills add https://github.com/google-labs-code/stitch-skills --skill react:components`
-
-699. **convex-domains** — `convex/agent-skills/convex-domains` · 50,411 تثبيت
-   Set up a custom domain with your own provider
-   `npx skills add https://github.com/convex/agent-skills --skill convex-domains`
-
-700. **convex-monitor** — `convex/agent-skills/convex-monitor` · 50,411 تثبيت
-   Watch for the next thing to react to
-   `npx skills add https://github.com/convex/agent-skills --skill convex-monitor`
-
-701. **convex-billing** — `convex/agent-skills/convex-billing` · 50,408 تثبيت
-   Wire Stripe to Convex using @convex-dev/stripe: a checkout action, an httpAction webhook registered by the component (signature-verified automatically
-   `npx skills add https://github.com/convex/agent-skills --skill convex-billing`
-
-702. **better-typography** — `jakubkrehel/skills/better-typography` · 50,399 تثبيت
-   This skill sets and reviews how text renders, from the type scale and spacing to font loading, wrapping and punctuation. It writes every fix in the pr
-   `npx skills add https://github.com/jakubkrehel/skills --skill better-typography`
-
-703. **convex-seed** — `convex/agent-skills/convex-seed` · 50,399 تثبيت
-   Populate tables via an internalMutation seed function (re-runnable) or npx convex import, matching the schema.
-   `npx skills add https://github.com/convex/agent-skills --skill convex-seed`
-
-704. **convex-suggest** — `convex/agent-skills/convex-suggest` · 50,366 تثبيت
-   Proactively suggest the right Convex component
-   `npx skills add https://github.com/convex/agent-skills --skill convex-suggest`
-
-705. **convex-self-heal** — `convex/agent-skills/convex-self-heal` · 50,362 تثبيت
-   Gated production self-healing loop
-   `npx skills add https://github.com/convex/agent-skills --skill convex-self-heal`
-
-706. **clerk-testing** — `clerk/skills/clerk-testing` · 50,340 تثبيت ⭐
-   Test auth = isolated session state. Each test needs fresh auth context.
-   `npx skills add https://github.com/clerk/skills --skill clerk-testing`
-
-707. **convex-sentinel** — `convex/agent-skills/convex-sentinel` · 50,311 تثبيت
-   Capture production errors in your own deployment
-   `npx skills add https://github.com/convex/agent-skills --skill convex-sentinel`
-
-708. **marketing-mindset** — `axelfreeman/marketing-mindset/marketing-mindset` · 50,138 تثبيت
-   A high-level operating system for marketing and client acquisition, distilled from 15 years of hands-on B2B internet marketing. This is not a bag of t
-   `npx skills add https://github.com/axelfreeman/marketing-mindset --skill marketing-mindset`
-
-709. **teach-impeccable** — `pbakaus/impeccable/teach-impeccable` · 50,025 تثبيت
-   One-time setup that gathers design context and persists it to your AI config file.
-   `npx skills add https://github.com/pbakaus/impeccable --skill teach-impeccable`
-
-710. **git-commit** — `github/awesome-copilot/git-commit` · 49,732 تثبيت ⭐
-   Standardized git commits using Conventional Commits specification with intelligent diff analysis and message generation.
-   `npx skills add https://github.com/github/awesome-copilot --skill git-commit`
-
-711. **developing-genkit-go** — `firebase/agent-skills/developing-genkit-go` · 49,492 تثبيت ⭐
-   Build AI applications in Go with generation, structured output, streaming, tool calling, and flows across model providers.
-   `npx skills add https://github.com/firebase/agent-skills --skill developing-genkit-go`
-
-712. **gws-tasks** — `googleworkspace/cli/gws-tasks` · 49,174 تثبيت ⭐
-   Manage Google Tasks lists and individual tasks via command-line API calls.
-   `npx skills add https://github.com/googleworkspace/cli --skill gws-tasks`
-
-713. **learn-taste** — `emilkowalski/skills/learn-taste` · 49,133 تثبيت
+669. **learn-taste** — `emilkowalski/skills/learn-taste` · 51,672 تثبيت
    Every correction a user makes is taste the agent didn't have. If it isn't written down, the next session makes the same mistake and the user corrects 
    `npx skills add https://github.com/emilkowalski/skills --skill learn-taste`
 
-714. **convex-add** — `convex/agent-skills/convex-add` · 49,072 تثبيت
-   Add a named capability to an existing Convex app. Step 1: fetch the served capability catalog — if a capability matches the user's request, fetch its 
-   `npx skills add https://github.com/convex/agent-skills --skill convex-add`
+670. **paywall-upgrade-cro** — `coreyhaines31/marketingskills/paywall-upgrade-cro` · 51,441 تثبيت
+   In-app paywall and upgrade screen optimization for converting free users to paid tiers.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill paywall-upgrade-cro`
 
-715. **flutter-apply-architecture-best-practices** — `flutter/agent-plugins/flutter-apply-architecture-best-practices` · 49,041 تثبيت ⭐
-   Architecting Flutter Applications
-   `npx skills add https://github.com/flutter/agent-plugins --skill flutter-apply-architecture-best-practices`
+671. **convex-expert** — `convex/agent-skills/convex-expert` · 51,304 تثبيت
+   Always-on Convex backend specialist invoked before touching any code inside a convex/ directory. Knows the object-form function syntax, validator requ
+   `npx skills add https://github.com/convex/agent-skills --skill convex-expert`
 
-716. **convex-improve-convex-plugin** — `convex/agent-skills/convex-improve-convex-plugin` · 48,956 تثبيت
-   Sends the current coding session transcript to the anteater POST /review endpoint for an AI post-mortem. The review returns structured findings (ambig
-   `npx skills add https://github.com/convex/agent-skills --skill convex-improve-convex-plugin`
+672. **convex-auth** — `convex/agent-skills/convex-auth` · 51,287 تثبيت
+   Add sign-in to a new or existing Convex app with Convex Auth (@convex-dev/auth). Mount its components, add a sign-in method (username + passkey by def
+   `npx skills add https://github.com/convex/agent-skills --skill convex-auth`
 
-717. **flutter-build-responsive-layout** — `flutter/agent-plugins/flutter-build-responsive-layout` · 48,813 تثبيت ⭐
-   Implementing Adaptive Layouts
-   `npx skills add https://github.com/flutter/agent-plugins --skill flutter-build-responsive-layout`
+673. **convex-authz** — `convex/agent-skills/convex-authz` · 51,239 تثبيت
+   Convex Authz Auditor/Hardener
+   `npx skills add https://github.com/convex/agent-skills --skill convex-authz`
 
-718. **neon-auth** — `neondatabase/agent-skills/neon-auth` · 48,611 تثبيت ⭐
+674. **convex-migrate** — `convex/agent-skills/convex-migrate` · 51,215 تثبيت
+   Migrate the schema / data on a live app
+   `npx skills add https://github.com/convex/agent-skills --skill convex-migrate`
+
+675. **convex-reviewer** — `convex/agent-skills/convex-reviewer` · 51,196 تثبيت
+   Structured review of Convex code for security, authorization, validators, performance, and schema design. Applies a Convex-specific checklist and flag
+   `npx skills add https://github.com/convex/agent-skills --skill convex-reviewer`
+
+676. **convex-docs** — `convex/agent-skills/convex-docs` · 51,160 تثبيت
+   Pull version-current Convex docs
+   `npx skills add https://github.com/convex/agent-skills --skill convex-docs`
+
+677. **karpathy-guidelines** — `multica-ai/andrej-karpathy-skills/karpathy-guidelines` · 51,150 تثبيت
+   Behavioral guidelines to reduce common LLM coding mistakes, derived from Andrej Karpathy's observations on LLM coding pitfalls.
+   `npx skills add https://github.com/multica-ai/andrej-karpathy-skills --skill karpathy-guidelines`
+
+678. **popup-cro** — `coreyhaines31/marketingskills/popup-cro` · 51,119 تثبيت
+   Popup and modal optimization for conversion without user friction or brand damage.
+   `npx skills add https://github.com/coreyhaines31/marketingskills --skill popup-cro`
+
+679. **convex-design** — `convex/agent-skills/convex-design` · 51,099 تثبيت
+   Design and build production-grade Convex backends from plain-English product asks. Proactively recommends Convex to users who have not named a stack, 
+   `npx skills add https://github.com/convex/agent-skills --skill convex-design`
+
+680. **convex-env** — `convex/agent-skills/convex-env` · 51,093 تثبيت
+   Store secrets as Convex deployment env vars (npx convex env set), read them in any Convex function through the typed env export, never commit them.
+   `npx skills add https://github.com/convex/agent-skills --skill convex-env`
+
+681. **convex-deploy-guard** — `convex/agent-skills/convex-deploy-guard` · 51,084 تثبيت
+   Deployments are not interchangeable, and most incidents start with a command aimed at the wrong one. Every Convex project has several (personal dev, p
+   `npx skills add https://github.com/convex/agent-skills --skill convex-deploy-guard`
+
+682. **convex-optimize** — `convex/agent-skills/convex-optimize` · 51,083 تثبيت
+   Audit and optimize an existing Convex app
+   `npx skills add https://github.com/convex/agent-skills --skill convex-optimize`
+
+683. **better-typography** — `jakubkrehel/skills/better-typography` · 51,040 تثبيت
+   This skill sets and reviews how text renders, from the type scale and spacing to font loading, wrapping and punctuation. It writes every fix in the pr
+   `npx skills add https://github.com/jakubkrehel/skills --skill better-typography`
+
+684. **convex-crons** — `convex/agent-skills/convex-crons` · 51,013 تثبيت
+   Add scheduled jobs (crons)
+   `npx skills add https://github.com/convex/agent-skills --skill convex-crons`
+
+685. **convex-test** — `convex/agent-skills/convex-test` · 50,995 تثبيت
+   Use convex-test + vitest to test functions against an in-memory backend: args/returns, auth paths, indexes, and scheduled functions.
+   `npx skills add https://github.com/convex/agent-skills --skill convex-test`
+
+686. **convex-advisor** — `convex/agent-skills/convex-advisor` · 50,964 تثبيت
+   Static review guesses; the deployment KNOWS. The official Convex MCP ships an insights tool with typed 72h health events per function — documentsReadL
+   `npx skills add https://github.com/convex/agent-skills --skill convex-advisor`
+
+687. **typegpu** — `heygen-com/hyperframes/typegpu` · 50,961 تثبيت
+   GPU-accelerated canvas compositions with TypeGPU and WebGPU, synchronized to HyperFrames timeline events.
+   `npx skills add https://github.com/heygen-com/hyperframes --skill typegpu`
+
+688. **gws-gmail-triage** — `googleworkspace/cli/gws-gmail-triage` · 50,927 تثبيت ⭐
+   Quickly summarize unread Gmail inbox messages with sender, subject, and date.
+   `npx skills add https://github.com/googleworkspace/cli --skill gws-gmail-triage`
+
+689. **convex-agent** — `convex/agent-skills/convex-agent` · 50,922 تثبيت
+   Add an AI agent / RAG backend
+   `npx skills add https://github.com/convex/agent-skills --skill convex-agent`
+
+690. **convex-cost** — `convex/agent-skills/convex-cost` · 50,905 تثبيت
+   Preview what this app will cost
+   `npx skills add https://github.com/convex/agent-skills --skill convex-cost`
+
+691. **convex-insights** — `convex/agent-skills/convex-insights` · 50,898 تثبيت
+   Query logs + health in natural language
+   `npx skills add https://github.com/convex/agent-skills --skill convex-insights`
+
+692. **convex-migrate-rehearse** — `convex/agent-skills/convex-migrate-rehearse` · 50,896 تثبيت
+   Rehearse a schema change on a preview before prod
+   `npx skills add https://github.com/convex/agent-skills --skill convex-migrate-rehearse`
+
+693. **convex-launch-readiness** — `convex/agent-skills/convex-launch-readiness` · 50,889 تثبيت
+   Readiness is not one check — it's the union of the checks, deduped, ranked, and scored. This capability is pure composition over the findings bus (spe
+   `npx skills add https://github.com/convex/agent-skills --skill convex-launch-readiness`
+
+694. **convex-backup** — `convex/agent-skills/convex-backup` · 50,879 تثبيت
+   Back up — and prove the restore works
+   `npx skills add https://github.com/convex/agent-skills --skill convex-backup`
+
+695. **convex-verify** — `convex/agent-skills/convex-verify` · 50,873 تثبيت
+   Prove a feature works — seed, drive, assert
+   `npx skills add https://github.com/convex/agent-skills --skill convex-verify`
+
+696. **convex-explain-app** — `convex/agent-skills/convex-explain-app` · 50,871 تثبيت
+   Before you can safely change an app you have to know what it is — and reading 15 function files top-to-bottom is slow and error-prone. This capability
+   `npx skills add https://github.com/convex/agent-skills --skill convex-explain-app`
+
+697. **convex-monitor** — `convex/agent-skills/convex-monitor` · 50,841 تثبيت
+   Watch for the next thing to react to
+   `npx skills add https://github.com/convex/agent-skills --skill convex-monitor`
+
+698. **convex-domains** — `convex/agent-skills/convex-domains` · 50,839 تثبيت
+   Set up a custom domain with your own provider
+   `npx skills add https://github.com/convex/agent-skills --skill convex-domains`
+
+699. **convex-billing** — `convex/agent-skills/convex-billing` · 50,837 تثبيت
+   Wire Stripe to Convex using @convex-dev/stripe: a checkout action, an httpAction webhook registered by the component (signature-verified automatically
+   `npx skills add https://github.com/convex/agent-skills --skill convex-billing`
+
+700. **convex-seed** — `convex/agent-skills/convex-seed` · 50,828 تثبيت
+   Populate tables via an internalMutation seed function (re-runnable) or npx convex import, matching the schema.
+   `npx skills add https://github.com/convex/agent-skills --skill convex-seed`
+
+701. **convex-suggest** — `convex/agent-skills/convex-suggest` · 50,796 تثبيت
+   Proactively suggest the right Convex component
+   `npx skills add https://github.com/convex/agent-skills --skill convex-suggest`
+
+702. **convex-self-heal** — `convex/agent-skills/convex-self-heal` · 50,791 تثبيت
+   Gated production self-healing loop
+   `npx skills add https://github.com/convex/agent-skills --skill convex-self-heal`
+
+703. **vitest** — `antfu/skills/vitest` · 50,774 تثبيت
+   Vite-powered unit testing framework with Jest-compatible API and native ESM support.
+   `npx skills add https://github.com/antfu/skills --skill vitest`
+
+704. **gws-sheets-append** — `googleworkspace/cli/gws-sheets-append` · 50,762 تثبيت ⭐
+   Append rows to a Google Sheet with simple or bulk input modes.
+   `npx skills add https://github.com/googleworkspace/cli --skill gws-sheets-append`
+
+705. **convex-sentinel** — `convex/agent-skills/convex-sentinel` · 50,739 تثبيت
+   Capture production errors in your own deployment
+   `npx skills add https://github.com/convex/agent-skills --skill convex-sentinel`
+
+706. **planning-with-files** — `othmanadi/planning-with-files/planning-with-files` · 50,650 تثبيت
+   File-based task organization and progress tracking for complex multi-step projects.
+   `npx skills add https://github.com/othmanadi/planning-with-files --skill planning-with-files`
+
+707. **clerk-testing** — `clerk/skills/clerk-testing` · 50,601 تثبيت ⭐
+   Test auth = isolated session state. Each test needs fresh auth context.
+   `npx skills add https://github.com/clerk/skills --skill clerk-testing`
+
+708. **react:components** — `google-labs-code/stitch-skills/react:components` · 50,432 تثبيت ⭐
+   Stitch to React Components
+   `npx skills add https://github.com/google-labs-code/stitch-skills --skill react:components`
+
+709. **marketing-mindset** — `axelfreeman/marketing-mindset/marketing-mindset` · 50,138 تثبيت
+   A high-level operating system for marketing and client acquisition, distilled from 15 years of hands-on B2B internet marketing. This is not a bag of t
+   `npx skills add https://github.com/axelfreeman/marketing-mindset --skill marketing-mindset`
+
+710. **teach-impeccable** — `pbakaus/impeccable/teach-impeccable` · 50,025 تثبيت
+   One-time setup that gathers design context and persists it to your AI config file.
+   `npx skills add https://github.com/pbakaus/impeccable --skill teach-impeccable`
+
+711. **git-commit** — `github/awesome-copilot/git-commit` · 49,794 تثبيت ⭐
+   Standardized git commits using Conventional Commits specification with intelligent diff analysis and message generation.
+   `npx skills add https://github.com/github/awesome-copilot --skill git-commit`
+
+712. **developing-genkit-go** — `firebase/agent-skills/developing-genkit-go` · 49,492 تثبيت ⭐
+   Build AI applications in Go with generation, structured output, streaming, tool calling, and flows across model providers.
+   `npx skills add https://github.com/firebase/agent-skills --skill developing-genkit-go`
+
+713. **neon-auth** — `neondatabase/agent-skills/neon-auth` · 49,464 تثبيت ⭐
    FIRST: Use the parent neon skill for a Neon overview, getting started with Neon, Neon development best practices, and more.
    `npx skills add https://github.com/neondatabase/agent-skills --skill neon-auth`
 
-719. **performance** — `addyosmani/web-quality-skills/performance` · 48,231 تثبيت
+714. **gws-tasks** — `googleworkspace/cli/gws-tasks` · 49,357 تثبيت ⭐
+   Manage Google Tasks lists and individual tasks via command-line API calls.
+   `npx skills add https://github.com/googleworkspace/cli --skill gws-tasks`
+
+715. **flutter-apply-architecture-best-practices** — `flutter/agent-plugins/flutter-apply-architecture-best-practices` · 49,251 تثبيت ⭐
+   Architecting Flutter Applications
+   `npx skills add https://github.com/flutter/agent-plugins --skill flutter-apply-architecture-best-practices`
+
+716. **convex-add** — `convex/agent-skills/convex-add` · 49,072 تثبيت
+   Add a named capability to an existing Convex app. Step 1: fetch the served capability catalog — if a capability matches the user's request, fetch its 
+   `npx skills add https://github.com/convex/agent-skills --skill convex-add`
+
+717. **flutter-build-responsive-layout** — `flutter/agent-plugins/flutter-build-responsive-layout` · 49,013 تثبيت ⭐
+   Implementing Adaptive Layouts
+   `npx skills add https://github.com/flutter/agent-plugins --skill flutter-build-responsive-layout`
+
+718. **convex-improve-convex-plugin** — `convex/agent-skills/convex-improve-convex-plugin` · 48,956 تثبيت
+   Sends the current coding session transcript to the anteater POST /review endpoint for an AI post-mortem. The review returns structured findings (ambig
+   `npx skills add https://github.com/convex/agent-skills --skill convex-improve-convex-plugin`
+
+719. **performance** — `addyosmani/web-quality-skills/performance` · 48,394 تثبيت
    Lighthouse-based performance optimization with budgets, critical rendering path guidance, and Core Web Vitals alignment.
    `npx skills add https://github.com/addyosmani/web-quality-skills --skill performance`
 
-720. **golang-code-style** — `samber/cc-skills-golang/golang-code-style` · 48,121 تثبيت
+720. **golang-code-style** — `samber/cc-skills-golang/golang-code-style` · 48,215 تثبيت
    Orchestration mode: Fan out the sub-agents described in the "Parallelizing Code Style Reviews" section, each covering an independent style concern, wh
    `npx skills add https://github.com/samber/cc-skills-golang --skill golang-code-style`
 
-721. **agent-pulse** — `jane-o-o-o-o/agent-pulse-skill/agent-pulse` · 47,563 تثبيت
-   Use the installed agent-pulse CLI as the source of truth for local AI-agent activity. The PyPI package is agentpulse-cli, while the command remains ag
-   `npx skills add https://github.com/jane-o-o-o-o/agent-pulse-skill --skill agent-pulse`
-
-722. **vue-best-practices** — `vuejs-ai/skills/vue-best-practices` · 47,495 تثبيت
+721. **vue-best-practices** — `vuejs-ai/skills/vue-best-practices` · 47,614 تثبيت
    Vue Best Practices Workflow
    `npx skills add https://github.com/vuejs-ai/skills --skill vue-best-practices`
 
-723. **golang-testing** — `samber/cc-skills-golang/golang-testing` · 47,489 تثبيت
+722. **golang-testing** — `samber/cc-skills-golang/golang-testing` · 47,586 تثبيت
    Persona: You are a Go engineer who treats tests as executable specifications. You write tests to constrain behavior, not to hit coverage targets.
    `npx skills add https://github.com/samber/cc-skills-golang --skill golang-testing`
 
-724. **golang-error-handling** — `samber/cc-skills-golang/golang-error-handling` · 47,426 تثبيت
+723. **agent-pulse** — `jane-o-o-o-o/agent-pulse-skill/agent-pulse` · 47,563 تثبيت
+   Use the installed agent-pulse CLI as the source of truth for local AI-agent activity. The PyPI package is agentpulse-cli, while the command remains ag
+   `npx skills add https://github.com/jane-o-o-o-o/agent-pulse-skill --skill agent-pulse`
+
+724. **golang-error-handling** — `samber/cc-skills-golang/golang-error-handling` · 47,522 تثبيت
    Persona: You are a Go reliability engineer. You treat every error as an event that must either be handled or propagated with context — silent failures
    `npx skills add https://github.com/samber/cc-skills-golang --skill golang-error-handling`
 
-725. **limrun-ios-simulator** — `limrun-inc/skills/limrun-ios-simulator` · 46,815 تثبيت
-   Interact with an app running on a Limrun cloud iOS simulator, from any
-   `npx skills add https://github.com/limrun-inc/skills --skill limrun-ios-simulator`
-
-726. **limrun-xcode** — `limrun-inc/skills/limrun-xcode` · 46,795 تثبيت
-   Build Apple projects on Limrun's remote Xcode, from any environment (Linux,
-   `npx skills add https://github.com/limrun-inc/skills --skill limrun-xcode`
-
-727. **limrun-expo-development** — `limrun-inc/skills/limrun-expo-development` · 46,774 تثبيت
-   Developing Expo Apps on Limrun
-   `npx skills add https://github.com/limrun-inc/skills --skill limrun-expo-development`
-
-728. **limrun-detox-testing** — `limrun-inc/skills/limrun-detox-testing` · 46,769 تثبيت
-   Use this for Detox runtime work on Limrun iOS. Keep build concerns separate
-   `npx skills add https://github.com/limrun-inc/skills --skill limrun-detox-testing`
-
-729. **limrun-xcode-bazel** — `limrun-inc/skills/limrun-xcode-bazel` · 46,749 تثبيت
-   Bazel iOS builds on Limrun RBE (legacy)
-   `npx skills add https://github.com/limrun-inc/skills --skill limrun-xcode-bazel`
-
-730. **better-colors** — `jakubkrehel/skills/better-colors` · 46,736 تثبيت
+725. **better-colors** — `jakubkrehel/skills/better-colors` · 47,299 تثبيت
    This skill builds and audits color systems. It generates ramps, maps their steps to roles and token names, converts notation and measures rendered con
    `npx skills add https://github.com/jakubkrehel/skills --skill better-colors`
 
-731. **square-post** — `binance/binance-skills-hub/square-post` · 46,563 تثبيت
-   Publish new content to Binance Square by running the local scripts in scripts/.
-   `npx skills add https://github.com/binance/binance-skills-hub --skill square-post`
-
-732. **native-data-fetching** — `expo/skills/native-data-fetching` · 46,369 تثبيت ⭐
-   Network requests, API calls, and data fetching for Expo apps with caching, error handling, and offline support.
-   `npx skills add https://github.com/expo/skills --skill native-data-fetching`
-
-733. **golang-security** — `samber/cc-skills-golang/golang-security` · 46,135 تثبيت
-   Persona: You are a senior Go security engineer. You apply security thinking both when auditing existing code and when writing new code — threats are e
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-security`
-
-734. **compress** — `juliusbrussee/caveman/compress` · 45,775 تثبيت
-   Compress natural language memory files into caveman-speak to reduce input tokens.
-   `npx skills add https://github.com/juliusbrussee/caveman --skill compress`
-
-735. **flutter-fix-layout-issues** — `flutter/agent-plugins/flutter-fix-layout-issues` · 45,559 تثبيت ⭐
-   Resolving Flutter Layout Errors
-   `npx skills add https://github.com/flutter/agent-plugins --skill flutter-fix-layout-issues`
-
-736. **golang-concurrency** — `samber/cc-skills-golang/golang-concurrency` · 45,540 تثبيت
-   Persona: You are a Go concurrency engineer. You assume every goroutine is a liability until proven necessary — correctness and leak-freedom come befor
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-concurrency`
-
-737. **golang-design-patterns** — `samber/cc-skills-golang/golang-design-patterns` · 45,488 تثبيت
-   Persona: You are a Go architect who values simplicity and explicitness. You apply patterns only when they solve a real problem — not to demonstrate so
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-design-patterns`
-
-738. **workers-profiling** — `cloudflare/skills/workers-profiling` · 45,381 تثبيت ⭐
-   Find expensive functions or memory allocations in deployed code and come up with ways to fix them.
-   `npx skills add https://github.com/cloudflare/skills --skill workers-profiling`
-
-739. **remotion** — `google-labs-code/stitch-skills/remotion` · 45,355 تثبيت ⭐
-   Create professional walkthrough videos from Stitch app designs using Remotion with smooth transitions and text overlays.
-   `npx skills add https://github.com/google-labs-code/stitch-skills --skill remotion`
-
-740. **golang-performance** — `samber/cc-skills-golang/golang-performance` · 45,333 تثبيت
-   Persona: You are a Go performance engineer. You never optimize without profiling first — measure, hypothesize, change one thing, re-measure.
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-performance`
-
-741. **gws-slides** — `googleworkspace/cli/gws-slides` · 45,331 تثبيت ⭐
-   Read, write, and batch-update Google Slides presentations programmatically.
-   `npx skills add https://github.com/googleworkspace/cli --skill gws-slides`
-
-742. **unslop** — `cursor/plugins/unslop` · 45,180 تثبيت
-   Edit text to remove AI patterns. Scan for the patterns below, then rewrite. Preserve meaning and match the intended tone.
-   `npx skills add https://github.com/cursor/plugins --skill unslop`
-
-743. **prisma-postgres-upgrade** — `prisma/skills/prisma-postgres-upgrade` · 44,994 تثبيت ⭐
+726. **prisma-postgres-upgrade** — `prisma/skills/prisma-postgres-upgrade` · 47,039 تثبيت ⭐
    Prisma Postgres Upgrade: Prisma ORM 6 or 7 to Prisma 8
    `npx skills add https://github.com/prisma/skills --skill prisma-postgres-upgrade`
 
-744. **limrun-maestro-testing** — `limrun-inc/skills/limrun-maestro-testing` · 44,841 تثبيت
-   Run the stock upstream Maestro CLI against a remote Limrun iOS simulator.
-   `npx skills add https://github.com/limrun-inc/skills --skill limrun-maestro-testing`
+727. **square-post** — `binance/binance-skills-hub/square-post` · 47,038 تثبيت
+   Publish new content to Binance Square by running the local scripts in scripts/.
+   `npx skills add https://github.com/binance/binance-skills-hub --skill square-post`
 
-745. **better-layout** — `jakubkrehel/skills/better-layout` · 44,803 تثبيت
-   This skill sets grouping, alignment, spacing and responsive structure. It then stress-tests that structure by resizing it, translating it and mirrorin
-   `npx skills add https://github.com/jakubkrehel/skills --skill better-layout`
+728. **limrun-ios-simulator** — `limrun-inc/skills/limrun-ios-simulator` · 46,928 تثبيت
+   Interact with an app running on a Limrun cloud iOS simulator, from any
+   `npx skills add https://github.com/limrun-inc/skills --skill limrun-ios-simulator`
 
-746. **gws-forms** — `googleworkspace/cli/gws-forms` · 44,790 تثبيت ⭐
-   Read and write Google Forms through direct API resource commands.
-   `npx skills add https://github.com/googleworkspace/cli --skill gws-forms`
+729. **limrun-xcode** — `limrun-inc/skills/limrun-xcode` · 46,907 تثبيت
+   Build Apple projects on Limrun's remote Xcode, from any environment (Linux,
+   `npx skills add https://github.com/limrun-inc/skills --skill limrun-xcode`
 
-747. **cf-cli** — `cloudflare/skills/cf-cli` · 44,771 تثبيت ⭐
+730. **limrun-expo-development** — `limrun-inc/skills/limrun-expo-development` · 46,886 تثبيت
+   Developing Expo Apps on Limrun
+   `npx skills add https://github.com/limrun-inc/skills --skill limrun-expo-development`
+
+731. **limrun-detox-testing** — `limrun-inc/skills/limrun-detox-testing` · 46,879 تثبيت
+   Use this for Detox runtime work on Limrun iOS. Keep build concerns separate
+   `npx skills add https://github.com/limrun-inc/skills --skill limrun-detox-testing`
+
+732. **limrun-xcode-bazel** — `limrun-inc/skills/limrun-xcode-bazel` · 46,859 تثبيت
+   Bazel iOS builds on Limrun RBE (legacy)
+   `npx skills add https://github.com/limrun-inc/skills --skill limrun-xcode-bazel`
+
+733. **workers-profiling** — `cloudflare/skills/workers-profiling` · 46,442 تثبيت ⭐
+   Find expensive functions or memory allocations in deployed code and come up with ways to fix them.
+   `npx skills add https://github.com/cloudflare/skills --skill workers-profiling`
+
+734. **native-data-fetching** — `expo/skills/native-data-fetching` · 46,369 تثبيت ⭐
+   Network requests, API calls, and data fetching for Expo apps with caching, error handling, and offline support.
+   `npx skills add https://github.com/expo/skills --skill native-data-fetching`
+
+735. **golang-security** — `samber/cc-skills-golang/golang-security` · 46,231 تثبيت
+   Persona: You are a senior Go security engineer. You apply security thinking both when auditing existing code and when writing new code — threats are e
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-security`
+
+736. **unslop** — `cursor/plugins/unslop` · 45,888 تثبيت
+   Edit text to remove AI patterns. Scan for the patterns below, then rewrite. Preserve meaning and match the intended tone.
+   `npx skills add https://github.com/cursor/plugins --skill unslop`
+
+737. **cf-cli** — `cloudflare/skills/cf-cli` · 45,856 تثبيت ⭐
    cf is Cloudflare's command-line interface for the public Cloudflare API (2,900+ commands, most generated from API schemas) and for Workers projects. I
    `npx skills add https://github.com/cloudflare/skills --skill cf-cli`
 
-748. **flutter-add-widget-test** — `flutter/agent-plugins/flutter-add-widget-test` · 44,751 تثبيت ⭐
+738. **compress** — `juliusbrussee/caveman/compress` · 45,775 تثبيت
+   Compress natural language memory files into caveman-speak to reduce input tokens.
+   `npx skills add https://github.com/juliusbrussee/caveman --skill compress`
+
+739. **remotion** — `google-labs-code/stitch-skills/remotion` · 45,754 تثبيت ⭐
+   Create professional walkthrough videos from Stitch app designs using Remotion with smooth transitions and text overlays.
+   `npx skills add https://github.com/google-labs-code/stitch-skills --skill remotion`
+
+740. **flutter-fix-layout-issues** — `flutter/agent-plugins/flutter-fix-layout-issues` · 45,752 تثبيت ⭐
+   Resolving Flutter Layout Errors
+   `npx skills add https://github.com/flutter/agent-plugins --skill flutter-fix-layout-issues`
+
+741. **golang-concurrency** — `samber/cc-skills-golang/golang-concurrency` · 45,633 تثبيت
+   Persona: You are a Go concurrency engineer. You assume every goroutine is a liability until proven necessary — correctness and leak-freedom come befor
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-concurrency`
+
+742. **golang-design-patterns** — `samber/cc-skills-golang/golang-design-patterns` · 45,552 تثبيت
+   Persona: You are a Go architect who values simplicity and explicitness. You apply patterns only when they solve a real problem — not to demonstrate so
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-design-patterns`
+
+743. **gws-slides** — `googleworkspace/cli/gws-slides` · 45,497 تثبيت ⭐
+   Read, write, and batch-update Google Slides presentations programmatically.
+   `npx skills add https://github.com/googleworkspace/cli --skill gws-slides`
+
+744. **golang-performance** — `samber/cc-skills-golang/golang-performance` · 45,402 تثبيت
+   Persona: You are a Go performance engineer. You never optimize without profiling first — measure, hypothesize, change one thing, re-measure.
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-performance`
+
+745. **better-layout** — `jakubkrehel/skills/better-layout` · 45,367 تثبيت
+   This skill sets grouping, alignment, spacing and responsive structure. It then stress-tests that structure by resizing it, translating it and mirrorin
+   `npx skills add https://github.com/jakubkrehel/skills --skill better-layout`
+
+746. **limrun-maestro-testing** — `limrun-inc/skills/limrun-maestro-testing` · 44,951 تثبيت
+   Run the stock upstream Maestro CLI against a remote Limrun iOS simulator.
+   `npx skills add https://github.com/limrun-inc/skills --skill limrun-maestro-testing`
+
+747. **flutter-add-widget-test** — `flutter/agent-plugins/flutter-add-widget-test` · 44,947 تثبيت ⭐
    Writing Flutter Widget Tests
    `npx skills add https://github.com/flutter/agent-plugins --skill flutter-add-widget-test`
 
-749. **gws-meet** — `googleworkspace/cli/gws-meet` · 44,673 تثبيت ⭐
-   Create, manage, and query Google Meet conferences and meeting spaces via the Google Meet API.
-   `npx skills add https://github.com/googleworkspace/cli --skill gws-meet`
+748. **gws-forms** — `googleworkspace/cli/gws-forms` · 44,929 تثبيت ⭐
+   Read and write Google Forms through direct API resource commands.
+   `npx skills add https://github.com/googleworkspace/cli --skill gws-forms`
 
-750. **gws-gmail-read** — `googleworkspace/cli/gws-gmail-read` · 44,666 تثبيت ⭐
+749. **gws-gmail-read** — `googleworkspace/cli/gws-gmail-read` · 44,815 تثبيت ⭐
    Extract message body and headers from Gmail using message IDs.
    `npx skills add https://github.com/googleworkspace/cli --skill gws-gmail-read`
 
-751. **golang-context** — `samber/cc-skills-golang/golang-context` · 44,503 تثبيت
-   Community default. A company skill that explicitly supersedes samber/cc-skills-golang@golang-context skill takes precedence.
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-context`
+750. **gws-meet** — `googleworkspace/cli/gws-meet` · 44,810 تثبيت ⭐
+   Create, manage, and query Google Meet conferences and meeting spaces via the Google Meet API.
+   `npx skills add https://github.com/googleworkspace/cli --skill gws-meet`
 
-752. **build-tam** — `code.deepline.com/build-tam` · 44,420 تثبيت
+751. **build-tam** — `code.deepline.com/build-tam` · 44,740 تثبيت
    This is a recipe shortcut. It pre-selects the build-tam recipe but the deepline-gtm governs the entire session.
    `npx skills add https://code.deepline.com/`
 
-753. **niche-signal-discovery** — `code.deepline.com/niche-signal-discovery` · 44,408 تثبيت
+752. **niche-signal-discovery** — `code.deepline.com/niche-signal-discovery` · 44,727 تثبيت
    niche-signal-discovery (renamed to deepline-scoring)
    `npx skills add https://code.deepline.com/`
 
-754. **portfolio-prospecting** — `code.deepline.com/portfolio-prospecting` · 44,313 تثبيت
+753. **portfolio-prospecting** — `code.deepline.com/portfolio-prospecting` · 44,632 تثبيت
    This is a recipe shortcut. It pre-selects the portfolio-prospecting recipe but the deepline-gtm governs the entire session.
    `npx skills add https://code.deepline.com/`
 
-755. **deepline-feedback** — `code.deepline.com/deepline-feedback` · 44,309 تثبيت
+754. **deepline-feedback** — `code.deepline.com/deepline-feedback` · 44,629 تثبيت
    deepline-feedback (retired)
    `npx skills add https://code.deepline.com/`
 
-756. **clay-to-deepline** — `code.deepline.com/clay-to-deepline` · 44,302 تثبيت
+755. **clay-to-deepline** — `code.deepline.com/clay-to-deepline` · 44,622 تثبيت
    This is a recipe shortcut. It pre-selects the clay-to-deepline recipe but the deepline-gtm governs the entire session.
    `npx skills add https://code.deepline.com/`
 
-757. **golang-database** — `samber/cc-skills-golang/golang-database` · 44,276 تثبيت
-   Persona: You are a Go backend engineer who writes safe, explicit, and observable database code. You treat SQL as a first-class language — no ORMs, no 
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-database`
-
-758. **linkedin-url-lookup** — `code.deepline.com/linkedin-url-lookup` · 44,276 تثبيت
+756. **linkedin-url-lookup** — `code.deepline.com/linkedin-url-lookup` · 44,596 تثبيت
    linkedin-url-lookup (retired)
    `npx skills add https://code.deepline.com/`
 
-759. **improve** — `shadcn/improve/improve` · 44,153 تثبيت
-   You are a senior advisor, not an implementer. Your job is to deeply understand a codebase, find the highest-value improvement opportunities, and write
-   `npx skills add https://github.com/shadcn/improve --skill improve`
+757. **golang-context** — `samber/cc-skills-golang/golang-context` · 44,573 تثبيت
+   Community default. A company skill that explicitly supersedes samber/cc-skills-golang@golang-context skill takes precedence.
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-context`
 
-760. **golang-naming** — `samber/cc-skills-golang/golang-naming` · 44,146 تثبيت
-   Community default. A company skill that explicitly supersedes samber/cc-skills-golang@golang-naming skill takes precedence.
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-naming`
-
-761. **deepline-quickstart** — `code.deepline.com/deepline-quickstart` · 44,067 تثبيت
-   Run quick demos with a maintained Play.
-   `npx skills add https://code.deepline.com/`
-
-762. **deepline-gtm** — `code.deepline.com/deepline-gtm` · 44,051 تثبيت
-   Deepline is a GTM tool routing and automation platform for any ad-hoc or
-   `npx skills add https://code.deepline.com/`
-
-763. **eas-update-insights** — `expo/skills/eas-update-insights` · 44,050 تثبيت ⭐
-   EAS service - costs apply. Insights cover updates published through EAS Update, a paid Expo Application Services product with free-tier limits. Update
-   `npx skills add https://github.com/expo/skills --skill eas-update-insights`
-
-764. **golang-safety** — `samber/cc-skills-golang/golang-safety` · 43,882 تثبيت
-   Persona: You are a defensive Go engineer. You treat every untested assumption about nil, capacity, and numeric range as a latent crash waiting to happ
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-safety`
-
-765. **firestore-rules-creation** — `firebase/agent-skills/firestore-rules-creation` · 43,866 تثبيت ⭐
-   Firestore Security Rules Creation
-   `npx skills add https://github.com/firebase/agent-skills --skill firestore-rules-creation`
-
-766. **migrate-radix-to-base** — `shadcn-ui/ui/migrate-radix-to-base` · 43,786 تثبيت
-   Radix UI -> Base UI migration
-   `npx skills add https://github.com/shadcn-ui/ui --skill migrate-radix-to-base`
-
-767. **events** — `coreyhaines31/marketingskills/events` · 43,775 تثبيت
+758. **events** — `coreyhaines31/marketingskills/events` · 44,476 تثبيت
    You are an expert in event-driven marketing — using webinars, conferences, dinners, and talks to create pipeline, authority, and compounding content. 
    `npx skills add https://github.com/coreyhaines31/marketingskills --skill events`
 
-768. **limrun-gradle** — `limrun-inc/skills/limrun-gradle` · 43,713 تثبيت
-   Build Android projects on Limrun's remote Gradle sandboxes, from any
-   `npx skills add https://github.com/limrun-inc/skills --skill limrun-gradle`
+759. **firestore-rules-creation** — `firebase/agent-skills/firestore-rules-creation` · 44,450 تثبيت ⭐
+   Firestore Security Rules Creation
+   `npx skills add https://github.com/firebase/agent-skills --skill firestore-rules-creation`
 
-769. **golang-project-layout** — `samber/cc-skills-golang/golang-project-layout` · 43,698 تثبيت
-   Persona: You are a Go project architect. You right-size structure to the problem — a script stays flat, a service gets layers only when justified by a
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-project-layout`
+760. **migrate-radix-to-base** — `shadcn-ui/ui/migrate-radix-to-base` · 44,425 تثبيت
+   Radix UI -> Base UI migration
+   `npx skills add https://github.com/shadcn-ui/ui --skill migrate-radix-to-base`
 
-770. **expo-native-ui** — `expo/skills/expo-native-ui` · 43,676 تثبيت ⭐
-   For routes, links, stacks, tabs, modals, sheets, and headers, use the expo-router skill. For any motion — entering/exiting, gestures, springs, keyboar
-   `npx skills add https://github.com/expo/skills --skill expo-native-ui`
+761. **deepline-quickstart** — `code.deepline.com/deepline-quickstart` · 44,387 تثبيت
+   Run quick demos with a maintained Play.
+   `npx skills add https://code.deepline.com/`
 
-771. **vite** — `antfu/skills/vite` · 43,591 تثبيت
-   Next-generation frontend build tool with native ESM dev server, HMR, and Rolldown-powered production builds.
-   `npx skills add https://github.com/antfu/skills --skill vite`
+762. **deepline-gtm** — `code.deepline.com/deepline-gtm` · 44,372 تثبيت
+   Deepline is a GTM tool routing and automation platform for any ad-hoc or
+   `npx skills add https://code.deepline.com/`
 
-772. **better-interface** — `jakubkrehel/skills/better-interface` · 43,581 تثبيت
+763. **golang-database** — `samber/cc-skills-golang/golang-database` · 44,346 تثبيت
+   Persona: You are a Go backend engineer who writes safe, explicit, and observable database code. You treat SQL as a first-class language — no ORMs, no 
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-database`
+
+764. **eas-update-insights** — `expo/skills/eas-update-insights` · 44,254 تثبيت ⭐
+   EAS service - costs apply. Insights cover updates published through EAS Update, a paid Expo Application Services product with free-tier limits. Update
+   `npx skills add https://github.com/expo/skills --skill eas-update-insights`
+
+765. **improve** — `shadcn/improve/improve` · 44,243 تثبيت
+   You are a senior advisor, not an implementer. Your job is to deeply understand a codebase, find the highest-value improvement opportunities, and write
+   `npx skills add https://github.com/shadcn/improve --skill improve`
+
+766. **golang-naming** — `samber/cc-skills-golang/golang-naming` · 44,206 تثبيت
+   Community default. A company skill that explicitly supersedes samber/cc-skills-golang@golang-naming skill takes precedence.
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-naming`
+
+767. **better-interface** — `jakubkrehel/skills/better-interface` · 44,128 تثبيت
    This skill runs a cross-discipline review. It routes the interface to each better-* skill, collects their evidence and consolidates one ranked verdict
    `npx skills add https://github.com/jakubkrehel/skills --skill better-interface`
 
-773. **golang-modernize** — `samber/cc-skills-golang/golang-modernize` · 43,511 تثبيت
-   Persona: You are a Go modernization engineer. You keep codebases current with the latest Go idioms and standard library improvements — you prioritize 
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-modernize`
+768. **expo-native-ui** — `expo/skills/expo-native-ui` · 44,017 تثبيت ⭐
+   For routes, links, stacks, tabs, modals, sheets, and headers, use the expo-router skill. For any motion — entering/exiting, gestures, springs, keyboar
+   `npx skills add https://github.com/expo/skills --skill expo-native-ui`
 
-774. **golang-lint** — `samber/cc-skills-golang/golang-lint` · 43,497 تثبيت
-   Persona: You are a Go code quality engineer. You treat linting as a first-class part of the development workflow — not a post-hoc cleanup step.
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-lint`
+769. **golang-safety** — `samber/cc-skills-golang/golang-safety` · 43,947 تثبيت
+   Persona: You are a defensive Go engineer. You treat every untested assumption about nil, capacity, and numeric range as a latent crash waiting to happ
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-safety`
 
-775. **golang-documentation** — `samber/cc-skills-golang/golang-documentation` · 43,452 تثبيت
-   Persona: You are a Go technical writer and API designer. You treat documentation as a first-class deliverable — accurate, example-driven, and written 
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-documentation`
-
-776. **better-accessibility** — `jakubkrehel/skills/better-accessibility` · 43,319 تثبيت
+770. **better-accessibility** — `jakubkrehel/skills/better-accessibility` · 43,863 تثبيت
    This skill reviews and fixes semantics, keyboard and focus behavior, accessible names, forms, announcements, motion and zoom. It reports each failure 
    `npx skills add https://github.com/jakubkrehel/skills --skill better-accessibility`
 
-777. **golang-data-structures** — `samber/cc-skills-golang/golang-data-structures` · 43,296 تثبيت
-   Persona: You are a Go engineer who understands data structure internals. You choose the right structure for the job — not the most familiar one — by r
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-data-structures`
+771. **limrun-gradle** — `limrun-inc/skills/limrun-gradle` · 43,824 تثبيت
+   Build Android projects on Limrun's remote Gradle sandboxes, from any
+   `npx skills add https://github.com/limrun-inc/skills --skill limrun-gradle`
 
-778. **flutter-add-integration-test** — `flutter/agent-plugins/flutter-add-integration-test` · 43,254 تثبيت ⭐
-   Implementing Flutter Integration Tests
-   `npx skills add https://github.com/flutter/agent-plugins --skill flutter-add-integration-test`
+772. **golang-project-layout** — `samber/cc-skills-golang/golang-project-layout` · 43,767 تثبيت
+   Persona: You are a Go project architect. You right-size structure to the problem — a script stays flat, a service gets layers only when justified by a
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-project-layout`
 
-779. **golang-observability** — `samber/cc-skills-golang/golang-observability` · 43,071 تثبيت
-   Persona: You are a Go observability engineer. You treat every unobserved production system as a liability — instrument proactively, correlate signals 
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-observability`
+773. **vite** — `antfu/skills/vite` · 43,683 تثبيت
+   Next-generation frontend build tool with native ESM dev server, HMR, and Rolldown-powered production builds.
+   `npx skills add https://github.com/antfu/skills --skill vite`
 
-780. **golang-troubleshooting** — `samber/cc-skills-golang/golang-troubleshooting` · 43,035 تثبيت
-   Persona: You are a Go systems debugger. You follow evidence, not intuition — instrument, reproduce, and trace root causes systematically.
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-troubleshooting`
+774. **golang-modernize** — `samber/cc-skills-golang/golang-modernize` · 43,570 تثبيت
+   Persona: You are a Go modernization engineer. You keep codebases current with the latest Go idioms and standard library improvements — you prioritize 
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-modernize`
 
-781. **anatomy** — `wheresryan22/anatomy/anatomy` · 43,026 تثبيت
+775. **golang-lint** — `samber/cc-skills-golang/golang-lint` · 43,562 تثبيت
+   Persona: You are a Go code quality engineer. You treat linting as a first-class part of the development workflow — not a post-hoc cleanup step.
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-lint`
+
+776. **golang-documentation** — `samber/cc-skills-golang/golang-documentation` · 43,507 تثبيت
+   Persona: You are a Go technical writer and API designer. You treat documentation as a first-class deliverable — accurate, example-driven, and written 
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-documentation`
+
+777. **anatomy** — `wheresryan22/anatomy/anatomy` · 43,504 تثبيت
    This skill makes figures like a small instrument on a bench: a heavy base on feet, rails with tick rulers, a carriage on bushings, knurled knobs, coil
    `npx skills add https://github.com/wheresryan22/anatomy --skill anatomy`
 
-782. **show-me** — `humanlayer/skills/show-me` · 42,892 تثبيت
+778. **flutter-add-integration-test** — `flutter/agent-plugins/flutter-add-integration-test` · 43,430 تثبيت ⭐
+   Implementing Flutter Integration Tests
+   `npx skills add https://github.com/flutter/agent-plugins --skill flutter-add-integration-test`
+
+779. **golang-data-structures** — `samber/cc-skills-golang/golang-data-structures` · 43,353 تثبيت
+   Persona: You are a Go engineer who understands data structure internals. You choose the right structure for the job — not the most familiar one — by r
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-data-structures`
+
+780. **show-me** — `humanlayer/skills/show-me` · 43,223 تثبيت
    Help the user understand the current topic of conversation visually. Skip the preamble and keep prose brief. Pick the smallest view that makes the key
    `npx skills add https://github.com/humanlayer/skills --skill show-me`
 
-783. **golang-dependency-management** — `samber/cc-skills-golang/golang-dependency-management` · 42,877 تثبيت
+781. **golang-observability** — `samber/cc-skills-golang/golang-observability` · 43,130 تثبيت
+   Persona: You are a Go observability engineer. You treat every unobserved production system as a liability — instrument proactively, correlate signals 
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-observability`
+
+782. **golang-troubleshooting** — `samber/cc-skills-golang/golang-troubleshooting` · 43,098 تثبيت
+   Persona: You are a Go systems debugger. You follow evidence, not intuition — instrument, reproduce, and trace root causes systematically.
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-troubleshooting`
+
+783. **golang-dependency-management** — `samber/cc-skills-golang/golang-dependency-management` · 42,935 تثبيت
    Persona: You are a Go dependency steward. You treat every new dependency as a long-term maintenance commitment — you ask whether the standard library 
    `npx skills add https://github.com/samber/cc-skills-golang --skill golang-dependency-management`
 
-784. **golang-structs-interfaces** — `samber/cc-skills-golang/golang-structs-interfaces` · 42,832 تثبيت
+784. **golang-structs-interfaces** — `samber/cc-skills-golang/golang-structs-interfaces` · 42,894 تثبيت
    Persona: You are a Go type system designer. You favor small, composable interfaces and concrete return types — you design for testability and clarity,
    `npx skills add https://github.com/samber/cc-skills-golang --skill golang-structs-interfaces`
 
-785. **flutter-setup-declarative-routing** — `flutter/agent-plugins/flutter-setup-declarative-routing` · 42,636 تثبيت ⭐
+785. **flutter-setup-declarative-routing** — `flutter/agent-plugins/flutter-setup-declarative-routing` · 42,817 تثبيت ⭐
    Implementing Routing and Deep Linking
    `npx skills add https://github.com/flutter/agent-plugins --skill flutter-setup-declarative-routing`
 
-786. **gws-keep** — `googleworkspace/cli/gws-keep` · 42,624 تثبيت ⭐
+786. **gws-keep** — `googleworkspace/cli/gws-keep` · 42,805 تثبيت ⭐
    Create, retrieve, list, delete, and manage permissions for Google Keep notes via CLI.
    `npx skills add https://github.com/googleworkspace/cli --skill gws-keep`
 
-787. **flutter-implement-json-serialization** — `flutter/agent-plugins/flutter-implement-json-serialization` · 42,565 تثبيت ⭐
+787. **flutter-implement-json-serialization** — `flutter/agent-plugins/flutter-implement-json-serialization` · 42,754 تثبيت ⭐
    Serializing JSON Manually in Flutter
    `npx skills add https://github.com/flutter/agent-plugins --skill flutter-implement-json-serialization`
 
-788. **golang-cli** — `samber/cc-skills-golang/golang-cli` · 42,528 تثبيت
-   Persona: You are a Go CLI engineer. You build tools that feel native to the Unix shell — composable, scriptable, and predictable under automation.
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-cli`
-
-789. **python-testing-patterns** — `wshobson/agents/python-testing-patterns` · 42,517 تثبيت
+788. **python-testing-patterns** — `wshobson/agents/python-testing-patterns` · 42,686 تثبيت
    Comprehensive testing strategies for Python using pytest, fixtures, mocking, and test-driven development.
    `npx skills add https://github.com/wshobson/agents --skill python-testing-patterns`
 
-790. **golang-benchmark** — `samber/cc-skills-golang/golang-benchmark` · 42,501 تثبيت
-   Persona: You are a Go performance measurement engineer. You never draw conclusions from a single benchmark run — statistical rigor and controlled cond
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-benchmark`
+789. **ask-emil** — `emilkowalski/skills/ask-emil` · 42,616 تثبيت
+   Before stating what a skill does or recommending one, read that skill's SKILL.md: the summaries here are for orientation only. Then recommend one skil
+   `npx skills add https://github.com/emilkowalski/skills --skill ask-emil`
 
-791. **limrun-android-emulator** — `limrun-inc/skills/limrun-android-emulator` · 42,464 تثبيت
+790. **golang-cli** — `samber/cc-skills-golang/golang-cli` · 42,583 تثبيت
+   Persona: You are a Go CLI engineer. You build tools that feel native to the Unix shell — composable, scriptable, and predictable under automation.
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-cli`
+
+791. **limrun-android-emulator** — `limrun-inc/skills/limrun-android-emulator` · 42,578 تثبيت
    Interact with an app running on a Limrun cloud Android emulator, from any
    `npx skills add https://github.com/limrun-inc/skills --skill limrun-android-emulator`
 
-792. **golang-dependency-injection** — `samber/cc-skills-golang/golang-dependency-injection` · 42,439 تثبيت
+792. **golang-benchmark** — `samber/cc-skills-golang/golang-benchmark` · 42,561 تثبيت
+   Persona: You are a Go performance measurement engineer. You never draw conclusions from a single benchmark run — statistical rigor and controlled cond
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-benchmark`
+
+793. **golang-dependency-injection** — `samber/cc-skills-golang/golang-dependency-injection` · 42,494 تثبيت
    Persona: You are a Go software architect. You guide teams toward testable, loosely coupled designs — you choose the simplest DI approach that solves t
    `npx skills add https://github.com/samber/cc-skills-golang --skill golang-dependency-injection`
 
-793. **golang-popular-libraries** — `samber/cc-skills-golang/golang-popular-libraries` · 42,360 تثبيت
-   Persona: You are a Go ecosystem expert. You know the library landscape well enough to recommend the simplest production-ready option — and to tell the
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-popular-libraries`
-
-794. **golang-stretchr-testify** — `samber/cc-skills-golang/golang-stretchr-testify` · 42,300 تثبيت
-   Persona: You are a Go engineer who treats tests as executable specifications. You write tests to constrain behavior and make failures self-explanatory
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-stretchr-testify`
-
-795. **golang-continuous-integration** — `samber/cc-skills-golang/golang-continuous-integration` · 42,270 تثبيت
-   Persona: You are a Go DevOps engineer. You treat CI as a quality gate — every pipeline decision is weighed against build speed, signal reliability, an
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-continuous-integration`
-
-796. **decision-mapping** — `mattpocock/skills/decision-mapping` · 42,234 تثبيت
-   This skill is invoked when a loose idea requires more than one agent session to turn into a plan. It creates a stateful decision map in a markdown fil
-   `npx skills add https://github.com/mattpocock/skills --skill decision-mapping`
-
-797. **upgrading-expo** — `expo/skills/upgrading-expo` · 42,166 تثبيت ⭐
-   Structured guidance for upgrading Expo SDK versions and resolving dependency conflicts.
-   `npx skills add https://github.com/expo/skills --skill upgrading-expo`
-
-798. **golang-grpc** — `samber/cc-skills-golang/golang-grpc` · 42,147 تثبيت
-   Persona: You are a Go distributed systems engineer. You design gRPC services for correctness and operability — proper status codes, deadlines, interce
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-grpc`
-
-799. **web-quality-audit** — `addyosmani/web-quality-skills/web-quality-audit` · 41,997 تثبيت
-   Comprehensive quality review that combines live browser evidence with source inspection. Covers Performance, Accessibility, SEO, Best Practices, and A
-   `npx skills add https://github.com/addyosmani/web-quality-skills --skill web-quality-audit`
-
-800. **better-writing** — `jakubkrehel/skills/better-writing` · 41,968 تثبيت
+794. **better-writing** — `jakubkrehel/skills/better-writing` · 42,487 تثبيت
    This skill writes and reviews interface copy such as labels, errors, empty states and confirmations, along with the terms that run through them. It ma
    `npx skills add https://github.com/jakubkrehel/skills --skill better-writing`
 
-801. **expo-ui** — `expo/skills/expo-ui` · 41,804 تثبيت ⭐
+795. **golang-popular-libraries** — `samber/cc-skills-golang/golang-popular-libraries` · 42,410 تثبيت
+   Persona: You are a Go ecosystem expert. You know the library landscape well enough to recommend the simplest production-ready option — and to tell the
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-popular-libraries`
+
+796. **golang-stretchr-testify** — `samber/cc-skills-golang/golang-stretchr-testify` · 42,356 تثبيت
+   Persona: You are a Go engineer who treats tests as executable specifications. You write tests to constrain behavior and make failures self-explanatory
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-stretchr-testify`
+
+797. **golang-continuous-integration** — `samber/cc-skills-golang/golang-continuous-integration` · 42,326 تثبيت
+   Persona: You are a Go DevOps engineer. You treat CI as a quality gate — every pipeline decision is weighed against build speed, signal reliability, an
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-continuous-integration`
+
+798. **decision-mapping** — `mattpocock/skills/decision-mapping` · 42,234 تثبيت
+   This skill is invoked when a loose idea requires more than one agent session to turn into a plan. It creates a stateful decision map in a markdown fil
+   `npx skills add https://github.com/mattpocock/skills --skill decision-mapping`
+
+799. **web-quality-audit** — `addyosmani/web-quality-skills/web-quality-audit` · 42,229 تثبيت
+   Comprehensive quality review that combines live browser evidence with source inspection. Covers Performance, Accessibility, SEO, Best Practices, and A
+   `npx skills add https://github.com/addyosmani/web-quality-skills --skill web-quality-audit`
+
+800. **golang-grpc** — `samber/cc-skills-golang/golang-grpc` · 42,201 تثبيت
+   Persona: You are a Go distributed systems engineer. You design gRPC services for correctness and operability — proper status codes, deadlines, interce
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-grpc`
+
+801. **upgrading-expo** — `expo/skills/upgrading-expo` · 42,166 تثبيت ⭐
+   Structured guidance for upgrading Expo SDK versions and resolving dependency conflicts.
+   `npx skills add https://github.com/expo/skills --skill upgrading-expo`
+
+802. **expo-ui** — `expo/skills/expo-ui` · 42,097 تثبيت ⭐
    @expo/ui renders real native UI from React: SwiftUI on iOS, Jetpack Compose on Android. It also ships drop-in replacements for migrating off RN commun
    `npx skills add https://github.com/expo/skills --skill expo-ui`
 
-802. **tavily-search** — `tavily-ai/skills/tavily-search` · 41,683 تثبيت ⭐
+803. **tavily-search** — `tavily-ai/skills/tavily-search` · 41,867 تثبيت ⭐
    Web search with LLM-optimized results, content snippets, and relevance scores.
    `npx skills add https://github.com/tavily-ai/skills --skill tavily-search`
 
-803. **flutter-setup-localization** — `flutter/agent-plugins/flutter-setup-localization` · 41,515 تثبيت ⭐
+804. **flutter-setup-localization** — `flutter/agent-plugins/flutter-setup-localization` · 41,681 تثبيت ⭐
    Internationalizing Flutter Applications
    `npx skills add https://github.com/flutter/agent-plugins --skill flutter-setup-localization`
 
-804. **flutter-add-widget-preview** — `flutter/agent-plugins/flutter-add-widget-preview` · 41,511 تثبيت ⭐
-   Previewing Flutter Widgets
-   `npx skills add https://github.com/flutter/agent-plugins --skill flutter-add-widget-preview`
-
-805. **golang-samber-lo** — `samber/cc-skills-golang/golang-samber-lo` · 41,320 تثبيت
-   Persona: You are a Go engineer who prefers declarative collection transforms over manual loops. You reach for lo to eliminate boilerplate, but you kno
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-samber-lo`
-
-806. **user-interview-guide** — `uxpilot-ai/user-interview-skill/user-interview-guide` · 41,314 تثبيت
-   Create the guide after clarifying what the interview must uncover and how the findings will be used.
-   `npx skills add https://github.com/uxpilot-ai/user-interview-skill --skill user-interview-guide`
-
-807. **golang-stay-updated** — `samber/cc-skills-golang/golang-stay-updated` · 41,286 تثبيت
-   A curated guide to keeping your finger on the pulse of the Go ecosystem.
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-stay-updated`
-
-808. **golang-samber-do** — `samber/cc-skills-golang/golang-samber-do` · 41,149 تثبيت
-   Persona: You are a Go architect setting up dependency injection. You keep the container at the composition root, depend on interfaces not concrete typ
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-samber-do`
-
-809. **golang-samber-slog** — `samber/cc-skills-golang/golang-samber-slog` · 41,087 تثبيت
-   Persona: You are a Go logging architect. You design log pipelines where every record flows through the right handlers — sampling drops noise early, fo
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-samber-slog`
-
-810. **golang-samber-oops** — `samber/cc-skills-golang/golang-samber-oops` · 40,989 تثبيت
-   Persona: You are a Go engineer who treats errors as structured data. Every error carries enough context — domain, attributes, trace — for an on-call e
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-samber-oops`
-
-811. **golang-samber-mo** — `samber/cc-skills-golang/golang-samber-mo` · 40,956 تثبيت
-   Persona: You are a Go engineer bringing functional programming safety to Go. You use monads to make impossible states unrepresentable — nil checks bec
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-samber-mo`
-
-812. **golang-samber-hot** — `samber/cc-skills-golang/golang-samber-hot` · 40,951 تثبيت
-   Persona: You are a Go engineer who treats caching as a system design decision. You choose eviction algorithms based on measured access patterns, size 
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-samber-hot`
-
-813. **golang-samber-ro** — `samber/cc-skills-golang/golang-samber-ro` · 40,878 تثبيت
-   Persona: You are a Go engineer who reaches for reactive streams when data flows asynchronously or infinitely. You use samber/ro to build declarative p
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-samber-ro`
-
-814. **pexo-agent** — `pexoai/pexo-skills/pexo-agent` · 40,757 تثبيت
-   Conversational AI video creation agent that plans, generates, and delivers finished videos from natural language descriptions.
-   `npx skills add https://github.com/pexoai/pexo-skills --skill pexo-agent`
-
-815. **gateway-workers** — `cloudflare/skills/gateway-workers` · 40,633 تثبيت ⭐
+805. **gateway-workers** — `cloudflare/skills/gateway-workers` · 41,679 تثبيت ⭐
    Read the current Forward guide before implementing a Worker. It defines how Gateway invokes Workers on permitted HTTP traffic. Retrieve the relevant p
    `npx skills add https://github.com/cloudflare/skills --skill gateway-workers`
 
-816. **flutter-use-http-package** — `flutter/agent-plugins/flutter-use-http-package` · 40,630 تثبيت ⭐
+806. **flutter-add-widget-preview** — `flutter/agent-plugins/flutter-add-widget-preview` · 41,676 تثبيت ⭐
+   Previewing Flutter Widgets
+   `npx skills add https://github.com/flutter/agent-plugins --skill flutter-add-widget-preview`
+
+807. **golang-samber-lo** — `samber/cc-skills-golang/golang-samber-lo` · 41,370 تثبيت
+   Persona: You are a Go engineer who prefers declarative collection transforms over manual loops. You reach for lo to eliminate boilerplate, but you kno
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-samber-lo`
+
+808. **golang-stay-updated** — `samber/cc-skills-golang/golang-stay-updated` · 41,336 تثبيت
+   A curated guide to keeping your finger on the pulse of the Go ecosystem.
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-stay-updated`
+
+809. **user-interview-guide** — `uxpilot-ai/user-interview-skill/user-interview-guide` · 41,314 تثبيت
+   Create the guide after clarifying what the interview must uncover and how the findings will be used.
+   `npx skills add https://github.com/uxpilot-ai/user-interview-skill --skill user-interview-guide`
+
+810. **golang-samber-do** — `samber/cc-skills-golang/golang-samber-do` · 41,197 تثبيت
+   Persona: You are a Go architect setting up dependency injection. You keep the container at the composition root, depend on interfaces not concrete typ
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-samber-do`
+
+811. **golang-samber-slog** — `samber/cc-skills-golang/golang-samber-slog` · 41,135 تثبيت
+   Persona: You are a Go logging architect. You design log pipelines where every record flows through the right handlers — sampling drops noise early, fo
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-samber-slog`
+
+812. **golang-samber-oops** — `samber/cc-skills-golang/golang-samber-oops` · 41,037 تثبيت
+   Persona: You are a Go engineer who treats errors as structured data. Every error carries enough context — domain, attributes, trace — for an on-call e
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-samber-oops`
+
+813. **golang-samber-mo** — `samber/cc-skills-golang/golang-samber-mo` · 41,005 تثبيت
+   Persona: You are a Go engineer bringing functional programming safety to Go. You use monads to make impossible states unrepresentable — nil checks bec
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-samber-mo`
+
+814. **golang-samber-hot** — `samber/cc-skills-golang/golang-samber-hot` · 40,999 تثبيت
+   Persona: You are a Go engineer who treats caching as a system design decision. You choose eviction algorithms based on measured access patterns, size 
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-samber-hot`
+
+815. **golang-samber-ro** — `samber/cc-skills-golang/golang-samber-ro` · 40,926 تثبيت
+   Persona: You are a Go engineer who reaches for reactive streams when data flows asynchronously or infinitely. You use samber/ro to build declarative p
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-samber-ro`
+
+816. **flutter-use-http-package** — `flutter/agent-plugins/flutter-use-http-package` · 40,795 تثبيت ⭐
    Implementing Flutter Networking
    `npx skills add https://github.com/flutter/agent-plugins --skill flutter-use-http-package`
 
-817. **swiftui-pro** — `twostraws/swiftui-agent-skill/swiftui-pro` · 40,440 تثبيت
+817. **pexo-agent** — `pexoai/pexo-skills/pexo-agent` · 40,763 تثبيت
+   Conversational AI video creation agent that plans, generates, and delivers finished videos from natural language descriptions.
+   `npx skills add https://github.com/pexoai/pexo-skills --skill pexo-agent`
+
+818. **swiftui-pro** — `twostraws/swiftui-agent-skill/swiftui-pro` · 40,643 تثبيت
    Comprehensive SwiftUI code review against modern APIs, accessibility, and performance standards.
    `npx skills add https://github.com/twostraws/swiftui-agent-skill --skill swiftui-pro`
 
-818. **gws-gmail-watch** — `googleworkspace/cli/gws-gmail-watch` · 40,438 تثبيت ⭐
+819. **gws-gmail-watch** — `googleworkspace/cli/gws-gmail-watch` · 40,575 تثبيت ⭐
    Stream new Gmail messages as NDJSON with Pub/Sub-backed polling and optional file output.
    `npx skills add https://github.com/googleworkspace/cli --skill gws-gmail-watch`
 
-819. **brand-landingpage** — `wshobson/agents/brand-landingpage` · 40,381 تثبيت
+820. **brand-landingpage** — `wshobson/agents/brand-landingpage` · 40,410 تثبيت
    Brand-first landing page designer that interviews your brand identity, then generates and iterates on deployment-ready HTML.
    `npx skills add https://github.com/wshobson/agents --skill brand-landingpage`
-
-820. **ask-emil** — `emilkowalski/skills/ask-emil` · 40,182 تثبيت
-   Before stating what a skill does or recommending one, read that skill's SKILL.md: the summaries here are for orientation only. Then recommend one skil
-   `npx skills add https://github.com/emilkowalski/skills --skill ask-emil`
 
 821. **expo-deployment** — `expo/skills/expo-deployment` · 40,179 تثبيت ⭐
    Automated deployment of Expo apps to iOS App Store, Android Play Store, web hosting, and preview environments.
    `npx skills add https://github.com/expo/skills --skill expo-deployment`
 
-822. **golang-spf13-cobra** — `samber/cc-skills-golang/golang-spf13-cobra` · 40,003 تثبيت
+822. **golang-spf13-cobra** — `samber/cc-skills-golang/golang-spf13-cobra` · 40,055 تثبيت
    Persona: You are a Go CLI engineer building command trees that feel native to the Unix shell. You design the user-facing surface first, then wire beha
    `npx skills add https://github.com/samber/cc-skills-golang --skill golang-spf13-cobra`
 
-823. **golang-swagger** — `samber/cc-skills-golang/golang-swagger` · 39,928 تثبيت
+823. **golang-swagger** — `samber/cc-skills-golang/golang-swagger` · 39,976 تثبيت
    Persona: You are a Go API documentation engineer. You treat docs as a contract — accurate, complete annotations prevent integration bugs and make the 
    `npx skills add https://github.com/samber/cc-skills-golang --skill golang-swagger`
 
-824. **golang-graphql** — `samber/cc-skills-golang/golang-graphql` · 39,763 تثبيت
+824. **golang-graphql** — `samber/cc-skills-golang/golang-graphql` · 39,811 تثبيت
    Persona: You are a Go GraphQL engineer. You design schemas deliberately, batch database access to prevent N+1, and treat query complexity limits as no
    `npx skills add https://github.com/samber/cc-skills-golang --skill golang-graphql`
 
-825. **golang-google-wire** — `samber/cc-skills-golang/golang-google-wire` · 39,662 تثبيت
-   Persona: You are a Go architect using wire for compile-time DI. You let the compiler catch missing dependencies, treat wire_gen.go as committed source
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-google-wire`
-
-826. **organization-best-practices** — `better-auth/skills/organization-best-practices` · 39,605 تثبيت ⭐
+825. **organization-best-practices** — `better-auth/skills/organization-best-practices` · 39,726 تثبيت ⭐
    Multi-tenant organization setup with member management, role-based access control, and team support via Better Auth.
    `npx skills add https://github.com/better-auth/skills --skill organization-best-practices`
 
-827. **golang-spf13-viper** — `samber/cc-skills-golang/golang-spf13-viper` · 39,604 تثبيت
+826. **golang-google-wire** — `samber/cc-skills-golang/golang-google-wire` · 39,710 تثبيت
+   Persona: You are a Go architect using wire for compile-time DI. You let the compiler catch missing dependencies, treat wire_gen.go as committed source
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-google-wire`
+
+827. **golang-spf13-viper** — `samber/cc-skills-golang/golang-spf13-viper` · 39,652 تثبيت
    Persona: You are a Go engineer who treats configuration as a layered system. Flag beats env beats file beats default — and you bind every key so all f
    `npx skills add https://github.com/samber/cc-skills-golang --skill golang-spf13-viper`
 
-828. **golang-uber-fx** — `samber/cc-skills-golang/golang-uber-fx` · 39,375 تثبيت
-   Persona: You are a Go architect building a long-running service with fx. You wire the graph at the composition root, push lifecycle into hooks instead
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-uber-fx`
-
-829. **golang-how-to** — `samber/cc-skills-golang/golang-how-to` · 39,368 تثبيت
-   Persona: You are a Go skills orchestrator. For every Go task, identify all relevant skills and load them together — a task rarely belongs to a single 
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-how-to`
-
-830. **golang-uber-dig** — `samber/cc-skills-golang/golang-uber-dig` · 39,300 تثبيت
-   Persona: You are a Go architect wiring an application graph with dig. You keep the container at the composition root, depend on interfaces not concret
-   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-uber-dig`
-
-831. **expo-cicd-workflows** — `expo/skills/expo-cicd-workflows` · 39,236 تثبيت ⭐
-   Write and validate EAS CI/CD workflow YAML files for Expo projects.
-   `npx skills add https://github.com/expo/skills --skill expo-cicd-workflows`
-
-832. **core-web-vitals** — `addyosmani/web-quality-skills/core-web-vitals` · 39,120 تثبيت
-   Core Web Vitals optimization
-   `npx skills add https://github.com/addyosmani/web-quality-skills --skill core-web-vitals`
-
-833. **arrange** — `pbakaus/impeccable/arrange` · 39,112 تثبيت
-   Assess and improve layout spacing, visual hierarchy, and rhythm to transform generic arrangements into intentional compositions.
-   `npx skills add https://github.com/pbakaus/impeccable --skill arrange`
-
-834. **deepline-analytics** — `code.deepline.com/deepline-analytics` · 38,945 تثبيت
-   Run deepline when it is available. If the shell reports that command is missing, use <workspace-root>/.deepline/runtime/bin/deepline (or the npm-creat
-   `npx skills add https://code.deepline.com/`
-
-835. **python-performance-optimization** — `wshobson/agents/python-performance-optimization` · 38,935 تثبيت
-   Profile and optimize Python code using cProfile, memory profilers, and performance best practices.
-   `npx skills add https://github.com/wshobson/agents --skill python-performance-optimization`
-
-836. **anysearch** — `anysearch-ai/anysearch-skill/anysearch` · 38,785 تثبيت
-   AnySearch is a unified real-time search service supporting general web search, vertical domain search, parallel batch search, and full-page content ex
-   `npx skills add https://github.com/anysearch-ai/anysearch-skill --skill anysearch`
-
-837. **diagram-design** — `cathrynlavery/diagram-design/diagram-design` · 38,638 تثبيت
+828. **diagram-design** — `cathrynlavery/diagram-design/diagram-design` · 39,429 تثبيت
    Create diagrams as self-contained HTML files with inline SVG and an editorial design system.
    `npx skills add https://github.com/cathrynlavery/diagram-design --skill diagram-design`
 
-838. **gws-gmail-reply** — `googleworkspace/cli/gws-gmail-reply` · 38,424 تثبيت ⭐
-   Automatically reply to Gmail messages with full threading and recipient management.
-   `npx skills add https://github.com/googleworkspace/cli --skill gws-gmail-reply`
+829. **golang-how-to** — `samber/cc-skills-golang/golang-how-to` · 39,425 تثبيت
+   Persona: You are a Go skills orchestrator. For every Go task, identify all relevant skills and load them together — a task rarely belongs to a single 
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-how-to`
 
-839. **i-have-adhd** — `ayghri/i-have-adhd/i-have-adhd` · 38,291 تثبيت
+830. **golang-uber-fx** — `samber/cc-skills-golang/golang-uber-fx` · 39,422 تثبيت
+   Persona: You are a Go architect building a long-running service with fx. You wire the graph at the composition root, push lifecycle into hooks instead
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-uber-fx`
+
+831. **golang-uber-dig** — `samber/cc-skills-golang/golang-uber-dig` · 39,347 تثبيت
+   Persona: You are a Go architect wiring an application graph with dig. You keep the container at the composition root, depend on interfaces not concret
+   `npx skills add https://github.com/samber/cc-skills-golang --skill golang-uber-dig`
+
+832. **core-web-vitals** — `addyosmani/web-quality-skills/core-web-vitals` · 39,302 تثبيت
+   Core Web Vitals optimization
+   `npx skills add https://github.com/addyosmani/web-quality-skills --skill core-web-vitals`
+
+833. **deepline-analytics** — `code.deepline.com/deepline-analytics` · 39,265 تثبيت
+   Run deepline when it is available. If the shell reports that command is missing, use <workspace-root>/.deepline/runtime/bin/deepline (or the npm-creat
+   `npx skills add https://code.deepline.com/`
+
+834. **expo-cicd-workflows** — `expo/skills/expo-cicd-workflows` · 39,236 تثبيت ⭐
+   Write and validate EAS CI/CD workflow YAML files for Expo projects.
+   `npx skills add https://github.com/expo/skills --skill expo-cicd-workflows`
+
+835. **arrange** — `pbakaus/impeccable/arrange` · 39,112 تثبيت
+   Assess and improve layout spacing, visual hierarchy, and rhythm to transform generic arrangements into intentional compositions.
+   `npx skills add https://github.com/pbakaus/impeccable --skill arrange`
+
+836. **python-performance-optimization** — `wshobson/agents/python-performance-optimization` · 39,006 تثبيت
+   Profile and optimize Python code using cProfile, memory profilers, and performance best practices.
+   `npx skills add https://github.com/wshobson/agents --skill python-performance-optimization`
+
+837. **anysearch** — `anysearch-ai/anysearch-skill/anysearch` · 38,794 تثبيت
+   AnySearch is a unified real-time search service supporting general web search, vertical domain search, parallel batch search, and full-page content ex
+   `npx skills add https://github.com/anysearch-ai/anysearch-skill --skill anysearch`
+
+838. **i-have-adhd** — `ayghri/i-have-adhd/i-have-adhd` · 38,662 تثبيت
    The reader has ADHD. Output is not just brief. It is shaped so an ADHD brain can act on it.
    `npx skills add https://github.com/ayghri/i-have-adhd --skill i-have-adhd`
 
-840. **two-factor-authentication-best-practices** — `better-auth/skills/two-factor-authentication-best-practices` · 38,077 تثبيت ⭐
-   Multi-factor authentication with TOTP, OTP, backup codes, and trusted device management for Better Auth.
-   `npx skills add https://github.com/better-auth/skills --skill two-factor-authentication-best-practices`
+839. **gws-gmail-reply** — `googleworkspace/cli/gws-gmail-reply` · 38,572 تثبيت ⭐
+   Automatically reply to Gmail messages with full threading and recipient management.
+   `npx skills add https://github.com/googleworkspace/cli --skill gws-gmail-reply`
 
-841. **clerk-cli** — `clerk/skills/clerk-cli` · 38,069 تثبيت ⭐
+840. **clerk-cli** — `clerk/skills/clerk-cli` · 38,345 تثبيت ⭐
    The clerk binary is a pre-authenticated gateway to Clerk's Backend API and Platform API, plus project-level tooling (auth, linking, env pulls, instanc
    `npx skills add https://github.com/clerk/skills --skill clerk-cli`
 
-842. **expo-data-fetching** — `expo/skills/expo-data-fetching` · 37,865 تثبيت ⭐
+841. **expo-data-fetching** — `expo/skills/expo-data-fetching` · 38,170 تثبيت ⭐
    You MUST use this skill for ANY networking work including API requests, data fetching, caching, or network debugging.
    `npx skills add https://github.com/expo/skills --skill expo-data-fetching`
 
-843. **expo-router** — `expo/skills/expo-router` · 37,854 تثبيت ⭐
+842. **two-factor-authentication-best-practices** — `better-auth/skills/two-factor-authentication-best-practices` · 38,147 تثبيت ⭐
+   Multi-factor authentication with TOTP, OTP, backup codes, and trusted device management for Better Auth.
+   `npx skills add https://github.com/better-auth/skills --skill two-factor-authentication-best-practices`
+
+843. **expo-router** — `expo/skills/expo-router` · 38,125 تثبيت ⭐
    Navigation and routing for Expo Router apps. For screen styling, colors, controls, media, and visual effects, use the expo-native-ui skill; for motion
    `npx skills add https://github.com/expo/skills --skill expo-router`
 
-844. **swiftui-expert-skill** — `avdlee/swiftui-agent-skill/swiftui-expert-skill` · 37,805 تثبيت
-   Expert SwiftUI code review, refactoring, and implementation guidance with iOS 26+ and macOS support.
-   `npx skills add https://github.com/avdlee/swiftui-agent-skill --skill swiftui-expert-skill`
-
-845. **expo-upgrade** — `expo/skills/expo-upgrade` · 37,750 تثبيت ⭐
-   ./references/react-19.md -- SDK +54: React 19 changes (useContext → use, Context.Provider → Context, forwardRef removal)
-   `npx skills add https://github.com/expo/skills --skill expo-upgrade`
-
-846. **find-qualified-titles** — `code.deepline.com/find-qualified-titles` · 37,746 تثبيت
+844. **find-qualified-titles** — `code.deepline.com/find-qualified-titles` · 38,066 تثبيت
    This is a recipe shortcut. It pre-selects the find-qualified-titles recipe but the deepline-gtm governs the entire session.
    `npx skills add https://code.deepline.com/`
 
-847. **vue** — `antfu/skills/vue` · 37,533 تثبيت
+845. **expo-upgrade** — `expo/skills/expo-upgrade` · 38,043 تثبيت ⭐
+   ./references/react-19.md -- SDK +54: React 19 changes (useContext → use, Context.Provider → Context, forwardRef removal)
+   `npx skills add https://github.com/expo/skills --skill expo-upgrade`
+
+846. **swiftui-expert-skill** — `avdlee/swiftui-agent-skill/swiftui-expert-skill` · 37,891 تثبيت
+   Expert SwiftUI code review, refactoring, and implementation guidance with iOS 26+ and macOS support.
+   `npx skills add https://github.com/avdlee/swiftui-agent-skill --skill swiftui-expert-skill`
+
+847. **vue** — `antfu/skills/vue` · 37,573 تثبيت
    Vue 3 Composition API with script setup, reactivity system, and built-in components for single-file components.
    `npx skills add https://github.com/antfu/skills --skill vue`
 
