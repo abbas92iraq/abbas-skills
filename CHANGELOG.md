@@ -3,6 +3,13 @@
 سجل يومي بالمهارات الجديدة الداخلة إلى الأرشيف وبالمكرّرات المحذوفة.
 الأرشيف تراكمي: لا تخرج مهارة بسبب تراجع ترتيبها.
 
+## 2026-12-07
+### 🆕 مهارات جديدة في الأرشيف (1)
+
+| المهارة | المصدر | التثبيتات | الوصف |
+|---|---|---:|---|
+| **software-factory** | `mattpocock/skills` | 39,506 | A software factory is a system of agents that turns tickets, PRs and schedules into merged code, deployed on remote infrastructure the user  |
+
 ## 2026-12-06
 ### 🆕 مهارات جديدة في الأرشيف (1)
 
