@@ -3,6 +3,14 @@
 سجل يومي بالمهارات الجديدة الداخلة إلى الأرشيف وبالمكرّرات المحذوفة.
 الأرشيف تراكمي: لا تخرج مهارة بسبب تراجع ترتيبها.
 
+## 2026-12-15
+### 🆕 مهارات جديدة في الأرشيف (2)
+
+| المهارة | المصدر | التثبيتات | الوصف |
+|---|---|---:|---|
+| **outclass-design** | `outclass.design` | 44,435 | Outclass designs complete apps and websites and saves them as editable projects the user can refine, share and copy into Figma as real layer |
+| **next-cache-components-adoption** | `vercel/next.js` | 40,434 | next-cache-components-adoption |
+
 ## 2026-12-14
 ### 🆕 مهارات جديدة في الأرشيف (1)
 
