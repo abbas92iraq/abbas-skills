@@ -3,6 +3,14 @@
 سجل يومي بالمهارات الجديدة الداخلة إلى الأرشيف وبالمكرّرات المحذوفة.
 الأرشيف تراكمي: لا تخرج مهارة بسبب تراجع ترتيبها.
 
+## 2026-12-17
+### 🆕 مهارات جديدة في الأرشيف (2)
+
+| المهارة | المصدر | التثبيتات | الوصف |
+|---|---|---:|---|
+| **cloud-sandbox** | `whytryharder/superpowers` | 41,726 | Install the belt CLI skill: npx skills add belt-sh/cli |
+| **threejs-materials** | `cloudai-x/threejs-skills` | 40,848 | Targets three.js r186. Examples use WebGLRenderer; the WebGPU and TSL section uses WebGPURenderer. |
+
 ## 2026-12-16
 ### 🆕 مهارات جديدة في الأرشيف (1)
 
