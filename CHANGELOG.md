@@ -3,6 +3,13 @@
 سجل يومي بالمهارات الجديدة الداخلة إلى الأرشيف وبالمكرّرات المحذوفة.
 الأرشيف تراكمي: لا تخرج مهارة بسبب تراجع ترتيبها.
 
+## 2026-12-18
+### 🆕 مهارات جديدة في الأرشيف (1)
+
+| المهارة | المصدر | التثبيتات | الوصف |
+|---|---|---:|---|
+| **technical-writing** | `riekelt/technical-writer` | 41,088 | House style for technical documents. The rules are in English; documents keep their own language: a document in another language is written  |
+
 ## 2026-12-17
 ### 🆕 مهارات جديدة في الأرشيف (2)
 
