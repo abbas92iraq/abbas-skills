@@ -3,6 +3,14 @@
 سجل يومي بالمهارات الجديدة الداخلة إلى الأرشيف وبالمكرّرات المحذوفة.
 الأرشيف تراكمي: لا تخرج مهارة بسبب تراجع ترتيبها.
 
+## 2026-12-19
+### 🆕 مهارات جديدة في الأرشيف (2)
+
+| المهارة | المصدر | التثبيتات | الوصف |
+|---|---|---:|---|
+| **skill-security** | `superagent-ai/skills` | 41,624 | Agent skills run with the user's privileges and are distributed with almost no vetting. Roughly one in four published skills contains a secu |
+| **ci-cd-security** | `superagent-ai/skills` | 41,443 | This skill turns the model into a workflow-YAML scanner. Read the file, walk the detection rules, report findings with severity and a concre |
+
 ## 2026-12-18
 ### 🆕 مهارات جديدة في الأرشيف (1)
 
