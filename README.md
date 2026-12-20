@@ -18,18 +18,26 @@
 
 | | |
 |---|---:|
-| المهارات في الأرشيف | **1,145** |
+| المهارات في الأرشيف | **1,499** |
 | نطاق المتابعة اليومية | **أعلى 1,000** |
-| مهارات محفوظة خارج النطاق 📌 | **315** |
-| مهارات رسمية ⭐ | **344** |
-| مكرّرات محذوفة 🧹 | **170** |
+| مهارات محفوظة خارج النطاق 📌 | **641** |
+| مهارات رسمية ⭐ | **339** |
+| مكرّرات محذوفة 🧹 | **154** |
 | إجمالي المهارات على skills.sh | **9,910** |
-| آخر تحديث | **2026-12-19** |
+| آخر تحديث | **2026-12-20** |
 
 ## 🆕 أحدث الإضافات
 
-- **skill-security** — `superagent-ai/skills` (41,624 تثبيت)
-- **ci-cd-security** — `superagent-ai/skills` (41,443 تثبيت)
+- **react-best-practices** — `vercel-react-kit.surge.sh` (142,520 تثبيت)
+- **nextjs-app-router-patterns** — `vercel-react-kit.surge.sh` (137,978 تثبيت)
+- **react** — `vercel-react-kit.surge.sh` (122,225 تثبيت)
+- **nextjs** — `vercel-react-kit.surge.sh` (122,225 تثبيت)
+- **shadcn-ui** — `shadcn-tokens-ui.surge.sh` (121,213 تثبيت)
+- **angular** — `vercel-react-kit.surge.sh` (121,143 تثبيت)
+- **vue** — `vercel-react-kit.surge.sh` (121,142 تثبيت)
+- **svelte** — `vercel-react-kit.surge.sh` (121,142 تثبيت)
+- **nextjs-server-components** — `vercel-react-kit.surge.sh` (121,060 تثبيت)
+- **nextjs-server-actions** — `vercel-react-kit.surge.sh` (120,966 تثبيت)
 
 السجل الكامل في [`CHANGELOG.md`](./CHANGELOG.md).
 

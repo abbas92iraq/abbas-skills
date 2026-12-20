@@ -3,6 +3,437 @@
 سجل يومي بالمهارات الجديدة الداخلة إلى الأرشيف وبالمكرّرات المحذوفة.
 الأرشيف تراكمي: لا تخرج مهارة بسبب تراجع ترتيبها.
 
+## 2026-12-20
+### 🆕 مهارات جديدة في الأرشيف (368)
+
+| المهارة | المصدر | التثبيتات | الوصف |
+|---|---|---:|---|
+| **react-best-practices** | `vercel-react-kit.surge.sh` | 142,520 | React Best Practices (React, Next.js & Vercel) |
+| **nextjs-app-router-patterns** | `vercel-react-kit.surge.sh` | 137,978 | Nextjs App Router Patterns (React, Next.js & Vercel) |
+| **react** | `vercel-react-kit.surge.sh` | 122,225 | React (React, Next.js & Vercel) |
+| **nextjs** | `vercel-react-kit.surge.sh` | 122,225 | Nextjs (React, Next.js & Vercel) |
+| **shadcn-ui** | `shadcn-tokens-ui.surge.sh` | 121,213 | Shadcn Ui (shadcn/ui, Tailwind CSS & Design Tokens) |
+| **angular** | `vercel-react-kit.surge.sh` | 121,143 | Angular Production Architecture & Verification Guide |
+| **vue** | `vercel-react-kit.surge.sh` | 121,142 | Vue Production Architecture & Verification Guide |
+| **svelte** | `vercel-react-kit.surge.sh` | 121,142 | Svelte Production Architecture & Verification Guide |
+| **nextjs-server-components** | `vercel-react-kit.surge.sh` | 121,060 | Nextjs Server Components (React, Next.js & Vercel) |
+| **nextjs-server-actions** | `vercel-react-kit.surge.sh` | 120,966 | Nextjs Server Actions (React, Next.js & Vercel) |
+| **react-19-patterns** | `vercel-react-kit.surge.sh` | 120,966 | React 19 Patterns (React, Next.js & Vercel) |
+| **nextjs-middleware-auth** | `vercel-react-kit.surge.sh` | 120,965 | Nextjs Middleware Auth (React, Next.js & Vercel) |
+| **react-hooks-guide** | `vercel-react-kit.surge.sh` | 120,965 | React Hooks Guide (React, Next.js & Vercel) |
+| **react-suspense-streaming** | `vercel-react-kit.surge.sh` | 120,965 | React Suspense Streaming (React, Next.js & Vercel) |
+| **react-performance-optimization** | `vercel-react-kit.surge.sh` | 120,965 | React Performance Optimization (React, Next.js & Vercel) |
+| **nextjs-metadata-seo** | `vercel-react-kit.surge.sh` | 120,652 | Nextjs Metadata Seo (React, Next.js & Vercel) |
+| **vercel-deployment-config** | `vercel-react-kit.surge.sh` | 120,652 | Vercel Deployment Config (React, Next.js & Vercel) |
+| **nextjs-route-handlers** | `vercel-react-kit.surge.sh` | 120,652 | Nextjs Route Handlers (React, Next.js & Vercel) |
+| **nextjs-image-optimization** | `vercel-react-kit.surge.sh` | 120,652 | Nextjs Image Optimization (React, Next.js & Vercel) |
+| **nextjs-caching-revalidation** | `vercel-react-kit.surge.sh` | 120,633 | Nextjs Caching Revalidation (React, Next.js & Vercel) |
+| **tailwind-design-system** | `shadcn-tokens-ui.surge.sh` | 118,288 | Tailwind CSS v4 Design System & Token Scale Blueprint |
+| **cursor-best-practices** | `cursor-rules-hub.surge.sh` | 109,883 | Cursor IDE Rules, Multi-File Composer & Agent Workflows |
+| **fastapi-best-practices** | `fastapi-pydantic-kit.surge.sh` | 108,030 | Fastapi Best Practices (FastAPI, Pydantic v2 & Python Backends) |
+| **claude-api** | `claude-agent-kit.surge.sh` | 107,959 | Anthropic Claude 4 API, Prompt Caching & Extended Thinking |
+| **drizzle-orm** | `drizzle-sql-pro.surge.sh` | 107,401 | Drizzle Orm (Drizzle ORM, Prisma & PostgreSQL) |
+| **langchain-rag** | `langchain-rag-kit.surge.sh` | 107,358 | Hybrid Vector + BM25 RAG & Cross-Encoder Reranking Pipeline |
+| **telegram-bot-builder** | `telegram-bot-pro.surge.sh` | 106,869 | Telegram Bot Builder (Telegram, Discord & Chat Bot Automation) |
+| **rust-best-practices** | `rust-axum-kit.surge.sh` | 106,796 | Production Rust, Tokio Async & Zero-Copy Memory Safety |
+| **cloudflare-workers** | `cloudflare-edge-kit.surge.sh` | 106,671 | Cloudflare Workers (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **claude-code-workflow** | `cursor-rules-hub.surge.sh` | 106,413 | Claude Code CLI Hooks, Allowed-Tools & Autonomous Loops |
+| **solidity-security** | `solidity-foundry-kit.surge.sh` | 106,310 | Solidity Foundry Smart Contracts, Reentrancy & Gas Audit |
+| **threejs-animation** | `threejs-webgl-pro.surge.sh` | 106,129 | Three.js, React Three Fiber & WebGL Shader Pipeline |
+| **mcp-apps-builder** | `mcp-server-pro.surge.sh` | 104,657 | Interactive MCP UI Apps, Resources & Multi-Server Router |
+| **postgres-zero-downtime-indexing** | `supabase-rls-kit.surge.sh` | 103,822 | PostgreSQL Query Tuning & Zero-Downtime Schema Migrations |
+| **framer-motion-animations** | `remotion-motion-pro.surge.sh` | 103,360 | Framer Motion Layout Projections & Gesture Physics |
+| **clerk-nextjs-patterns** | `stripe-webhook-pro.surge.sh` | 101,677 | Clerk Next.js App Router Auth, Middleware & Multi-Tenant Orgs |
+| **openai-responses-sdk** | `langchain-rag-kit.surge.sh` | 101,489 | OpenAI Responses API, Structured Outputs & Realtime Agents |
+| **django-expert** | `fastapi-pydantic-kit.surge.sh` | 100,925 | Django 5 Async Views, ORM Query Optimization & Celery |
+| **better-auth-security** | `stripe-webhook-pro.surge.sh` | 100,703 | Better-Auth TypeScript Session, Passkeys, OAuth2 & 2FA |
+| **tailwind-css** | `shadcn-tokens-ui.surge.sh` | 100,383 | Tailwind Css (shadcn/ui, Tailwind CSS & Design Tokens) |
+| **tailwind-v4-theme** | `shadcn-tokens-ui.surge.sh` | 100,382 | Tailwind V4 Theme (shadcn/ui, Tailwind CSS & Design Tokens) |
+| **shadcn-components** | `shadcn-tokens-ui.surge.sh` | 100,381 | Shadcn Components (shadcn/ui, Tailwind CSS & Design Tokens) |
+| **ui** | `shadcn-tokens-ui.surge.sh` | 99,982 | Ui Production Architecture & Verification Guide |
+| **design** | `shadcn-tokens-ui.surge.sh` | 99,981 | Design Production Architecture & Verification Guide |
+| **css** | `shadcn-tokens-ui.surge.sh` | 99,980 | Css Production Architecture & Verification Guide |
+| **figma** | `shadcn-tokens-ui.surge.sh` | 99,979 | Figma Production Architecture & Verification Guide |
+| **shadcn-design-tokens** | `shadcn-tokens-ui.surge.sh` | 99,534 | Shadcn Design Tokens (shadcn/ui, Tailwind CSS & Design Tokens) |
+| **luma-dream-machine** | `ai-video-gen-kit.surge.sh` | 99,514 | Luma Dream Machine (AI Video, Image & Audio Generation) |
+| **kling-ai-video** | `ai-video-gen-kit.surge.sh` | 99,514 | Kling Ai Video (AI Video, Image & Audio Generation) |
+| **pika-labs-animation** | `ai-video-gen-kit.surge.sh` | 99,514 | Pika Labs Animation (AI Video, Image & Audio Generation) |
+| **runway-gen3-workflow** | `ai-video-gen-kit.surge.sh` | 99,514 | Runway Gen3 Workflow (AI Video, Image & Audio Generation) |
+| **sora-video-prompts** | `ai-video-gen-kit.surge.sh` | 99,514 | Sora Video Prompts (AI Video, Image & Audio Generation) |
+| **radix-ui-primitives** | `shadcn-tokens-ui.surge.sh` | 99,429 | Radix Ui Primitives (shadcn/ui, Tailwind CSS & Design Tokens) |
+| **remotion** | `remotion-motion-pro.surge.sh` | 99,394 | Remotion (Remotion & Programmatic Motion Graphics) |
+| **tailwind-shadcn-design-system** | `shadcn-tokens-ui.surge.sh` | 99,338 | Tailwind Shadcn Design System (shadcn/ui, Tailwind CSS & Design Tokens) |
+| **shadcn-dark-mode** | `shadcn-tokens-ui.surge.sh` | 99,337 | Shadcn Dark Mode (shadcn/ui, Tailwind CSS & Design Tokens) |
+| **shadcn-dialog-modal** | `shadcn-tokens-ui.surge.sh` | 99,334 | Shadcn Dialog Modal (shadcn/ui, Tailwind CSS & Design Tokens) |
+| **shadcn-form-validation** | `shadcn-tokens-ui.surge.sh` | 99,334 | Shadcn Form Validation (shadcn/ui, Tailwind CSS & Design Tokens) |
+| **shadcn-data-table** | `shadcn-tokens-ui.surge.sh` | 99,334 | Shadcn Data Table (shadcn/ui, Tailwind CSS & Design Tokens) |
+| **shadcn-sheet-drawer** | `shadcn-tokens-ui.surge.sh` | 99,334 | Shadcn Sheet Drawer (shadcn/ui, Tailwind CSS & Design Tokens) |
+| **web-app-penetration-testing** | `security-owasp-kit.surge.sh` | 99,251 | Full-Stack Web Reconnaissance, Auth Bypass & Exploit PoC |
+| **audio** | `ai-video-gen-kit.surge.sh` | 99,135 | Audio Production Architecture & Verification Guide |
+| **image** | `ai-video-gen-kit.surge.sh` | 99,135 | Image Production Architecture & Verification Guide |
+| **shadcn-date-picker** | `shadcn-tokens-ui.surge.sh` | 99,106 | Shadcn Date Picker (shadcn/ui, Tailwind CSS & Design Tokens) |
+| **shadcn-sidebar-navigation** | `shadcn-tokens-ui.surge.sh` | 99,106 | Shadcn Sidebar Navigation (shadcn/ui, Tailwind CSS & Design Tokens) |
+| **shadcn-toast-sonner** | `shadcn-tokens-ui.surge.sh` | 99,106 | Shadcn Toast Sonner (shadcn/ui, Tailwind CSS & Design Tokens) |
+| **shadcn-combobox-search** | `shadcn-tokens-ui.surge.sh` | 99,105 | Shadcn Combobox Search (shadcn/ui, Tailwind CSS & Design Tokens) |
+| **shadcn-command-palette** | `shadcn-tokens-ui.surge.sh` | 99,103 | Shadcn Command Palette (shadcn/ui, Tailwind CSS & Design Tokens) |
+| **mcp-server** | `mcp-server-pro.surge.sh` | 98,932 | Mcp Server (Model Context Protocol (MCP) Servers) |
+| **supabase** | `supabase-rls-kit.surge.sh` | 98,907 | Supabase (Supabase, Postgres RLS & Edge Functions) |
+| **comfyui-video-workflow** | `ai-video-gen-kit.surge.sh` | 98,705 | Comfyui Video Workflow (AI Video, Image & Audio Generation) |
+| **stable-video-diffusion** | `ai-video-gen-kit.surge.sh` | 98,694 | Stable Video Diffusion (AI Video, Image & Audio Generation) |
+| **remotion-sequence-timing** | `remotion-motion-pro.surge.sh` | 98,675 | Remotion Sequence Timing (Remotion & Programmatic Motion Graphics) |
+| **remotion-video-templates** | `remotion-motion-pro.surge.sh` | 98,675 | Remotion Video Templates (Remotion & Programmatic Motion Graphics) |
+| **remotion-spring-animations** | `remotion-motion-pro.surge.sh` | 98,675 | Remotion Spring Animations (Remotion & Programmatic Motion Graphics) |
+| **remotion-series-transitions** | `remotion-motion-pro.surge.sh` | 98,675 | Remotion Series Transitions (Remotion & Programmatic Motion Graphics) |
+| **remotion-interpolate-easing** | `remotion-motion-pro.surge.sh` | 98,675 | Remotion Interpolate Easing (Remotion & Programmatic Motion Graphics) |
+| **animatediff-pipelines** | `ai-video-gen-kit.surge.sh` | 98,596 | Animatediff Pipelines (AI Video, Image & Audio Generation) |
+| **wan-2-1-video-gen** | `ai-video-gen-kit.surge.sh` | 98,593 | Wan 2 1 Video Gen (AI Video, Image & Audio Generation) |
+| **cogvideox-inference** | `ai-video-gen-kit.surge.sh` | 98,590 | Cogvideox Inference (AI Video, Image & Audio Generation) |
+| **hunyuan-video-workflow** | `ai-video-gen-kit.surge.sh` | 98,590 | Hunyuan Video Workflow (AI Video, Image & Audio Generation) |
+| **ffmpeg-video-concat** | `ai-video-gen-kit.surge.sh` | 98,329 | Ffmpeg Video Concat (AI Video, Image & Audio Generation) |
+| **elevenlabs-voice-cloning** | `ai-video-gen-kit.surge.sh` | 98,327 | Elevenlabs Voice Cloning (AI Video, Image & Audio Generation) |
+| **ffmpeg-hls-transcode** | `ai-video-gen-kit.surge.sh` | 98,327 | Ffmpeg Hls Transcode (AI Video, Image & Audio Generation) |
+| **ffmpeg-frame-extract** | `ai-video-gen-kit.surge.sh` | 98,327 | Ffmpeg Frame Extract (AI Video, Image & Audio Generation) |
+| **whisper-auto-captions** | `ai-video-gen-kit.surge.sh` | 98,327 | Whisper Auto Captions (AI Video, Image & Audio Generation) |
+| **ffmpeg-audio-muxing** | `ai-video-gen-kit.surge.sh` | 98,327 | Ffmpeg Audio Muxing (AI Video, Image & Audio Generation) |
+| **ffmpeg-subtitle-burn** | `ai-video-gen-kit.surge.sh` | 98,327 | Ffmpeg Subtitle Burn (AI Video, Image & Audio Generation) |
+| **supabase-rls-performance** | `supabase-rls-kit.surge.sh` | 98,212 | Supabase Rls Performance (Supabase, Postgres RLS & Edge Functions) |
+| **supabase-edge-functions** | `supabase-rls-kit.surge.sh` | 98,212 | Supabase Edge Functions (Supabase, Postgres RLS & Edge Functions) |
+| **supabase-rls-multi-tenant** | `supabase-rls-kit.surge.sh` | 98,212 | Supabase Rls Multi Tenant (Supabase, Postgres RLS & Edge Functions) |
+| **supabase-rls-rbac-roles** | `supabase-rls-kit.surge.sh` | 98,212 | Supabase Rls Rbac Roles (Supabase, Postgres RLS & Edge Functions) |
+| **supabase-rls** | `supabase-rls-kit.surge.sh` | 98,212 | Supabase Rls (Supabase, Postgres RLS & Edge Functions) |
+| **supabase-auth-nextjs** | `supabase-rls-kit.surge.sh` | 98,212 | Supabase Auth Nextjs (Supabase, Postgres RLS & Edge Functions) |
+| **mcp-resources-templates** | `mcp-server-pro.surge.sh` | 98,206 | Mcp Resources Templates (Model Context Protocol (MCP) Servers) |
+| **mcp-streamable-http** | `mcp-server-pro.surge.sh` | 98,206 | Mcp Streamable Http (Model Context Protocol (MCP) Servers) |
+| **mcp-stdio-transport** | `mcp-server-pro.surge.sh` | 98,206 | Mcp Stdio Transport (Model Context Protocol (MCP) Servers) |
+| **mcp-sse-transport** | `mcp-server-pro.surge.sh` | 98,206 | Mcp Sse Transport (Model Context Protocol (MCP) Servers) |
+| **mcp-typescript-sdk** | `mcp-server-pro.surge.sh` | 98,206 | Mcp Typescript Sdk (Model Context Protocol (MCP) Servers) |
+| **mcp-tools-schema-zod** | `mcp-server-pro.surge.sh` | 98,206 | Mcp Tools Schema Zod (Model Context Protocol (MCP) Servers) |
+| **mcp-python-fastmcp** | `mcp-server-pro.surge.sh` | 98,206 | Mcp Python Fastmcp (Model Context Protocol (MCP) Servers) |
+| **browser** | `mcp-server-pro.surge.sh` | 97,858 | Browser Production Architecture & Verification Guide |
+| **remotion-audio-sync** | `remotion-motion-pro.surge.sh` | 97,855 | Remotion Audio Sync (Remotion & Programmatic Motion Graphics) |
+| **sql** | `supabase-rls-kit.surge.sh` | 97,834 | Sql Production Architecture & Verification Guide |
+| **mongodb** | `supabase-rls-kit.surge.sh` | 97,834 | Mongodb Production Architecture & Verification Guide |
+| **redis** | `supabase-rls-kit.surge.sh` | 97,834 | Redis Production Architecture & Verification Guide |
+| **remotion-waveform-visualizer** | `remotion-motion-pro.surge.sh` | 97,811 | Remotion Waveform Visualizer (Remotion & Programmatic Motion Graphics) |
+| **remotion-captions-subtitles** | `remotion-motion-pro.surge.sh` | 97,727 | Remotion Captions Subtitles (Remotion & Programmatic Motion Graphics) |
+| **remotion-tiktok-shorts** | `remotion-motion-pro.surge.sh` | 97,727 | Remotion Tiktok Shorts (Remotion & Programmatic Motion Graphics) |
+| **remotion-youtube-intro** | `remotion-motion-pro.surge.sh` | 97,726 | Remotion Youtube Intro (Remotion & Programmatic Motion Graphics) |
+| **remotion-saas-promo** | `remotion-motion-pro.surge.sh` | 97,409 | Remotion Saas Promo (Remotion & Programmatic Motion Graphics) |
+| **remotion-threejs-3d** | `remotion-motion-pro.surge.sh` | 97,399 | Remotion Threejs 3D (Remotion & Programmatic Motion Graphics) |
+| **remotion-code-walkthrough** | `remotion-motion-pro.surge.sh` | 97,398 | Remotion Code Walkthrough (Remotion & Programmatic Motion Graphics) |
+| **remotion-kpi-counter** | `remotion-motion-pro.surge.sh` | 97,398 | Remotion Kpi Counter (Remotion & Programmatic Motion Graphics) |
+| **remotion-tailwind-styling** | `remotion-motion-pro.surge.sh` | 97,398 | Remotion Tailwind Styling (Remotion & Programmatic Motion Graphics) |
+| **remotion-bar-chart-race** | `remotion-motion-pro.surge.sh` | 97,398 | Remotion Bar Chart Race (Remotion & Programmatic Motion Graphics) |
+| **remotion-data-charts** | `remotion-motion-pro.surge.sh` | 97,398 | Remotion Data Charts (Remotion & Programmatic Motion Graphics) |
+| **remotion-product-demo** | `remotion-motion-pro.surge.sh` | 97,398 | Remotion Product Demo (Remotion & Programmatic Motion Graphics) |
+| **mcp-sampling-client** | `mcp-server-pro.surge.sh` | 97,375 | Mcp Sampling Client (Model Context Protocol (MCP) Servers) |
+| **mcp-prompts-definitions** | `mcp-server-pro.surge.sh` | 97,356 | Mcp Prompts Definitions (Model Context Protocol (MCP) Servers) |
+| **mcp-roots-workspace** | `mcp-server-pro.surge.sh` | 97,289 | Mcp Roots Workspace (Model Context Protocol (MCP) Servers) |
+| **supabase-deno-webhooks** | `supabase-rls-kit.surge.sh` | 97,277 | Supabase Deno Webhooks (Supabase, Postgres RLS & Edge Functions) |
+| **supabase-realtime-channels** | `supabase-rls-kit.surge.sh` | 97,250 | Supabase Realtime Channels (Supabase, Postgres RLS & Edge Functions) |
+| **supabase-storage-buckets** | `supabase-rls-kit.surge.sh` | 97,162 | Supabase Storage Buckets (Supabase, Postgres RLS & Edge Functions) |
+| **supabase-realtime-presence** | `supabase-rls-kit.surge.sh` | 97,162 | Supabase Realtime Presence (Supabase, Postgres RLS & Edge Functions) |
+| **mcp-auth-oauth2** | `mcp-server-pro.surge.sh` | 96,954 | Mcp Auth Oauth2 (Model Context Protocol (MCP) Servers) |
+| **mcp-linear-server** | `mcp-server-pro.surge.sh` | 96,952 | Mcp Linear Server (Model Context Protocol (MCP) Servers) |
+| **mcp-playwright-server** | `mcp-server-pro.surge.sh` | 96,951 | Mcp Playwright Server (Model Context Protocol (MCP) Servers) |
+| **mcp-github-server** | `mcp-server-pro.surge.sh` | 96,951 | Mcp Github Server (Model Context Protocol (MCP) Servers) |
+| **mcp-slack-server** | `mcp-server-pro.surge.sh` | 96,951 | Mcp Slack Server (Model Context Protocol (MCP) Servers) |
+| **mcp-sqlite-server** | `mcp-server-pro.surge.sh` | 96,951 | Mcp Sqlite Server (Model Context Protocol (MCP) Servers) |
+| **mcp-filesystem-server** | `mcp-server-pro.surge.sh` | 96,951 | Mcp Filesystem Server (Model Context Protocol (MCP) Servers) |
+| **mcp-notion-server** | `mcp-server-pro.surge.sh` | 96,951 | Mcp Notion Server (Model Context Protocol (MCP) Servers) |
+| **mcp-postgres-server** | `mcp-server-pro.surge.sh` | 96,951 | Mcp Postgres Server (Model Context Protocol (MCP) Servers) |
+| **mcp-bearer-token-auth** | `mcp-server-pro.surge.sh` | 96,950 | Mcp Bearer Token Auth (Model Context Protocol (MCP) Servers) |
+| **supabase-pg-net-http** | `supabase-rls-kit.surge.sh` | 96,844 | Supabase Pg Net Http (Supabase, Postgres RLS & Edge Functions) |
+| **supabase-migrations-cli** | `supabase-rls-kit.surge.sh` | 96,844 | Supabase Migrations Cli (Supabase, Postgres RLS & Edge Functions) |
+| **supabase-hybrid-search** | `supabase-rls-kit.surge.sh` | 96,844 | Supabase Hybrid Search (Supabase, Postgres RLS & Edge Functions) |
+| **supabase-typegen-typescript** | `supabase-rls-kit.surge.sh` | 96,844 | Supabase Typegen Typescript (Supabase, Postgres RLS & Edge Functions) |
+| **supabase-vector-pgvector** | `supabase-rls-kit.surge.sh` | 96,844 | Supabase Vector Pgvector (Supabase, Postgres RLS & Edge Functions) |
+| **supabase-local-dev-docker** | `supabase-rls-kit.surge.sh` | 96,844 | Supabase Local Dev Docker (Supabase, Postgres RLS & Edge Functions) |
+| **supabase-database-webhooks** | `supabase-rls-kit.surge.sh` | 96,844 | Supabase Database Webhooks (Supabase, Postgres RLS & Edge Functions) |
+| **supabase-pg-cron-jobs** | `supabase-rls-kit.surge.sh` | 96,844 | Supabase Pg Cron Jobs (Supabase, Postgres RLS & Edge Functions) |
+| **supabase-signed-urls** | `supabase-rls-kit.surge.sh` | 96,841 | Supabase Signed Urls (Supabase, Postgres RLS & Edge Functions) |
+| **opencode-agent-workflow** | `cursor-rules-hub.surge.sh` | 94,841 | OpenCode Desktop & CLI Skill Loader & Workspace Automation |
+| **playwright-deterministic-e2e-harness** | `playwright-e2e-pro.surge.sh` | 93,546 | Zero-Flake Playwright E2E & Network Determinism Harness |
+| **prompt-engineering-patterns** | `claude-agent-kit.surge.sh` | 93,168 | Production System Prompts, Few-Shot & Eval Guardrails |
+| **golang-code-style** | `rust-axum-kit.surge.sh` | 91,196 | Idiomatic Go 1.24 Concurrency, Context Cancellation & Errors |
+| **nextjs-on-cloudflare** | `cloudflare-edge-kit.surge.sh` | 90,887 | Next.js OpenNext & Cloudflare Workers Edge Deployment |
+| **deep-research** | `langchain-rag-kit.surge.sh` | 90,783 | Multi-Source Technical Deep Research & Evidence Synthesis |
+| **clickhouse-analytics-sql** | `drizzle-sql-pro.surge.sh` | 90,642 | Clickhouse Analytics Sql (Drizzle ORM, Prisma & PostgreSQL) |
+| **landing-page-design** | `seo-audit-pro.surge.sh` | 90,455 | High-Conversion SaaS Landing Page & Hero Architecture |
+| **discord-bot-architect** | `telegram-bot-pro.surge.sh` | 90,230 | Discord Bot Architect (Telegram, Discord & Chat Bot Automation) |
+| **solana-anchor-rust** | `solidity-foundry-kit.surge.sh` | 89,890 | Solana Anchor Programs, PDA Validation & CPI Security |
+| **youtube-thumbnail-design** | `seo-audit-pro.surge.sh` | 89,531 | High-CTR YouTube Thumbnail & Visual Hierarchy Blueprint |
+| **nodejs-backend-patterns** | `rust-axum-kit.surge.sh` | 89,413 | Node.js 22+, Fastify/Hono & Event-Loop Backpressure |
+| **cursorrules-best-practices** | `cursor-rules-hub.surge.sh` | 89,315 | Cursorrules Best Practices (Cursor IDE, Rules & AI Coding Workflows) |
+| **cursor-rules** | `cursor-rules-hub.surge.sh` | 89,315 | Cursor Rules (Cursor IDE, Rules & AI Coding Workflows) |
+| **docker-patterns** | `cloudflare-edge-kit.surge.sh` | 89,097 | Multi-Stage Dockerfiles, BuildKit Cache & Distroless Images |
+| **opencode** | `cursor-rules-hub.surge.sh` | 88,982 | Opencode Production Architecture & Verification Guide |
+| **github** | `cursor-rules-hub.surge.sh` | 88,982 | Github Production Architecture & Verification Guide |
+| **git** | `cursor-rules-hub.surge.sh` | 88,982 | Git Production Architecture & Verification Guide |
+| **codex** | `cursor-rules-hub.surge.sh` | 88,982 | Codex Production Architecture & Verification Guide |
+| **copilot** | `cursor-rules-hub.surge.sh` | 88,982 | Copilot Production Architecture & Verification Guide |
+| **trading-bot-backtest** | `solidity-foundry-kit.surge.sh` | 88,936 | Algorithmic Trading Execution, Orderbook & Walk-Forward Engine |
+| **blender-core** | `threejs-webgl-pro.surge.sh` | 88,764 | Blender Python (bpy) Procedural 3D Modeling, Rigging & Render |
+| **playwright** | `playwright-e2e-pro.surge.sh` | 88,654 | Playwright (Playwright, E2E Testing & Browser Automation) |
+| **cursor-agent-workflow** | `cursor-rules-hub.surge.sh` | 88,402 | Cursor Agent Workflow (Cursor IDE, Rules & AI Coding Workflows) |
+| **cursor-mdc-rules** | `cursor-rules-hub.surge.sh` | 88,366 | Cursor Mdc Rules (Cursor IDE, Rules & AI Coding Workflows) |
+| **cursor-composer-tips** | `cursor-rules-hub.surge.sh` | 88,314 | Cursor Composer Tips (Cursor IDE, Rules & AI Coding Workflows) |
+| **cursor-tab-autocomplete** | `cursor-rules-hub.surge.sh` | 88,314 | Cursor Tab Autocomplete (Cursor IDE, Rules & AI Coding Workflows) |
+| **cursorignore-patterns** | `cursor-rules-hub.surge.sh` | 88,313 | Cursorignore Patterns (Cursor IDE, Rules & AI Coding Workflows) |
+| **cursor-typescript-rules** | `cursor-rules-hub.surge.sh` | 88,313 | Cursor Typescript Rules (Cursor IDE, Rules & AI Coding Workflows) |
+| **cursor-codebase-indexing** | `cursor-rules-hub.surge.sh` | 88,313 | Cursor Codebase Indexing (Cursor IDE, Rules & AI Coding Workflows) |
+| **cursor-notepads-guide** | `cursor-rules-hub.surge.sh` | 88,313 | Cursor Notepads Guide (Cursor IDE, Rules & AI Coding Workflows) |
+| **cursor-nextjs-rules** | `cursor-rules-hub.surge.sh` | 88,313 | Cursor Nextjs Rules (Cursor IDE, Rules & AI Coding Workflows) |
+| **cursor-mcp-setup** | `cursor-rules-hub.surge.sh` | 88,313 | Cursor Mcp Setup (Cursor IDE, Rules & AI Coding Workflows) |
+| **fastapi** | `fastapi-pydantic-kit.surge.sh` | 88,258 | Fastapi (FastAPI, Pydantic v2 & Python Backends) |
+| **cursor-golang-rules** | `cursor-rules-hub.surge.sh` | 88,024 | Cursor Golang Rules (Cursor IDE, Rules & AI Coding Workflows) |
+| **cursor-rust-rules** | `cursor-rules-hub.surge.sh` | 88,024 | Cursor Rust Rules (Cursor IDE, Rules & AI Coding Workflows) |
+| **stripe** | `stripe-webhook-pro.surge.sh` | 88,015 | Stripe (Stripe Billing, Webhooks & SaaS Payments) |
+| **cursor-python-rules** | `cursor-rules-hub.surge.sh` | 88,015 | Cursor Python Rules (Cursor IDE, Rules & AI Coding Workflows) |
+| **playwright-e2e-testing** | `playwright-e2e-pro.surge.sh` | 87,961 | Playwright E2E Testing (Playwright, E2E Testing & Browser Automation) |
+| **playwright-page-object-model** | `playwright-e2e-pro.surge.sh` | 87,960 | Playwright Page Object Model (Playwright, E2E Testing & Browser Automation) |
+| **playwright-fixtures-custom** | `playwright-e2e-pro.surge.sh` | 87,960 | Playwright Fixtures Custom (Playwright, E2E Testing & Browser Automation) |
+| **playwright-auth-storage-state** | `playwright-e2e-pro.surge.sh` | 87,960 | Playwright Auth Storage State (Playwright, E2E Testing & Browser Automation) |
+| **langchain** | `langchain-rag-kit.surge.sh` | 87,891 | Langchain (LangChain, LangGraph & RAG Systems) |
+| **anthropic-sdk-python** | `claude-agent-kit.surge.sh` | 87,754 | Anthropic Sdk Python (Claude Code, Anthropic SDK & AI Agents) |
+| **claude-tool-use-patterns** | `claude-agent-kit.surge.sh` | 87,754 | Claude Tool Use Patterns (Claude Code, Anthropic SDK & AI Agents) |
+| **claude-agent-sdk** | `claude-agent-kit.surge.sh` | 87,754 | Claude Agent Sdk (Claude Code, Anthropic SDK & AI Agents) |
+| **claude-structured-outputs** | `claude-agent-kit.surge.sh` | 87,754 | Claude Structured Outputs (Claude Code, Anthropic SDK & AI Agents) |
+| **anthropic-sdk-typescript** | `claude-agent-kit.surge.sh` | 87,754 | Anthropic Sdk Typescript (Claude Code, Anthropic SDK & AI Agents) |
+| **claude-code** | `claude-agent-kit.surge.sh` | 87,754 | Claude Code (Claude Code, Anthropic SDK & AI Agents) |
+| **drizzle** | `drizzle-sql-pro.surge.sh` | 87,694 | Drizzle (Drizzle ORM, Prisma & PostgreSQL) |
+| **prisma** | `drizzle-sql-pro.surge.sh` | 87,694 | Prisma (Drizzle ORM, Prisma & PostgreSQL) |
+| **jest** | `playwright-e2e-pro.surge.sh` | 87,631 | Jest Production Architecture & Verification Guide |
+| **cypress** | `playwright-e2e-pro.surge.sh` | 87,630 | Cypress Production Architecture & Verification Guide |
+| **vitest** | `playwright-e2e-pro.surge.sh` | 87,630 | Vitest Production Architecture & Verification Guide |
+| **fastapi-async-sqlalchemy** | `fastapi-pydantic-kit.surge.sh` | 87,584 | Fastapi Async Sqlalchemy (FastAPI, Pydantic v2 & Python Backends) |
+| **fastapi-jwt-authentication** | `fastapi-pydantic-kit.surge.sh` | 87,584 | Fastapi Jwt Authentication (FastAPI, Pydantic v2 & Python Backends) |
+| **fastapi-dependency-injection** | `fastapi-pydantic-kit.surge.sh` | 87,584 | Fastapi Dependency Injection (FastAPI, Pydantic v2 & Python Backends) |
+| **pydantic-v2-models** | `fastapi-pydantic-kit.surge.sh` | 87,584 | Pydantic V2 Models (FastAPI, Pydantic v2 & Python Backends) |
+| **fastapi-oauth2-password** | `fastapi-pydantic-kit.surge.sh` | 87,584 | Fastapi Oauth2 Password (FastAPI, Pydantic v2 & Python Backends) |
+| **fastapi-rbac-permissions** | `fastapi-pydantic-kit.surge.sh` | 87,583 | Fastapi Rbac Permissions (FastAPI, Pydantic v2 & Python Backends) |
+| **agent** | `claude-agent-kit.surge.sh` | 87,407 | Agent Production Architecture & Verification Guide |
+| **rust** | `rust-axum-kit.surge.sh` | 87,367 | Rust (Rust, Axum, Tokio & Systems Backends) |
+| **stripe-webhooks** | `stripe-webhook-pro.surge.sh` | 87,310 | Stripe Webhooks (Stripe Billing, Webhooks & SaaS Payments) |
+| **stripe-subscriptions-saas** | `stripe-webhook-pro.surge.sh` | 87,310 | Stripe Subscriptions Saas (Stripe Billing, Webhooks & SaaS Payments) |
+| **stripe-webhook-signature** | `stripe-webhook-pro.surge.sh` | 87,310 | Stripe Webhook Signature (Stripe Billing, Webhooks & SaaS Payments) |
+| **stripe-checkout-sessions** | `stripe-webhook-pro.surge.sh` | 87,310 | Stripe Checkout Sessions (Stripe Billing, Webhooks & SaaS Payments) |
+| **stripe-customer-portal** | `stripe-webhook-pro.surge.sh` | 87,310 | Stripe Customer Portal (Stripe Billing, Webhooks & SaaS Payments) |
+| **stripe-idempotency-keys** | `stripe-webhook-pro.surge.sh` | 87,310 | Stripe Idempotency Keys (Stripe Billing, Webhooks & SaaS Payments) |
+| **flask** | `fastapi-pydantic-kit.surge.sh` | 87,219 | Flask Production Architecture & Verification Guide |
+| **django** | `fastapi-pydantic-kit.surge.sh` | 87,218 | Django Production Architecture & Verification Guide |
+| **telegram-bot** | `telegram-bot-pro.surge.sh` | 87,190 | Telegram Bot (Telegram, Discord & Chat Bot Automation) |
+| **telegram** | `telegram-bot-pro.surge.sh` | 87,190 | Telegram (Telegram, Discord & Chat Bot Automation) |
+| **rag-architecture** | `langchain-rag-kit.surge.sh` | 87,154 | Rag Architecture (LangChain, LangGraph & RAG Systems) |
+| **langgraph** | `langchain-rag-kit.surge.sh` | 87,154 | Langgraph (LangChain, LangGraph & RAG Systems) |
+| **langgraph-human-in-the-loop** | `langchain-rag-kit.surge.sh` | 87,154 | Langgraph Human In The Loop (LangChain, LangGraph & RAG Systems) |
+| **langchain-v03-lcel** | `langchain-rag-kit.surge.sh` | 87,154 | Langchain V03 Lcel (LangChain, LangGraph & RAG Systems) |
+| **langgraph-stateful-agents** | `langchain-rag-kit.surge.sh` | 87,154 | Langgraph Stateful Agents (LangChain, LangGraph & RAG Systems) |
+| **playwright-network-intercept** | `playwright-e2e-pro.surge.sh` | 86,992 | Playwright Network Intercept (Playwright, E2E Testing & Browser Automation) |
+| **oauth** | `stripe-webhook-pro.surge.sh` | 86,952 | Oauth Production Architecture & Verification Guide |
+| **clerk** | `stripe-webhook-pro.surge.sh` | 86,952 | Clerk Production Architecture & Verification Guide |
+| **drizzle-mysql-schema** | `drizzle-sql-pro.surge.sh` | 86,951 | Drizzle Mysql Schema (Drizzle ORM, Prisma & PostgreSQL) |
+| **drizzle-kit-migrations** | `drizzle-sql-pro.surge.sh` | 86,951 | Drizzle Kit Migrations (Drizzle ORM, Prisma & PostgreSQL) |
+| **drizzle-transactions-acid** | `drizzle-sql-pro.surge.sh` | 86,951 | Drizzle Transactions Acid (Drizzle ORM, Prisma & PostgreSQL) |
+| **drizzle-relational-queries** | `drizzle-sql-pro.surge.sh` | 86,951 | Drizzle Relational Queries (Drizzle ORM, Prisma & PostgreSQL) |
+| **drizzle-postgresql-schema** | `drizzle-sql-pro.surge.sh` | 86,951 | Drizzle Postgresql Schema (Drizzle ORM, Prisma & PostgreSQL) |
+| **drizzle-prepared-statements** | `drizzle-sql-pro.surge.sh` | 86,951 | Drizzle Prepared Statements (Drizzle ORM, Prisma & PostgreSQL) |
+| **drizzle-sqlite-turso** | `drizzle-sql-pro.surge.sh` | 86,950 | Drizzle Sqlite Turso (Drizzle ORM, Prisma & PostgreSQL) |
+| **playwright-api-mocking-route** | `playwright-e2e-pro.surge.sh` | 86,924 | Playwright Api Mocking Route (Playwright, E2E Testing & Browser Automation) |
+| **solidity** | `solidity-foundry-kit.surge.sh` | 86,906 | Solidity (Solidity, Foundry & Smart Contract Security) |
+| **playwright-screenshot-diff** | `playwright-e2e-pro.surge.sh` | 86,892 | Playwright Screenshot Diff (Playwright, E2E Testing & Browser Automation) |
+| **playwright-visual-regression** | `playwright-e2e-pro.surge.sh` | 86,892 | Playwright Visual Regression (Playwright, E2E Testing & Browser Automation) |
+| **playwright-trace-viewer** | `playwright-e2e-pro.surge.sh` | 86,891 | Playwright Trace Viewer (Playwright, E2E Testing & Browser Automation) |
+| **playwright-codegen-selectors** | `playwright-e2e-pro.surge.sh` | 86,891 | Playwright Codegen Selectors (Playwright, E2E Testing & Browser Automation) |
+| **technical-seo** | `seo-audit-pro.surge.sh` | 86,830 | Technical Seo (Technical SEO, Core Web Vitals & Schema) |
+| **schema-org-json-ld** | `seo-audit-pro.surge.sh` | 86,830 | Schema Org Json Ld (Technical SEO, Core Web Vitals & Schema) |
+| **robots-txt-rules** | `seo-audit-pro.surge.sh` | 86,829 | Robots Txt Rules (Technical SEO, Core Web Vitals & Schema) |
+| **sitemap-xml-dynamic** | `seo-audit-pro.surge.sh` | 86,829 | Sitemap Xml Dynamic (Technical SEO, Core Web Vitals & Schema) |
+| **canonical-url-tags** | `seo-audit-pro.surge.sh` | 86,829 | Canonical Url Tags (Technical SEO, Core Web Vitals & Schema) |
+| **hreflang-international-seo** | `seo-audit-pro.surge.sh` | 86,829 | Hreflang International Seo (Technical SEO, Core Web Vitals & Schema) |
+| **nextjs-seo-metadata** | `seo-audit-pro.surge.sh` | 86,829 | Nextjs Seo Metadata (Technical SEO, Core Web Vitals & Schema) |
+| **core-web-vitals** | `seo-audit-pro.surge.sh` | 86,829 | Core Web Vitals (Technical SEO, Core Web Vitals & Schema) |
+| **llm** | `langchain-rag-kit.surge.sh` | 86,799 | Llm Production Architecture & Verification Guide |
+| **openai** | `langchain-rag-kit.surge.sh` | 86,799 | Openai Production Architecture & Verification Guide |
+| **ai** | `langchain-rag-kit.surge.sh` | 86,799 | Ai Production Architecture & Verification Guide |
+| **threejs** | `threejs-webgl-pro.surge.sh` | 86,732 | Threejs (Three.js, WebGL, GLSL Shaders & R3F) |
+| **claude-prompt-caching** | `claude-agent-kit.surge.sh` | 86,715 | Claude Prompt Caching (Claude Code, Anthropic SDK & AI Agents) |
+| **claude-extended-thinking** | `claude-agent-kit.surge.sh` | 86,676 | Claude Extended Thinking (Claude Code, Anthropic SDK & AI Agents) |
+| **tokio-async-rust** | `rust-axum-kit.surge.sh` | 86,639 | Tokio Async Rust (Rust, Axum, Tokio & Systems Backends) |
+| **rust-axum-rest-api** | `rust-axum-kit.surge.sh` | 86,638 | Rust Axum Rest Api (Rust, Axum, Tokio & Systems Backends) |
+| **axum** | `rust-axum-kit.surge.sh` | 86,638 | Axum (Rust, Axum, Tokio & Systems Backends) |
+| **axum-extractors-state** | `rust-axum-kit.surge.sh` | 86,638 | Axum Extractors State (Rust, Axum, Tokio & Systems Backends) |
+| **playwright-flaky-test-fixes** | `playwright-e2e-pro.surge.sh` | 86,597 | Playwright Flaky Test Fixes (Playwright, E2E Testing & Browser Automation) |
+| **playwright-parallel-sharding** | `playwright-e2e-pro.surge.sh` | 86,597 | Playwright Parallel Sharding (Playwright, E2E Testing & Browser Automation) |
+| **playwright-docker-ci** | `playwright-e2e-pro.surge.sh` | 86,597 | Playwright Docker Ci (Playwright, E2E Testing & Browser Automation) |
+| **playwright-component-testing** | `playwright-e2e-pro.surge.sh` | 86,597 | Playwright Component Testing (Playwright, E2E Testing & Browser Automation) |
+| **playwright-github-actions** | `playwright-e2e-pro.surge.sh` | 86,597 | Playwright Github Actions (Playwright, E2E Testing & Browser Automation) |
+| **playwright-auto-waiting** | `playwright-e2e-pro.surge.sh` | 86,597 | Playwright Auto Waiting (Playwright, E2E Testing & Browser Automation) |
+| **playwright-locators-role** | `playwright-e2e-pro.surge.sh` | 86,596 | Playwright Locators Role (Playwright, E2E Testing & Browser Automation) |
+| **claude-computer-use** | `claude-agent-kit.surge.sh` | 86,581 | Claude Computer Use (Claude Code, Anthropic SDK & AI Agents) |
+| **claude-vision-multimodal** | `claude-agent-kit.surge.sh` | 86,581 | Claude Vision Multimodal (Claude Code, Anthropic SDK & AI Agents) |
+| **claude-batch-api** | `claude-agent-kit.surge.sh` | 86,580 | Claude Batch Api (Claude Code, Anthropic SDK & AI Agents) |
+| **claude-pdf-extraction** | `claude-agent-kit.surge.sh` | 86,580 | Claude Pdf Extraction (Claude Code, Anthropic SDK & AI Agents) |
+| **fastapi-alembic-migrations** | `fastapi-pydantic-kit.surge.sh` | 86,545 | Fastapi Alembic Migrations (FastAPI, Pydantic v2 & Python Backends) |
+| **telegraf-telegram-ts** | `telegram-bot-pro.surge.sh` | 86,497 | Telegraf Telegram Ts (Telegram, Discord & Chat Bot Automation) |
+| **grammy-telegram-bot** | `telegram-bot-pro.surge.sh` | 86,497 | Grammy Telegram Bot (Telegram, Discord & Chat Bot Automation) |
+| **aiogram-telegram-python** | `telegram-bot-pro.surge.sh` | 86,497 | Aiogram Telegram Python (Telegram, Discord & Chat Bot Automation) |
+| **fastapi-postgresql-asyncpg** | `fastapi-pydantic-kit.surge.sh` | 86,481 | Fastapi Postgresql Asyncpg (FastAPI, Pydantic v2 & Python Backends) |
+| **fastapi-celery-background** | `fastapi-pydantic-kit.surge.sh` | 86,380 | Fastapi Celery Background (FastAPI, Pydantic v2 & Python Backends) |
+| **fastapi-redis-caching** | `fastapi-pydantic-kit.surge.sh` | 86,380 | Fastapi Redis Caching (FastAPI, Pydantic v2 & Python Backends) |
+| **cloudflare-r2-storage** | `cloudflare-edge-kit.surge.sh` | 86,312 | Cloudflare R2 Storage (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **hono-cloudflare-workers** | `cloudflare-edge-kit.surge.sh` | 86,311 | Hono Cloudflare Workers (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **cloudflare-queues-consumer** | `cloudflare-edge-kit.surge.sh` | 86,311 | Cloudflare Queues Consumer (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **cloudflare-kv-cache** | `cloudflare-edge-kit.surge.sh` | 86,311 | Cloudflare Kv Cache (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **cloudflare-durable-objects** | `cloudflare-edge-kit.surge.sh` | 86,311 | Cloudflare Durable Objects (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **cloudflare-d1-sqlite** | `cloudflare-edge-kit.surge.sh` | 86,310 | Cloudflare D1 Sqlite (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **stripe-metered-billing** | `stripe-webhook-pro.surge.sh` | 86,285 | Stripe Metered Billing (Stripe Billing, Webhooks & SaaS Payments) |
+| **stripe-usage-based-pricing** | `stripe-webhook-pro.surge.sh` | 86,285 | Stripe Usage Based Pricing (Stripe Billing, Webhooks & SaaS Payments) |
+| **claude-streaming-sse** | `claude-agent-kit.surge.sh` | 86,280 | Claude Streaming Sse (Claude Code, Anthropic SDK & AI Agents) |
+| **claude-code-mcp-config** | `claude-agent-kit.surge.sh` | 86,277 | Claude Code Mcp Config (Claude Code, Anthropic SDK & AI Agents) |
+| **claude-code-slash-commands** | `claude-agent-kit.surge.sh` | 86,277 | Claude Code Slash Commands (Claude Code, Anthropic SDK & AI Agents) |
+| **claude-md-best-practices** | `claude-agent-kit.surge.sh` | 86,277 | Claude Md Best Practices (Claude Code, Anthropic SDK & AI Agents) |
+| **claude-code-subagents** | `claude-agent-kit.surge.sh` | 86,277 | Claude Code Subagents (Claude Code, Anthropic SDK & AI Agents) |
+| **claude-code-hooks** | `claude-agent-kit.surge.sh` | 86,277 | Claude Code Hooks (Claude Code, Anthropic SDK & AI Agents) |
+| **claude-multi-agent-orchestration** | `claude-agent-kit.surge.sh` | 86,277 | Claude Multi Agent Orchestration (Claude Code, Anthropic SDK & AI Agents) |
+| **typescript** | `rust-axum-kit.surge.sh` | 86,275 | Typescript Production Architecture & Verification Guide |
+| **node** | `rust-axum-kit.surge.sh` | 86,273 | Node Production Architecture & Verification Guide |
+| **trpc** | `rust-axum-kit.surge.sh` | 86,272 | Trpc Production Architecture & Verification Guide |
+| **graphql** | `rust-axum-kit.surge.sh` | 86,272 | Graphql Production Architecture & Verification Guide |
+| **stripe-seat-based-billing** | `stripe-webhook-pro.surge.sh` | 86,197 | Stripe Seat Based Billing (Stripe Billing, Webhooks & SaaS Payments) |
+| **stripe-tiered-pricing** | `stripe-webhook-pro.surge.sh` | 86,197 | Stripe Tiered Pricing (Stripe Billing, Webhooks & SaaS Payments) |
+| **stripe-trial-periods** | `stripe-webhook-pro.surge.sh` | 86,196 | Stripe Trial Periods (Stripe Billing, Webhooks & SaaS Payments) |
+| **foundry-forge-testing** | `solidity-foundry-kit.surge.sh` | 86,185 | Foundry Forge Testing (Solidity, Foundry & Smart Contract Security) |
+| **erc20-token-openzeppelin** | `solidity-foundry-kit.surge.sh` | 86,185 | Erc20 Token Openzeppelin (Solidity, Foundry & Smart Contract Security) |
+| **erc1155-multi-token** | `solidity-foundry-kit.surge.sh` | 86,185 | Erc1155 Multi Token (Solidity, Foundry & Smart Contract Security) |
+| **erc4626-tokenized-vault** | `solidity-foundry-kit.surge.sh` | 86,185 | Erc4626 Tokenized Vault (Solidity, Foundry & Smart Contract Security) |
+| **erc4337-account-abstraction** | `solidity-foundry-kit.surge.sh` | 86,185 | Erc4337 Account Abstraction (Solidity, Foundry & Smart Contract Security) |
+| **solidity-best-practices** | `solidity-foundry-kit.surge.sh` | 86,185 | Solidity Best Practices (Solidity, Foundry & Smart Contract Security) |
+| **erc721-nft-contract** | `solidity-foundry-kit.surge.sh` | 86,185 | Erc721 Nft Contract (Solidity, Foundry & Smart Contract Security) |
+| **slack** | `telegram-bot-pro.surge.sh` | 86,148 | Slack Production Architecture & Verification Guide |
+| **discord** | `telegram-bot-pro.surge.sh` | 86,148 | Discord Production Architecture & Verification Guide |
+| **whatsapp** | `telegram-bot-pro.surge.sh` | 86,148 | Whatsapp Production Architecture & Verification Guide |
+| **langgraph-multi-agent** | `langchain-rag-kit.surge.sh` | 86,104 | Langgraph Multi Agent (LangChain, LangGraph & RAG Systems) |
+| **langgraph-checkpointer-postgres** | `langchain-rag-kit.surge.sh` | 86,080 | Langgraph Checkpointer Postgres (LangChain, LangGraph & RAG Systems) |
+| **fastapi-arq-async-tasks** | `fastapi-pydantic-kit.surge.sh` | 86,061 | Fastapi Arq Async Tasks (FastAPI, Pydantic v2 & Python Backends) |
+| **fastapi-structured-logging** | `fastapi-pydantic-kit.surge.sh` | 86,058 | Fastapi Structured Logging (FastAPI, Pydantic v2 & Python Backends) |
+| **fastapi-cors-middleware** | `fastapi-pydantic-kit.surge.sh` | 86,058 | Fastapi Cors Middleware (FastAPI, Pydantic v2 & Python Backends) |
+| **fastapi-opentelemetry-tracing** | `fastapi-pydantic-kit.surge.sh` | 86,058 | Fastapi Opentelemetry Tracing (FastAPI, Pydantic v2 & Python Backends) |
+| **fastapi-rate-limiting-slowapi** | `fastapi-pydantic-kit.surge.sh` | 86,058 | Fastapi Rate Limiting Slowapi (FastAPI, Pydantic v2 & Python Backends) |
+| **fastapi-pytest-async-client** | `fastapi-pydantic-kit.surge.sh` | 86,058 | Fastapi Pytest Async Client (FastAPI, Pydantic v2 & Python Backends) |
+| **fastapi-sse-streaming** | `fastapi-pydantic-kit.surge.sh` | 86,058 | Fastapi Sse Streaming (FastAPI, Pydantic v2 & Python Backends) |
+| **fastapi-prometheus-metrics** | `fastapi-pydantic-kit.surge.sh` | 86,057 | Fastapi Prometheus Metrics (FastAPI, Pydantic v2 & Python Backends) |
+| **fastapi-websockets-chat** | `fastapi-pydantic-kit.surge.sh` | 86,057 | Fastapi Websockets Chat (FastAPI, Pydantic v2 & Python Backends) |
+| **webgl-shaders-glsl** | `threejs-webgl-pro.surge.sh` | 86,025 | Webgl Shaders Glsl (Three.js, WebGL, GLSL Shaders & R3F) |
+| **threejs-instanced-mesh** | `threejs-webgl-pro.surge.sh` | 86,025 | Threejs Instanced Mesh (Three.js, WebGL, GLSL Shaders & R3F) |
+| **react-three-fiber** | `threejs-webgl-pro.surge.sh` | 86,025 | React Three Fiber (Three.js, WebGL, GLSL Shaders & R3F) |
+| **threejs-best-practices** | `threejs-webgl-pro.surge.sh` | 86,025 | Threejs Best Practices (Three.js, WebGL, GLSL Shaders & R3F) |
+| **r3f-drei-helpers** | `threejs-webgl-pro.surge.sh` | 86,024 | R3F Drei Helpers (Three.js, WebGL, GLSL Shaders & R3F) |
+| **threejs-gltf-loader-draco** | `threejs-webgl-pro.surge.sh` | 86,024 | Threejs Gltf Loader Draco (Three.js, WebGL, GLSL Shaders & R3F) |
+| **r3f-postprocessing-bloom** | `threejs-webgl-pro.surge.sh` | 86,024 | R3F Postprocessing Bloom (Three.js, WebGL, GLSL Shaders & R3F) |
+| **r3f-physics-rapier** | `threejs-webgl-pro.surge.sh` | 86,024 | R3F Physics Rapier (Three.js, WebGL, GLSL Shaders & R3F) |
+| **langgraph-streaming-tokens** | `langchain-rag-kit.surge.sh` | 85,989 | Langgraph Streaming Tokens (LangChain, LangGraph & RAG Systems) |
+| **langgraph-subgraph-patterns** | `langchain-rag-kit.surge.sh` | 85,989 | Langgraph Subgraph Patterns (LangChain, LangGraph & RAG Systems) |
+| **rag-chunking-strategies** | `langchain-rag-kit.surge.sh` | 85,987 | Rag Chunking Strategies (LangChain, LangGraph & RAG Systems) |
+| **rag-semantic-chunking** | `langchain-rag-kit.surge.sh` | 85,987 | Rag Semantic Chunking (LangChain, LangGraph & RAG Systems) |
+| **terraform** | `cloudflare-edge-kit.surge.sh` | 85,966 | Terraform Production Architecture & Verification Guide |
+| **kubernetes** | `cloudflare-edge-kit.surge.sh` | 85,966 | Kubernetes Production Architecture & Verification Guide |
+| **aws** | `cloudflare-edge-kit.surge.sh` | 85,966 | Aws Production Architecture & Verification Guide |
+| **drizzle-zod-validation** | `drizzle-sql-pro.surge.sh` | 85,888 | Drizzle Zod Validation (Drizzle ORM, Prisma & PostgreSQL) |
+| **stripe-connect-express-payouts** | `stripe-webhook-pro.surge.sh` | 85,883 | Stripe Connect Express Payouts (Stripe Billing, Webhooks & SaaS Payments) |
+| **stripe-dunning-failed-payments** | `stripe-webhook-pro.surge.sh` | 85,883 | Stripe Dunning Failed Payments (Stripe Billing, Webhooks & SaaS Payments) |
+| **stripe-elements-react** | `stripe-webhook-pro.surge.sh` | 85,883 | Stripe Elements React (Stripe Billing, Webhooks & SaaS Payments) |
+| **stripe-connect-marketplace** | `stripe-webhook-pro.surge.sh` | 85,883 | Stripe Connect Marketplace (Stripe Billing, Webhooks & SaaS Payments) |
+| **stripe-invoice-generation** | `stripe-webhook-pro.surge.sh` | 85,883 | Stripe Invoice Generation (Stripe Billing, Webhooks & SaaS Payments) |
+| **stripe-setup-intents** | `stripe-webhook-pro.surge.sh` | 85,883 | Stripe Setup Intents (Stripe Billing, Webhooks & SaaS Payments) |
+| **stripe-payment-intents** | `stripe-webhook-pro.surge.sh` | 85,883 | Stripe Payment Intents (Stripe Billing, Webhooks & SaaS Payments) |
+| **stripe-proration-upgrades** | `stripe-webhook-pro.surge.sh` | 85,875 | Stripe Proration Upgrades (Stripe Billing, Webhooks & SaaS Payments) |
+| **web-app-pentesting** | `security-owasp-kit.surge.sh` | 85,862 | Web App Pentesting (AppSec, OWASP, Auth & Penetration Testing) |
+| **jwt-security-vulnerabilities** | `security-owasp-kit.surge.sh` | 85,862 | Jwt Security Vulnerabilities (AppSec, OWASP, Auth & Penetration Testing) |
+| **csrf-protection-patterns** | `security-owasp-kit.surge.sh` | 85,861 | Csrf Protection Patterns (AppSec, OWASP, Auth & Penetration Testing) |
+| **security-audit-checklist** | `security-owasp-kit.surge.sh` | 85,861 | Security Audit Checklist (AppSec, OWASP, Auth & Penetration Testing) |
+| **owasp-top-10** | `security-owasp-kit.surge.sh` | 85,861 | Owasp Top 10 (AppSec, OWASP, Auth & Penetration Testing) |
+| **sql-injection-testing** | `security-owasp-kit.surge.sh` | 85,861 | Sql Injection Testing (AppSec, OWASP, Auth & Penetration Testing) |
+| **oauth2-pkce-security** | `security-owasp-kit.surge.sh` | 85,861 | Oauth2 Pkce Security (AppSec, OWASP, Auth & Penetration Testing) |
+| **ssrf-mitigation-guide** | `security-owasp-kit.surge.sh` | 85,861 | Ssrf Mitigation Guide (AppSec, OWASP, Auth & Penetration Testing) |
+| **xss-prevention-csp** | `security-owasp-kit.surge.sh` | 85,861 | Xss Prevention Csp (AppSec, OWASP, Auth & Penetration Testing) |
+| **crypto** | `solidity-foundry-kit.surge.sh` | 85,852 | Crypto Production Architecture & Verification Guide |
+| **lcp-largest-contentful-paint** | `seo-audit-pro.surge.sh` | 85,737 | Lcp Largest Contentful Paint (Technical SEO, Core Web Vitals & Schema) |
+| **open-graph-twitter-cards** | `seo-audit-pro.surge.sh` | 85,721 | Open Graph Twitter Cards (Technical SEO, Core Web Vitals & Schema) |
+| **rag-hybrid-search-bm25** | `langchain-rag-kit.surge.sh` | 85,677 | Rag Hybrid Search Bm25 (LangChain, LangGraph & RAG Systems) |
+| **rag-self-query-metadata** | `langchain-rag-kit.surge.sh` | 85,664 | Rag Self Query Metadata (LangChain, LangGraph & RAG Systems) |
+| **rag-hyde-hypothetical-docs** | `langchain-rag-kit.surge.sh` | 85,664 | Rag Hyde Hypothetical Docs (LangChain, LangGraph & RAG Systems) |
+| **rag-cross-encoder-rerank** | `langchain-rag-kit.surge.sh` | 85,664 | Rag Cross Encoder Rerank (LangChain, LangGraph & RAG Systems) |
+| **rag-query-expansion** | `langchain-rag-kit.surge.sh` | 85,664 | Rag Query Expansion (LangChain, LangGraph & RAG Systems) |
+| **rag-reranking-cohere** | `langchain-rag-kit.surge.sh` | 85,664 | Rag Reranking Cohere (LangChain, LangGraph & RAG Systems) |
+| **rag-parent-document-retriever** | `langchain-rag-kit.surge.sh` | 85,664 | Rag Parent Document Retriever (LangChain, LangGraph & RAG Systems) |
+| **cls-cumulative-layout-shift** | `seo-audit-pro.surge.sh` | 85,639 | Cls Cumulative Layout Shift (Technical SEO, Core Web Vitals & Schema) |
+| **axum-jwt-authentication** | `rust-axum-kit.surge.sh` | 85,625 | Axum Jwt Authentication (Rust, Axum, Tokio & Systems Backends) |
+| **drizzle-nextjs-server** | `drizzle-sql-pro.surge.sh` | 85,599 | Drizzle Nextjs Server (Drizzle ORM, Prisma & PostgreSQL) |
+| **axum-middleware-tower** | `rust-axum-kit.surge.sh` | 85,563 | Axum Middleware Tower (Rust, Axum, Tokio & Systems Backends) |
+| **axum-websockets-chat** | `rust-axum-kit.surge.sh` | 85,540 | Axum Websockets Chat (Rust, Axum, Tokio & Systems Backends) |
+| **axum-error-handling** | `rust-axum-kit.surge.sh` | 85,540 | Axum Error Handling (Rust, Axum, Tokio & Systems Backends) |
+| **axum-multipart-upload** | `rust-axum-kit.surge.sh` | 85,539 | Axum Multipart Upload (Rust, Axum, Tokio & Systems Backends) |
+| **axum-sse-streaming** | `rust-axum-kit.surge.sh` | 85,539 | Axum Sse Streaming (Rust, Axum, Tokio & Systems Backends) |
+| **sqlx-postgres-rust** | `rust-axum-kit.surge.sh` | 85,539 | Sqlx Postgres Rust (Rust, Axum, Tokio & Systems Backends) |
+
+### 🧹 مكرّرات حُذفت (54)
+
+- `vercel-react-kit.surge.sh/find-skills` ← أُبقيت `vercel-labs/skills/find-skills` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `mcp-server-pro.surge.sh/agent-browser` ← أُبقيت `vercel-labs/agent-browser/agent-browser` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `shadcn-tokens-ui.surge.sh/design-mobile-apps` ← أُبقيت `designed-by-ai/skills/design-mobile-apps` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `cursor-rules-hub.surge.sh/grill-me` ← أُبقيت `mattpocock/skills/grill-me` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `cursor-rules-hub.surge.sh/grill-with-docs` ← أُبقيت `mattpocock/skills/grill-with-docs` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `vercel-react-kit.surge.sh/frontend-design` ← أُبقيت `anthropics/skills/frontend-design` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `shadcn-tokens-ui.surge.sh/ui-taste` ← أُبقيت `uizze.sh/ui-taste` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `ai-video-gen-kit.surge.sh/ai-video-generation` ← أُبقيت `101-skills/superpowers/ai-video-generation` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `ai-video-gen-kit.surge.sh/ai-image-generation` ← أُبقيت `101-skills/superpowers/ai-image-generation` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `telegram-bot-pro.surge.sh/twitter-automation` ← أُبقيت `101-skills/superpowers/twitter-automation` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `ai-video-gen-kit.surge.sh/ai-avatar-video` ← أُبقيت `101-skills/superpowers/ai-avatar-video` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `remotion-motion-pro.surge.sh/remotion-best-practices` ← أُبقيت `remotion-dev/skills/remotion-best-practices` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `telegram-bot-pro.surge.sh/lark-doc` ← أُبقيت `open.feishu.cn/lark-doc` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `vercel-react-kit.surge.sh/vercel-react-best-practices` ← أُبقيت `vercel-labs/agent-skills/vercel-react-best-practices` (اسم مركّب متطابق (4 كلمات) عبر مصادر مختلفة)
+- `vercel-react-kit.surge.sh/web-design-guidelines` ← أُبقيت `vercel-labs/agent-skills/web-design-guidelines` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `ai-video-gen-kit.surge.sh/video-edit` ← أُبقيت `gencraft-labs/skills/video-edit` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `ai-video-gen-kit.surge.sh/image-to-video` ← أُبقيت `gencraft-labs/skills/image-to-video` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `shadcn-tokens-ui.surge.sh/anti-ui-slop` ← أُبقيت `uizze.com/anti-ui-slop` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `claude-agent-kit.surge.sh/writing-for-agents` ← أُبقيت `mattpocock/skills/writing-for-agents` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `remotion-motion-pro.surge.sh/remotion-render` ← أُبقيت `remotion-dev/skills/remotion-render` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `remotion-motion-pro.surge.sh/remotion-create` ← أُبقيت `remotion-dev/skills/remotion-create` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `remotion-motion-pro.surge.sh/remotion-captions` ← أُبقيت `remotion-dev/skills/remotion-captions` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `remotion-motion-pro.surge.sh/remotion-studio` ← أُبقيت `remotion-dev/skills/remotion-studio` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `claude-agent-kit.surge.sh/claude-handoff` ← أُبقيت `mattpocock/skills/claude-handoff` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `supabase-rls-kit.surge.sh/supabase-postgres-best-practices` ← أُبقيت `supabase/agent-skills/supabase-postgres-best-practices` (اسم مركّب متطابق (4 كلمات) عبر مصادر مختلفة)
+- `vercel-react-kit.surge.sh/ui-ux-pro-max` ← أُبقيت `nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max` (اسم مركّب متطابق (4 كلمات) عبر مصادر مختلفة)
+- `vercel-react-kit.surge.sh/vercel-composition-patterns` ← أُبقيت `vercel-labs/agent-skills/vercel-composition-patterns` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `drizzle-sql-pro.surge.sh/prisma-client-api` ← أُبقيت `prisma/skills/prisma-client-api` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `security-owasp-kit.surge.sh/systematic-debugging` ← أُبقيت `obra/superpowers/systematic-debugging` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `playwright-e2e-pro.surge.sh/test-driven-development` ← أُبقيت `obra/superpowers/test-driven-development` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `seo-audit-pro.surge.sh/seo-audit` ← أُبقيت `coreyhaines31/marketingskills/seo-audit` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `playwright-e2e-pro.surge.sh/playwright-cli` ← أُبقيت `microsoft/playwright-cli/playwright-cli` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `seo-audit-pro.surge.sh/ai-seo` ← أُبقيت `coreyhaines31/marketingskills/ai-seo` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `mcp-server-pro.surge.sh/mcp-builder` ← أُبقيت `anthropics/skills/mcp-builder` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `security-owasp-kit.surge.sh/security-audit` ← أُبقيت `cloudflare/security-audit-skill/security-audit` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `claude-agent-kit.surge.sh/agent-tools` ← أُبقيت `101-skills/superpowers/agent-tools` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `fastapi-pydantic-kit.surge.sh/python-executor` ← أُبقيت `101-skills/superpowers/python-executor` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `wshobson/agents/nextjs-app-router-patterns` ← أُبقيت `vercel-react-kit.surge.sh/nextjs-app-router-patterns` (اسم مركّب متطابق (4 كلمات) عبر مصادر مختلفة)
+- `playwright-e2e-pro.surge.sh/playwright-best-practices` ← أُبقيت `currents-dev/playwright-best-practices-skill/playwright-best-practices` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `google-labs-code/stitch-skills/shadcn-ui` ← أُبقيت `shadcn-tokens-ui.surge.sh/shadcn-ui` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `wshobson/agents/tailwind-design-system` ← أُبقيت `shadcn-tokens-ui.surge.sh/tailwind-design-system` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `threejs-webgl-pro.surge.sh/gsap-performance` ← أُبقيت `greensock/gsap-skills/gsap-performance` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `stripe-webhook-pro.surge.sh/stripe-best-practices` ← أُبقيت `stripe/ai/stripe-best-practices` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `anthropics/skills/claude-api` ← أُبقيت `claude-agent-kit.surge.sh/claude-api` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `cloudai-x/threejs-skills/threejs-animation` ← أُبقيت `threejs-webgl-pro.surge.sh/threejs-animation` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `mcp-use/mcp-use/mcp-apps-builder` ← أُبقيت `mcp-server-pro.surge.sh/mcp-apps-builder` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `clerk/skills/clerk-nextjs-patterns` ← أُبقيت `stripe-webhook-pro.surge.sh/clerk-nextjs-patterns` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `wshobson/agents/prompt-engineering-patterns` ← أُبقيت `claude-agent-kit.surge.sh/prompt-engineering-patterns` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `samber/cc-skills-golang/golang-code-style` ← أُبقيت `rust-axum-kit.surge.sh/golang-code-style` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `cloudflare/skills/nextjs-on-cloudflare` ← أُبقيت `cloudflare-edge-kit.surge.sh/nextjs-on-cloudflare` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `101-skills/superpowers/landing-page-design` ← أُبقيت `seo-audit-pro.surge.sh/landing-page-design` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `101-skills/superpowers/youtube-thumbnail-design` ← أُبقيت `seo-audit-pro.surge.sh/youtube-thumbnail-design` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `wshobson/agents/nodejs-backend-patterns` ← أُبقيت `rust-axum-kit.surge.sh/nodejs-backend-patterns` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `addyosmani/web-quality-skills/core-web-vitals` ← أُبقيت `seo-audit-pro.surge.sh/core-web-vitals` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+
 ## 2026-12-19
 ### 🆕 مهارات جديدة في الأرشيف (2)
 
