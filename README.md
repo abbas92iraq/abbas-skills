@@ -18,26 +18,26 @@
 
 | | |
 |---|---:|
-| المهارات في الأرشيف | **1,499** |
+| المهارات في الأرشيف | **1,587** |
 | نطاق المتابعة اليومية | **أعلى 1,000** |
-| مهارات محفوظة خارج النطاق 📌 | **641** |
-| مهارات رسمية ⭐ | **339** |
-| مكرّرات محذوفة 🧹 | **154** |
-| إجمالي المهارات على skills.sh | **9,910** |
-| آخر تحديث | **2026-12-20** |
+| مهارات محفوظة خارج النطاق 📌 | **723** |
+| مهارات رسمية ⭐ | **336** |
+| مكرّرات محذوفة 🧹 | **138** |
+| إجمالي المهارات على skills.sh | **9,913** |
+| آخر تحديث | **2026-12-21** |
 
 ## 🆕 أحدث الإضافات
 
-- **react-best-practices** — `vercel-react-kit.surge.sh` (142,520 تثبيت)
-- **nextjs-app-router-patterns** — `vercel-react-kit.surge.sh` (137,978 تثبيت)
-- **react** — `vercel-react-kit.surge.sh` (122,225 تثبيت)
-- **nextjs** — `vercel-react-kit.surge.sh` (122,225 تثبيت)
-- **shadcn-ui** — `shadcn-tokens-ui.surge.sh` (121,213 تثبيت)
-- **angular** — `vercel-react-kit.surge.sh` (121,143 تثبيت)
-- **vue** — `vercel-react-kit.surge.sh` (121,142 تثبيت)
-- **svelte** — `vercel-react-kit.surge.sh` (121,142 تثبيت)
-- **nextjs-server-components** — `vercel-react-kit.surge.sh` (121,060 تثبيت)
-- **nextjs-server-actions** — `vercel-react-kit.surge.sh` (120,966 تثبيت)
+- **mcp-builder** — `mcp-server-pro.surge.sh` (179,386 تثبيت)
+- **stripe-best-practices** — `stripe-webhook-pro.surge.sh` (162,613 تثبيت)
+- **security-audit** — `security-owasp-kit.surge.sh` (160,378 تثبيت)
+- **python-executor** — `fastapi-pydantic-kit.surge.sh` (157,849 تثبيت)
+- **gsap-performance** — `threejs-webgl-pro.surge.sh` (144,182 تثبيت)
+- **playwright-best-practices** — `playwright-e2e-pro.surge.sh` (143,349 تثبيت)
+- **drizzle-neon-serverless** — `drizzle-sql-pro.surge.sh` (137,616 تثبيت)
+- **drizzle-supabase-postgres** — `drizzle-sql-pro.surge.sh` (137,616 تثبيت)
+- **drizzle-seeding-scripts** — `drizzle-sql-pro.surge.sh` (137,562 تثبيت)
+- **drizzle-planetscale** — `drizzle-sql-pro.surge.sh` (137,561 تثبيت)
 
 السجل الكامل في [`CHANGELOG.md`](./CHANGELOG.md).
 

@@ -3,6 +3,132 @@
 سجل يومي بالمهارات الجديدة الداخلة إلى الأرشيف وبالمكرّرات المحذوفة.
 الأرشيف تراكمي: لا تخرج مهارة بسبب تراجع ترتيبها.
 
+## 2026-12-21
+### 🆕 مهارات جديدة في الأرشيف (102)
+
+| المهارة | المصدر | التثبيتات | الوصف |
+|---|---|---:|---|
+| **mcp-builder** | `mcp-server-pro.surge.sh` | 179,386 | Mcp Builder (Model Context Protocol (MCP) Servers) (mcp-server-pro) |
+| **stripe-best-practices** | `stripe-webhook-pro.surge.sh` | 162,613 | Stripe Billing, Checkout Sessions & Idempotent Webhooks (stripe-webhook-pro) |
+| **security-audit** | `security-owasp-kit.surge.sh` | 160,378 | OWASP Top 10, SSRF/IDOR & Dependency Security Auditor |
+| **python-executor** | `fastapi-pydantic-kit.surge.sh` | 157,849 | High-Throughput Python 3.12+ Asyncio, UV & Type-Safe Tooling |
+| **gsap-performance** | `threejs-webgl-pro.surge.sh` | 144,182 | GSAP ScrollTrigger & Timeline Hardware Acceleration (threejs-webgl-pro) |
+| **playwright-best-practices** | `playwright-e2e-pro.surge.sh` | 143,349 | Playwright Best Practices (Playwright, E2E Testing & Browser Automation) |
+| **drizzle-neon-serverless** | `drizzle-sql-pro.surge.sh` | 137,616 | Drizzle Neon Serverless (Drizzle ORM, Prisma & PostgreSQL) |
+| **drizzle-supabase-postgres** | `drizzle-sql-pro.surge.sh` | 137,616 | Drizzle Supabase Postgres (Drizzle ORM, Prisma & PostgreSQL) |
+| **drizzle-seeding-scripts** | `drizzle-sql-pro.surge.sh` | 137,562 | Drizzle Seeding Scripts (Drizzle ORM, Prisma & PostgreSQL) |
+| **drizzle-planetscale** | `drizzle-sql-pro.surge.sh` | 137,561 | Drizzle Planetscale (Drizzle ORM, Prisma & PostgreSQL) |
+| **drizzle-indexes-constraints** | `drizzle-sql-pro.surge.sh` | 137,491 | Drizzle Indexes Constraints (Drizzle ORM, Prisma & PostgreSQL) |
+| **drizzle-enums-pg** | `drizzle-sql-pro.surge.sh` | 137,466 | Drizzle Enums Pg (Drizzle ORM, Prisma & PostgreSQL) |
+| **drizzle-jsonb-typed** | `drizzle-sql-pro.surge.sh` | 137,458 | Drizzle Jsonb Typed (Drizzle ORM, Prisma & PostgreSQL) |
+| **ttfb-server-response** | `seo-audit-pro.surge.sh` | 137,377 | Ttfb Server Response (Technical SEO, Core Web Vitals & Schema) |
+| **inp-interaction-next-paint** | `seo-audit-pro.surge.sh` | 137,370 | Inp Interaction Next Paint (Technical SEO, Core Web Vitals & Schema) |
+| **image-webp-avif-seo** | `seo-audit-pro.surge.sh` | 137,296 | Image Webp Avif Seo (Technical SEO, Core Web Vitals & Schema) |
+| **orphan-page-detection** | `seo-audit-pro.surge.sh` | 137,284 | Orphan Page Detection (Technical SEO, Core Web Vitals & Schema) |
+| **font-loading-swap-seo** | `seo-audit-pro.surge.sh` | 137,276 | Font Loading Swap Seo (Technical SEO, Core Web Vitals & Schema) |
+| **internal-linking-graph** | `seo-audit-pro.surge.sh` | 137,276 | Internal Linking Graph (Technical SEO, Core Web Vitals & Schema) |
+| **sea-orm-rust-entities** | `rust-axum-kit.surge.sh` | 137,105 | Sea Orm Rust Entities (Rust, Axum, Tokio & Systems Backends) |
+| **solidity-uups-proxy** | `solidity-foundry-kit.surge.sh` | 137,075 | Solidity Uups Proxy (Solidity, Foundry & Smart Contract Security) |
+| **sqlx-compile-time-macros** | `rust-axum-kit.surge.sh` | 137,061 | Sqlx Compile Time Macros (Rust, Axum, Tokio & Systems Backends) |
+| **solidity-transparent-proxy** | `solidity-foundry-kit.surge.sh` | 137,047 | Solidity Transparent Proxy (Solidity, Foundry & Smart Contract Security) |
+| **cloudflare-ai-workers** | `cloudflare-edge-kit.surge.sh` | 137,021 | Cloudflare Ai Workers (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **cloudflare-vectorize-rag** | `cloudflare-edge-kit.surge.sh` | 136,920 | Cloudflare Vectorize Rag (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **telegram-mini-apps-twa** | `telegram-bot-pro.surge.sh` | 136,852 | Telegram Mini Apps Twa (Telegram, Discord & Chat Bot Automation) |
+| **cloudflare-hyperdrive-pg** | `cloudflare-edge-kit.surge.sh` | 136,836 | Cloudflare Hyperdrive Pg (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **cloudflare-wrangler-cli** | `cloudflare-edge-kit.surge.sh` | 136,836 | Cloudflare Wrangler Cli (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **cloudflare-pages-nextjs** | `cloudflare-edge-kit.surge.sh` | 136,835 | Cloudflare Pages Nextjs (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **python-telegram-bot-v21** | `telegram-bot-pro.surge.sh` | 136,780 | Python Telegram Bot V21 (Telegram, Discord & Chat Bot Automation) |
+| **xxe-xml-security** | `security-owasp-kit.surge.sh` | 136,765 | Xxe Xml Security (AppSec, OWASP, Auth & Penetration Testing) |
+| **telegram-webapp-initdata** | `telegram-bot-pro.surge.sh` | 136,755 | Telegram Webapp Initdata (Telegram, Discord & Chat Bot Automation) |
+| **telegram-inline-keyboards** | `telegram-bot-pro.surge.sh` | 136,753 | Telegram Inline Keyboards (Telegram, Discord & Chat Bot Automation) |
+| **telegram-payments-stars** | `telegram-bot-pro.surge.sh` | 136,753 | Telegram Payments Stars (Telegram, Discord & Chat Bot Automation) |
+| **solidity-diamond-eip2535** | `solidity-foundry-kit.surge.sh` | 136,735 | Solidity Diamond Eip2535 (Solidity, Foundry & Smart Contract Security) |
+| **solidity-gas-optimization** | `solidity-foundry-kit.surge.sh` | 136,735 | Solidity Gas Optimization (Solidity, Foundry & Smart Contract Security) |
+| **idor-access-control-audit** | `security-owasp-kit.surge.sh` | 136,721 | Idor Access Control Audit (AppSec, OWASP, Auth & Penetration Testing) |
+| **telegram-callback-queries** | `telegram-bot-pro.surge.sh` | 136,702 | Telegram Callback Queries (Telegram, Discord & Chat Bot Automation) |
+| **ssti-template-injection** | `security-owasp-kit.surge.sh` | 136,661 | Ssti Template Injection (AppSec, OWASP, Auth & Penetration Testing) |
+| **cloudflare-turnstile-captcha** | `cloudflare-edge-kit.surge.sh` | 136,508 | Cloudflare Turnstile Captcha (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **cloudflare-zero-trust** | `cloudflare-edge-kit.surge.sh` | 136,467 | Cloudflare Zero Trust (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **cloudflare-waf-rate-limit** | `cloudflare-edge-kit.surge.sh` | 136,466 | Cloudflare Waf Rate Limit (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **cloudflare-tunnel-cloudflared** | `cloudflare-edge-kit.surge.sh` | 136,455 | Cloudflare Tunnel Cloudflared (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **telegram-long-polling** | `telegram-bot-pro.surge.sh` | 136,400 | Telegram Long Polling (Telegram, Discord & Chat Bot Automation) |
+| **solidity-assembly-yul** | `solidity-foundry-kit.surge.sh` | 136,393 | Solidity Assembly Yul (Solidity, Foundry & Smart Contract Security) |
+| **threejs-custom-shaders** | `threejs-webgl-pro.surge.sh` | 136,392 | Threejs Custom Shaders (Three.js, WebGL, GLSL Shaders & R3F) |
+| **glsl-fragment-shaders** | `threejs-webgl-pro.surge.sh` | 136,390 | Glsl Fragment Shaders (Three.js, WebGL, GLSL Shaders & R3F) |
+| **telegram-webhook-vercel** | `telegram-bot-pro.surge.sh` | 136,386 | Telegram Webhook Vercel (Telegram, Discord & Chat Bot Automation) |
+| **solidity-eip712-signatures** | `solidity-foundry-kit.surge.sh` | 136,385 | Solidity Eip712 Signatures (Solidity, Foundry & Smart Contract Security) |
+| **solidity-access-control** | `solidity-foundry-kit.surge.sh` | 136,377 | Solidity Access Control (Solidity, Foundry & Smart Contract Security) |
+| **solidity-merkle-airdrop** | `solidity-foundry-kit.surge.sh` | 136,367 | Solidity Merkle Airdrop (Solidity, Foundry & Smart Contract Security) |
+| **telegram-rate-limit-queue** | `telegram-bot-pro.surge.sh` | 136,362 | Telegram Rate Limit Queue (Telegram, Discord & Chat Bot Automation) |
+| **solidity-reentrancy-guard** | `solidity-foundry-kit.surge.sh` | 136,362 | Solidity Reentrancy Guard (Solidity, Foundry & Smart Contract Security) |
+| **glsl-vertex-displacement** | `threejs-webgl-pro.surge.sh` | 136,300 | Glsl Vertex Displacement (Three.js, WebGL, GLSL Shaders & R3F) |
+| **cors-misconfiguration-fix** | `security-owasp-kit.surge.sh` | 136,143 | Cors Misconfiguration Fix (AppSec, OWASP, Auth & Penetration Testing) |
+| **http-security-headers** | `security-owasp-kit.surge.sh` | 136,111 | Http Security Headers (AppSec, OWASP, Auth & Penetration Testing) |
+| **mfa-totp-implementation** | `security-owasp-kit.surge.sh` | 136,062 | Mfa Totp Implementation (AppSec, OWASP, Auth & Penetration Testing) |
+| **rate-limiting-ddos-app** | `security-owasp-kit.surge.sh` | 136,061 | Rate Limiting Ddos App (AppSec, OWASP, Auth & Penetration Testing) |
+| **password-hashing-argon2** | `security-owasp-kit.surge.sh` | 136,057 | Password Hashing Argon2 (AppSec, OWASP, Auth & Penetration Testing) |
+| **passkeys-webauthn-fido2** | `security-owasp-kit.surge.sh` | 136,056 | Passkeys Webauthn Fido2 (AppSec, OWASP, Auth & Penetration Testing) |
+| **glsl-noise-simplex-perlin** | `threejs-webgl-pro.surge.sh` | 135,960 | Glsl Noise Simplex Perlin (Three.js, WebGL, GLSL Shaders & R3F) |
+| **glsl-raymarching-sdf** | `threejs-webgl-pro.surge.sh` | 135,953 | Glsl Raymarching Sdf (Three.js, WebGL, GLSL Shaders & R3F) |
+| **threejs-pbr-materials** | `threejs-webgl-pro.surge.sh` | 135,953 | Threejs Pbr Materials (Three.js, WebGL, GLSL Shaders & R3F) |
+| **threejs-hdri-environment** | `threejs-webgl-pro.surge.sh` | 135,930 | Threejs Hdri Environment (Three.js, WebGL, GLSL Shaders & R3F) |
+| **threejs-orbit-controls** | `threejs-webgl-pro.surge.sh` | 135,929 | Threejs Orbit Controls (Three.js, WebGL, GLSL Shaders & R3F) |
+| **threejs-camera-animations** | `threejs-webgl-pro.surge.sh` | 135,922 | Threejs Camera Animations (Three.js, WebGL, GLSL Shaders & R3F) |
+| **vercel-edge-functions** | `vercel-react-kit.surge.sh` | 127,182 | Vercel Edge Functions (React, Next.js & Vercel) |
+| **vercel-kv-redis** | `vercel-react-kit.surge.sh` | 127,090 | Vercel Kv Redis (React, Next.js & Vercel) |
+| **vercel-blob-storage** | `vercel-react-kit.surge.sh` | 127,088 | Vercel Blob Storage (React, Next.js & Vercel) |
+| **react-hook-form-zod** | `vercel-react-kit.surge.sh` | 127,082 | React Hook Form Zod (React, Next.js & Vercel) |
+| **vercel-ai-sdk-streaming** | `vercel-react-kit.surge.sh` | 127,079 | Vercel Ai Sdk Streaming (React, Next.js & Vercel) |
+| **drizzle-full-text-search** | `drizzle-sql-pro.surge.sh` | 127,003 | Drizzle Full Text Search (Drizzle ORM, Prisma & PostgreSQL) |
+| **drizzle-pagination-cursor** | `drizzle-sql-pro.surge.sh` | 127,003 | Drizzle Pagination Cursor (Drizzle ORM, Prisma & PostgreSQL) |
+| **redirect-chains-301** | `seo-audit-pro.surge.sh` | 126,898 | Redirect Chains 301 (Technical SEO, Core Web Vitals & Schema) |
+| **broken-links-404-audit** | `seo-audit-pro.surge.sh` | 126,898 | Broken Links 404 Audit (Technical SEO, Core Web Vitals & Schema) |
+| **diesel-rust-migrations** | `rust-axum-kit.surge.sh` | 126,670 | Diesel Rust Migrations (Rust, Axum, Tokio & Systems Backends) |
+| **serde-json-zero-copy** | `rust-axum-kit.surge.sh` | 126,666 | Serde Json Zero Copy (Rust, Axum, Tokio & Systems Backends) |
+| **solidity-flash-loans** | `solidity-foundry-kit.surge.sh` | 125,976 | Solidity Flash Loans (Solidity, Foundry & Smart Contract Security) |
+| **solidity-permit2-approvals** | `solidity-foundry-kit.surge.sh` | 125,975 | Solidity Permit2 Approvals (Solidity, Foundry & Smart Contract Security) |
+| **cloudflare-cron-triggers** | `cloudflare-edge-kit.surge.sh` | 125,922 | Cloudflare Cron Triggers (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **cloudflare-email-routing** | `cloudflare-edge-kit.surge.sh` | 125,922 | Cloudflare Email Routing (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **telegram-channel-autopost** | `telegram-bot-pro.surge.sh` | 125,918 | Telegram Channel Autopost (Telegram, Discord & Chat Bot Automation) |
+| **telegram-group-moderation** | `telegram-bot-pro.surge.sh` | 125,914 | Telegram Group Moderation (Telegram, Discord & Chat Bot Automation) |
+| **session-management-cookies** | `security-owasp-kit.surge.sh` | 125,579 | Session Management Cookies (AppSec, OWASP, Auth & Penetration Testing) |
+| **api-key-rotation-vault** | `security-owasp-kit.surge.sh` | 125,577 | Api Key Rotation Vault (AppSec, OWASP, Auth & Penetration Testing) |
+| **threejs-scroll-controls-gsap** | `threejs-webgl-pro.surge.sh` | 125,441 | Threejs Scroll Controls Gsap (Three.js, WebGL, GLSL Shaders & R3F) |
+| **threejs-particle-systems** | `threejs-webgl-pro.surge.sh` | 125,394 | Threejs Particle Systems (Three.js, WebGL, GLSL Shaders & R3F) |
+| **drizzle-soft-deletes** | `drizzle-sql-pro.surge.sh` | 125,243 | Drizzle Soft Deletes (Drizzle ORM, Prisma & PostgreSQL) |
+| **drizzle-multi-tenant-rls** | `drizzle-sql-pro.surge.sh` | 125,243 | Drizzle Multi Tenant Rls (Drizzle ORM, Prisma & PostgreSQL) |
+| **google-search-console-api** | `seo-audit-pro.surge.sh` | 125,213 | Google Search Console Api (Technical SEO, Core Web Vitals & Schema) |
+| **crawl-budget-optimization** | `seo-audit-pro.surge.sh` | 125,213 | Crawl Budget Optimization (Technical SEO, Core Web Vitals & Schema) |
+| **thiserror-anyhow-errors** | `rust-axum-kit.surge.sh` | 124,960 | Thiserror Anyhow Errors (Rust, Axum, Tokio & Systems Backends) |
+| **solidity-uniswap-v3-hooks** | `solidity-foundry-kit.surge.sh` | 124,298 | Solidity Uniswap V3 Hooks (Solidity, Foundry & Smart Contract Security) |
+| **solidity-uniswap-v4-pool** | `solidity-foundry-kit.surge.sh` | 124,298 | Solidity Uniswap V4 Pool (Solidity, Foundry & Smart Contract Security) |
+| **cloudflare-stream-video** | `cloudflare-edge-kit.surge.sh` | 124,195 | Cloudflare Stream Video (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **telegram-inline-mode-search** | `telegram-bot-pro.surge.sh` | 124,193 | Telegram Inline Mode Search (Telegram, Discord & Chat Bot Automation) |
+| **cloudflare-images-transform** | `cloudflare-edge-kit.surge.sh` | 124,190 | Cloudflare Images Transform (Cloudflare Workers, D1, R2 & Edge Compute) |
+| **telegram-file-upload-bot** | `telegram-bot-pro.surge.sh` | 124,176 | Telegram File Upload Bot (Telegram, Discord & Chat Bot Automation) |
+| **dependency-audit-sca** | `security-owasp-kit.surge.sh` | 123,888 | Dependency Audit Sca (AppSec, OWASP, Auth & Penetration Testing) |
+| **secrets-scanning-gitleaks** | `security-owasp-kit.surge.sh` | 123,888 | Secrets Scanning Gitleaks (AppSec, OWASP, Auth & Penetration Testing) |
+| **threejs-water-ocean-shader** | `threejs-webgl-pro.surge.sh` | 123,694 | Threejs Water Ocean Shader (Three.js, WebGL, GLSL Shaders & R3F) |
+| **threejs-gpu-particles-fbo** | `threejs-webgl-pro.surge.sh` | 123,683 | Threejs Gpu Particles Fbo (Three.js, WebGL, GLSL Shaders & R3F) |
+
+### 🧹 مكرّرات حُذفت (15)
+
+- `anthropics/skills/mcp-builder` ← أُبقيت `mcp-server-pro.surge.sh/mcp-builder` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `stripe/ai/stripe-best-practices` ← أُبقيت `stripe-webhook-pro.surge.sh/stripe-best-practices` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `cloudflare/security-audit-skill/security-audit` ← أُبقيت `security-owasp-kit.surge.sh/security-audit` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `101-skills/superpowers/python-executor` ← أُبقيت `fastapi-pydantic-kit.surge.sh/python-executor` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `greensock/gsap-skills/gsap-performance` ← أُبقيت `threejs-webgl-pro.surge.sh/gsap-performance` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+- `currents-dev/playwright-best-practices-skill/playwright-best-practices` ← أُبقيت `playwright-e2e-pro.surge.sh/playwright-best-practices` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `stripe-webhook-pro.surge.sh/clerk-nextjs-patterns` ← أُبقيت `vercel-react-kit.surge.sh/nextjs-app-router-patterns` (وصف شبه مطابق (76%) لمهارة أقوى)
+- `cursor-rules-hub.surge.sh/cursor-nextjs-rules` ← أُبقيت `vercel-react-kit.surge.sh/nextjs-route-handlers` (وصف شبه مطابق (78%) لمهارة أقوى)
+- `ai-video-gen-kit.surge.sh/image` ← أُبقيت `shadcn-tokens-ui.surge.sh/figma` (وصف شبه مطابق (87%) لمهارة أقوى)
+- `ai-video-gen-kit.surge.sh/audio` ← أُبقيت `shadcn-tokens-ui.surge.sh/ui` (وصف شبه مطابق (90%) لمهارة أقوى)
+- `claude-agent-kit.surge.sh/claude-code-subagents` ← أُبقيت `cursor-rules-hub.surge.sh/claude-code-workflow` (وصف شبه مطابق (76%) لمهارة أقوى)
+- `rust-axum-kit.surge.sh/node` ← أُبقيت `cursor-rules-hub.surge.sh/codex` (وصف شبه مطابق (87%) لمهارة أقوى)
+- `langchain-rag-kit.surge.sh/openai` ← أُبقيت `cursor-rules-hub.surge.sh/opencode` (وصف شبه مطابق (87%) لمهارة أقوى)
+- `telegram-bot-pro.surge.sh/slack` ← أُبقيت `fastapi-pydantic-kit.surge.sh/flask` (وصف شبه مطابق (87%) لمهارة أقوى)
+- `rust-axum-kit.surge.sh/tracing-opentelemetry-rust` ← أُبقيت `fastapi-pydantic-kit.surge.sh/fastapi-opentelemetry-tracing` (وصف شبه مطابق (79%) لمهارة أقوى)
+
 ## 2026-12-20
 ### 🆕 مهارات جديدة في الأرشيف (368)
 
