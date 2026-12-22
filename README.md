@@ -18,26 +18,21 @@
 
 | | |
 |---|---:|
-| المهارات في الأرشيف | **1,587** |
+| المهارات في الأرشيف | **1,592** |
 | نطاق المتابعة اليومية | **أعلى 1,000** |
-| مهارات محفوظة خارج النطاق 📌 | **723** |
-| مهارات رسمية ⭐ | **336** |
-| مكرّرات محذوفة 🧹 | **138** |
-| إجمالي المهارات على skills.sh | **9,913** |
-| آخر تحديث | **2026-12-21** |
+| مهارات محفوظة خارج النطاق 📌 | **777** |
+| مهارات رسمية ⭐ | **337** |
+| مكرّرات محذوفة 🧹 | **185** |
+| إجمالي المهارات على skills.sh | **9,923** |
+| آخر تحديث | **2026-12-22** |
 
 ## 🆕 أحدث الإضافات
 
-- **mcp-builder** — `mcp-server-pro.surge.sh` (179,386 تثبيت)
-- **stripe-best-practices** — `stripe-webhook-pro.surge.sh` (162,613 تثبيت)
-- **security-audit** — `security-owasp-kit.surge.sh` (160,378 تثبيت)
-- **python-executor** — `fastapi-pydantic-kit.surge.sh` (157,849 تثبيت)
-- **gsap-performance** — `threejs-webgl-pro.surge.sh` (144,182 تثبيت)
-- **playwright-best-practices** — `playwright-e2e-pro.surge.sh` (143,349 تثبيت)
-- **drizzle-neon-serverless** — `drizzle-sql-pro.surge.sh` (137,616 تثبيت)
-- **drizzle-supabase-postgres** — `drizzle-sql-pro.surge.sh` (137,616 تثبيت)
-- **drizzle-seeding-scripts** — `drizzle-sql-pro.surge.sh` (137,562 تثبيت)
-- **drizzle-planetscale** — `drizzle-sql-pro.surge.sh` (137,561 تثبيت)
+- **clerk-nextjs-patterns** — `clerk/skills` (59,200 تثبيت)
+- **perfect-docs** — `mattpocock/skills` (44,140 تثبيت)
+- **threejs-geometry** — `cloudai-x/threejs-skills` (42,373 تثبيت)
+- **threejs-lighting** — `cloudai-x/threejs-skills` (42,101 تثبيت)
+- **threejs-postprocessing** — `cloudai-x/threejs-skills` (41,805 تثبيت)
 
 السجل الكامل في [`CHANGELOG.md`](./CHANGELOG.md).
 
