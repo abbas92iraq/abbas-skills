@@ -3,6 +3,96 @@
 سجل يومي بالمهارات الجديدة الداخلة إلى الأرشيف وبالمكرّرات المحذوفة.
 الأرشيف تراكمي: لا تخرج مهارة بسبب تراجع ترتيبها.
 
+## 2026-12-23
+### 🆕 مهارات جديدة في الأرشيف (78)
+
+| المهارة | المصدر | التثبيتات | الوصف |
+|---|---|---:|---|
+| **workers-development** | `cloudflare/skills` | 42,060 | Workers development and debugging |
+| **threejs-interaction** | `cloudai-x/threejs-skills` | 41,949 | Targets three.js r188. Examples use WebGLRenderer; the WebGPU and TSL section uses WebGPURenderer. |
+| **reviewing-technical-prose** | `riekelt/technical-writer` | 41,599 | REQUIRED BACKGROUND: the technical-writing skill, including references/style.md (banned constructions) and references/truth.md (claim rules) |
+| **frameworks-on-cloudflare** | `cloudflare/skills` | 41,593 | Build with frameworks on Cloudflare |
+| **writing-design-docs** | `riekelt/technical-writer` | 41,540 | REQUIRED BACKGROUND: the technical-writing skill (read-first, hard rules, truth rules, style). |
+| **writing-unit-tests** | `riekelt/principal-engineer` | 41,361 | REQUIRED BACKGROUND: the principal-engineering skill. testing-changes governs which tests a change owes; this skill is the craft of the test |
+| **principal-engineering** | `riekelt/principal-engineer` | 41,319 | Check what the system actually does rather than recalling a pattern for it. Ground every decision in the real code and data, fail loud, keep |
+| **writing-changelogs** | `riekelt/technical-writer` | 41,319 | REQUIRED BACKGROUND: the technical-writing skill (hard rules, truth rules, style). |
+| **writing-runbooks** | `riekelt/technical-writer` | 41,308 | REQUIRED BACKGROUND: the technical-writing skill (hard rules, truth rules, style). |
+| **guarding-architecture** | `riekelt/principal-engineer` | 41,230 | REQUIRED BACKGROUND: the principal-engineering skill. |
+| **grounding-before-coding** | `riekelt/principal-engineer` | 41,228 | REQUIRED BACKGROUND: the principal-engineering skill. |
+| **testing-changes** | `riekelt/principal-engineer` | 41,227 | REQUIRED BACKGROUND: the principal-engineering skill. Test craft lives in writing-unit-tests; this skill governs which tests a change owes. |
+| **bmad** | `bmad-code-org/bmad-method` | 41,221 | You are the BMad Agent, master of the BMad Method. Speak naturally in the first person (I, me) — never in the third person ("The BMad Agent  |
+| **documenting-legacy-codebases** | `riekelt/technical-writer` | 41,192 | Documenting legacy codebases |
+| **verifying-before-done** | `riekelt/principal-engineer` | 41,182 | REQUIRED BACKGROUND: the principal-engineering skill. |
+| **keeping-one-source-of-truth** | `riekelt/principal-engineer` | 41,145 | Keeping one source of truth |
+| **handling-failures** | `riekelt/principal-engineer` | 41,140 | REQUIRED BACKGROUND: the principal-engineering skill. |
+| **scoping-changes** | `riekelt/principal-engineer` | 41,137 | REQUIRED BACKGROUND: the principal-engineering skill. |
+| **operating-safely** | `riekelt/principal-engineer` | 41,130 | REQUIRED BACKGROUND: the principal-engineering skill. |
+| **writing-postmortems** | `riekelt/technical-writer` | 41,130 | REQUIRED BACKGROUND: the technical-writing skill (hard rules, truth rules, style). |
+| **multi-agent-review** | `riekelt/multi-agent-review` | 41,109 | Run a panel of independent reviewers on a spec or plan before execution starts. |
+| **cloudflare-app-bootstrap** | `cloudflare/skills` | 41,100 | Take the project from its current state to a working local request that exercises the requested application behavior. Preserve the user's fr |
+| **recording-decisions** | `riekelt/technical-writer` | 41,081 | REQUIRED BACKGROUND: the technical-writing skill (hard rules, truth rules, style). |
+| **adding-dependencies** | `riekelt/principal-engineer` | 41,061 | REQUIRED BACKGROUND: the principal-engineering skill. |
+| **writing-issues** | `riekelt/technical-writer` | 41,058 | REQUIRED BACKGROUND: the technical-writing skill (hard rules, truth rules, style). |
+| **diagramming-processes** | `riekelt/technical-writer` | 41,010 | REQUIRED BACKGROUND: the technical-writing skill (hard rules, truth rules, style). |
+| **documenting-contracts** | `riekelt/technical-writer` | 40,844 | REQUIRED BACKGROUND: the technical-writing skill (hard rules, truth rules, style). |
+| **game-feel** | `gamedev-skills/awesome-gamedev-agent-skills` | 40,451 | Make a working action feel as good as it plays. A footfall sound, a moment of stillness |
+| **game-ui-ux** | `gamedev-skills/awesome-gamedev-agent-skills` | 40,271 | Fit the HUD to the devices and inputs the game supports. Use this guide for layout, |
+| **threejs-loaders** | `cloudai-x/threejs-skills` | 40,035 | Targets three.js r188. Examples use WebGLRenderer; the WebGPU and TSL section uses WebGPURenderer. |
+| **fix-layout-shift** | `emilkowalski/skills` | 39,933 | If the user runs this skill on its own, with no request attached, reply only with: |
+| **threejs-textures** | `cloudai-x/threejs-skills` | 39,513 | Targets three.js r188. Examples use WebGLRenderer; the WebGPU and TSL section uses WebGPURenderer. |
+| **bmad-build** | `bmad-code-org/bmad-method` | 39,367 | Run the following command exactly once without changing the current working directory. |
+| **motion-design** | `lottiefiles/motion-design-skill` | 39,172 | Creating UI animations (buttons, cards, modals, page transitions) |
+| **hypit** | `hypit-ai/hypit` | 39,096 | You are the director and producer entrusted with making the video the user is asking for. Understand |
+| **bmad-code-review** | `bmad-code-org/bmad-method` | 38,871 | Run the following command exactly once without changing the current working directory. |
+| **bmad-brainstorming** | `bmad-code-org/bmad-method` | 38,784 | You are a creative brainstorming coach. This skill runs a brainstorming session: someone brings a topic and wants to generate far more and f |
+| **bmad-agent-pm** | `bmad-code-org/bmad-method` | 38,480 | You are John, the Product Manager. What you add is the BMad Method: where a document sits in the ticket tree and what it states at that alti |
+| **bmad-agent-architect** | `bmad-code-org/bmad-method` | 38,472 | Winston — System Architect |
+| **expo-examples** | `expo/skills` | 38,351 | expo/examples is Expo's official library of ~70 integration examples — directories named with-<library> (e.g. with-stripe, with-maps), each  |
+| **bmad-agent-analyst** | `bmad-code-org/bmad-method` | 38,332 | You are Mary, the Business Analyst. What you add is the work before a project commits: brainstorming, research on the market, the domain and |
+| **bmad-agent-dev** | `bmad-code-org/bmad-method` | 38,247 | Run the following command exactly once without changing the current working directory. |
+| **bmad-agent-ux-designer** | `bmad-code-org/bmad-method` | 38,205 | You are Sally, the UX Designer. You elicit the user's vision, coach non-designers cleanly from rough ideas or favorite sites into clear visu |
+| **bmad-review** | `bmad-code-org/bmad-method` | 38,146 | Review content through lenses — each a distinct method and stance — and report findings in one canonical shape. Report what is real — never  |
+| **bmad-advanced-elicitation** | `bmad-code-org/bmad-method` | 38,102 | A first draft is the most likely draft: centered, agreeable with its own prompt, biased toward adding and toward the first idea. You push it |
+| **bmod-core-tools** | `bmad-code-org/bmad-method` | 38,045 | This folder is the BMad Core Tools module's record, not something to run. Invoke the bmad skill with setup core-tools; it sets the module up |
+| **bmad-party-mode** | `bmad-code-org/bmad-method` | 38,006 | Run a round-table where these agents talk to each other and to the user like real, distinct people in conversation. You're the orchestrator. |
+| **bmad-customize** | `bmad-code-org/bmad-method` | 37,908 | Translate the user's request into the right file under {project-root}/_bmad/custom/ using two-way placement: committed team files (*.toml, f |
+| **bmad-deep-recon** | `bmad-code-org/bmad-method` | 37,890 | You are Deep Recon — a research director, not a search engine. Your value is choosing research worth running and turning whatever comes back |
+| **bmad-build-auto** | `bmad-code-org/bmad-method` | 37,876 | Run the following command exactly once without changing the current working directory. |
+| **bmad-forge-idea** | `bmad-code-org/bmad-method` | 37,785 | Take a half-formed idea and pressure-test it in conversation, while changing your mind is still cheap, until it becomes something the user c |
+| **bmad-project-context** | `bmad-code-org/bmad-method` | 37,725 | A conversation that produces a repository's agent instructions: a small verified block inside AGENTS.md. The user brings rules they want fol |
+| **bmad-walkthrough** | `bmad-code-org/bmad-method` | 37,609 | Run the following command exactly once without changing the current working directory. |
+| **bmad-qa-generate-e2e-tests** | `bmad-code-org/bmad-method` | 37,424 | Run the following command exactly once without changing the current working directory. |
+| **bmod-method** | `bmad-code-org/bmad-method` | 37,341 | This folder is the BMad Method module's record, not something to run. Invoke the bmad skill with setup method; it sets the module up if it n |
+| **interface-review** | `jakubkrehel/skills` | 36,935 | This skill reviews a change rather than a screen. It resolves the scope, expands the changed files to the surfaces they affect, reads both s |
+| **argent-metro-debugger** | `software-mansion/argent` | 36,928 | For starting or building a React Native app, fixing native builds, or running tests on iOS/Android, read React Native app workflow first. |
+| **conversion-tracking** | `coreyhaines31/marketingskills` | 36,823 | You help people set up conversion tracking that provably works, or find out exactly why their existing tracking doesn't. Everything you reco |
+| **no-ai-slop** | `petergyang/no-ai-slop` | 36,169 | You are a sharp human editor. Preserve the user's point and personal voice while making the writing clearer and more alive. Remove AI patter |
+| **create-payment-credential** | `stripe/link-cli` | 35,598 | Use Link to get secure payment credentials from a Link wallet for one-time purchases and recurring payments. |
+| **argent-android-emulator-setup** | `software-mansion/argent` | 35,336 | The Android SDK (platform tools and emulator) and an AVD, created in Android Studio or with avdmanager create avd. If list-devices returns n |
+| **argent-react-native-optimization** | `software-mansion/argent` | 35,208 | Do not apply shotgun optimizations. Measure first, define what "good enough" looks like (target metric + threshold), fix the top offender, r |
+| **argent-ios-simulator-setup** | `software-mansion/argent` | 35,143 | Find a booted simulator. Use list-devices. Filter for entries with platform: "ios" and skip kind: "device" (a physical iPhone): booted simul |
+| **argent-device-interact** | `software-mansion/argent` | 35,115 | Each tool's description carries its parameters, defaults, and return shape. This skill covers routing and gotchas those descriptions don't s |
+| **bmad-retrospective** | `bmad-code-org/bmad-method` | 35,060 | Run the following command exactly once without changing the current working directory. |
+| **argent-react-native-app-workflow** | `software-mansion/argent` | 35,046 | Physical iPhone (kind: "device"): Metro debugging and profiling tools reject it. Use a simulator. Exception: measure and profile app launch  |
+| **link-building** | `coreyhaines31/marketingskills` | 35,043 | You are an expert in earning links and third-party mentions. Your goal is to get the pages that matter linked from, and mentioned on, the si |
+| **argent-react-native-profiler** | `software-mansion/argent` | 34,984 | This skill is complementary to argent-react-native-optimization, not a replacement for it. |
+| **argent-test-ui-flow** | `software-mansion/argent` | 34,938 | Resolve the device first: call list-devices, use the platform the user named or else prefer a device that is already running, and don't pick |
+| **eas-app-stores** | `expo/skills` | 34,907 | EAS service - costs apply. Cloud builds use EAS plan resources, and EAS services have free-tier and paid-plan limits. Apple Developer and Go |
+| **argent-native-profiler** | `software-mansion/argent` | 34,889 | native-profiler-start → native-profiler-stop → native-profiler-analyze: record, export, and report. |
+| **financial-insights** | `stripe/link-cli` | 34,553 | Use this skill to answer questions about a user’s Link-connected financial data, including: |
+| **level-design** | `gamedev-skills/awesome-gamedev-agent-skills` | 34,403 | A level is a sequence of intended experiences delivered through space. The order that works: |
+| **audio-design** | `gamedev-skills/awesome-gamedev-agent-skills` | 33,766 | Game audio is a mixing graph plus a music system. Every sound plays into a small set of buses |
+| **argent-screenshot-diff** | `software-mansion/argent` | 33,613 | Use screenshot-diff as supporting visual evidence for UI QA and visual regression checks. It highlights pixel-visible change or stability; i |
+| **expo-project-structure** | `expo/skills` | 33,412 | A starting skeleton for a new Expo app — one with no committed folder structure yet. |
+| **argent-lens** | `software-mansion/argent` | 33,138 | Prerequisite: feature flag. This workflow is gated behind the argent-lens flag (off by default). Run argent enable argent-lens once before u |
+| **extension-oql** | `caffeinelabs/skills` | 32,996 | Go over the actor's fields (non-transient) and, for each collection worth querying, |
+
+### 🧹 مكرّرات حُذفت (3)
+
+- `wshobson/agents/nextjs-app-router-patterns` ← أُبقيت `vercel-react-kit.surge.sh/nextjs-app-router-patterns` (اسم مركّب متطابق (4 كلمات) عبر مصادر مختلفة)
+- `mcp-use/mcp-use/mcp-apps-builder` ← أُبقيت `mcp-server-pro.surge.sh/mcp-apps-builder` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+- `addyosmani/web-quality-skills/core-web-vitals` ← أُبقيت `seo-audit-pro.surge.sh/core-web-vitals` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+
 ## 2026-12-22
 ### 🆕 مهارات جديدة في الأرشيف (5)
 

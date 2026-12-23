@@ -18,21 +18,26 @@
 
 | | |
 |---|---:|
-| المهارات في الأرشيف | **1,592** |
+| المهارات في الأرشيف | **1,670** |
 | نطاق المتابعة اليومية | **أعلى 1,000** |
-| مهارات محفوظة خارج النطاق 📌 | **777** |
-| مهارات رسمية ⭐ | **337** |
-| مكرّرات محذوفة 🧹 | **185** |
-| إجمالي المهارات على skills.sh | **9,923** |
-| آخر تحديث | **2026-12-22** |
+| مهارات محفوظة خارج النطاق 📌 | **719** |
+| مهارات رسمية ⭐ | **345** |
+| مكرّرات محذوفة 🧹 | **49** |
+| إجمالي المهارات على skills.sh | **9,650** |
+| آخر تحديث | **2026-12-23** |
 
 ## 🆕 أحدث الإضافات
 
-- **clerk-nextjs-patterns** — `clerk/skills` (59,200 تثبيت)
-- **perfect-docs** — `mattpocock/skills` (44,140 تثبيت)
-- **threejs-geometry** — `cloudai-x/threejs-skills` (42,373 تثبيت)
-- **threejs-lighting** — `cloudai-x/threejs-skills` (42,101 تثبيت)
-- **threejs-postprocessing** — `cloudai-x/threejs-skills` (41,805 تثبيت)
+- **workers-development** — `cloudflare/skills` (42,060 تثبيت)
+- **threejs-interaction** — `cloudai-x/threejs-skills` (41,949 تثبيت)
+- **reviewing-technical-prose** — `riekelt/technical-writer` (41,599 تثبيت)
+- **frameworks-on-cloudflare** — `cloudflare/skills` (41,593 تثبيت)
+- **writing-design-docs** — `riekelt/technical-writer` (41,540 تثبيت)
+- **writing-unit-tests** — `riekelt/principal-engineer` (41,361 تثبيت)
+- **principal-engineering** — `riekelt/principal-engineer` (41,319 تثبيت)
+- **writing-changelogs** — `riekelt/technical-writer` (41,319 تثبيت)
+- **writing-runbooks** — `riekelt/technical-writer` (41,308 تثبيت)
+- **guarding-architecture** — `riekelt/principal-engineer` (41,230 تثبيت)
 
 السجل الكامل في [`CHANGELOG.md`](./CHANGELOG.md).
 
