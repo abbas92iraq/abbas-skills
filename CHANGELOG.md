@@ -3,6 +3,17 @@
 سجل يومي بالمهارات الجديدة الداخلة إلى الأرشيف وبالمكرّرات المحذوفة.
 الأرشيف تراكمي: لا تخرج مهارة بسبب تراجع ترتيبها.
 
+## 2026-12-27
+### 🆕 مهارات جديدة في الأرشيف (1)
+
+| المهارة | المصدر | التثبيتات | الوصف |
+|---|---|---:|---|
+| **security-audit** | `cloudflare/security-audit-skill` | 160,652 | Find vulnerabilities that violate a real trust boundary, then give owners the source evidence, safe reproduction, priority, and smallest eff |
+
+### 🧹 مكرّرات حُذفت (1)
+
+- `security-owasp-kit.surge.sh/security-audit` ← أُبقيت `cloudflare/security-audit-skill/security-audit` (اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة)
+
 ## 2026-12-26
 - ➖ لا مهارات جديدة ضمن أعلى 1,000؛ حُدِّثت الأرقام فقط.
 
