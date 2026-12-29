@@ -3,6 +3,17 @@
 سجل يومي بالمهارات الجديدة الداخلة إلى الأرشيف وبالمكرّرات المحذوفة.
 الأرشيف تراكمي: لا تخرج مهارة بسبب تراجع ترتيبها.
 
+## 2026-12-29
+### 🆕 مهارات جديدة في الأرشيف (1)
+
+| المهارة | المصدر | التثبيتات | الوصف |
+|---|---|---:|---|
+| **developing-genkit-js** | `genkit-ai/skills` | 62,549 | Build AI-powered applications in Node.js/TypeScript using Genkit flows, models, and tools. |
+
+### 🧹 مكرّرات حُذفت (1)
+
+- `firebase/agent-skills/developing-genkit-js` ← أُبقيت `genkit-ai/skills/developing-genkit-js` (اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة)
+
 ## 2026-12-28
 - ➖ لا مهارات جديدة ضمن أعلى 1,000؛ حُدِّثت الأرقام فقط.
 
