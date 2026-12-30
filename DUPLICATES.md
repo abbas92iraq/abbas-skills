@@ -6,7 +6,7 @@
 
 2. **إحالات فارغة** — مهارات كامل محتواها توجيه لتثبيت مستودع آخر مختلف تمامًا بلا أي شرح حقيقي (مثال حقيقي وُجد فعليًا: مصدر واحد نشر عشرات المدخلات بأسماء جذابة، كل محتواها حرفيًا "ثبّت الأداة الفلانية" — بتثبيتات مضخّمة رغم خلوّها من محتوى). تُحذف دائمًا، بصرف النظر عن وجود منافس بالاسم من عدمه.
 
-**آخر تحديث:** 2026-12-29
+**آخر تحديث:** 2026-12-30
 
 ## 📐 قاعدة الترجيح
 
@@ -20,54 +20,54 @@
 
 | المحذوفة | التثبيتات | أُبقيت بدلًا منها | تثبيتاتها | السبب |
 |---|---:|---|---:|---|
-| `larksuite/cli/lark-doc` | 534,543 | `open.feishu.cn/lark-doc` | 1,022,457 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-base` | 531,156 | `open.feishu.cn/lark-base` | 1,016,680 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-shared` | 530,944 | `open.feishu.cn/lark-shared` | 1,022,250 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-drive` | 528,160 | `open.feishu.cn/lark-drive` | 1,018,551 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-im` | 527,892 | `open.feishu.cn/lark-im` | 1,015,289 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-sheets` | 527,161 | `open.feishu.cn/lark-sheets` | 1,018,339 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-wiki` | 526,892 | `open.feishu.cn/lark-wiki` | 1,015,360 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-whiteboard` | 524,768 | `open.feishu.cn/lark-whiteboard` | 1,013,187 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-task` | 524,617 | `open.feishu.cn/lark-task` | 1,013,511 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-calendar` | 523,572 | `open.feishu.cn/lark-calendar` | 1,014,639 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-mail` | 521,879 | `open.feishu.cn/lark-mail` | 1,013,217 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-event` | 521,221 | `open.feishu.cn/lark-event` | 1,013,013 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-contact` | 521,001 | `open.feishu.cn/lark-contact` | 1,013,671 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-workflow-meeting-summary` | 520,082 | `open.feishu.cn/lark-workflow-meeting-summary` | 1,012,047 | اسم مركّب متطابق (4 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-workflow-standup-report` | 519,230 | `open.feishu.cn/lark-workflow-standup-report` | 1,011,741 | اسم مركّب متطابق (4 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-openapi-explorer` | 519,109 | `open.feishu.cn/lark-openapi-explorer` | 1,012,781 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-skill-maker` | 518,696 | `open.feishu.cn/lark-skill-maker` | 1,012,218 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-approval` | 494,691 | `open.feishu.cn/lark-approval` | 1,014,434 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-minutes` | 478,917 | `open.feishu.cn/lark-minutes` | 970,770 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-vc` | 478,704 | `open.feishu.cn/lark-vc` | 969,983 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-slides` | 475,377 | `open.feishu.cn/lark-slides` | 1,013,216 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-attendance` | 472,215 | `open.feishu.cn/lark-attendance` | 1,012,592 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-okr` | 458,420 | `open.feishu.cn/lark-okr` | 993,539 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-markdown` | 440,171 | `open.feishu.cn/lark-markdown` | 979,658 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-apps` | 370,372 | `open.feishu.cn/lark-apps` | 924,733 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-vc-agent` | 367,009 | `open.feishu.cn/lark-vc-agent` | 914,594 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-note` | 296,456 | `open.feishu.cn/lark-note` | 791,952 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `mattpocock/skills/caveman` | 214,576 | `juliusbrussee/caveman/caveman` | 699,176 | نص الوصف شبه حرفي (88%) |
-| `shadcn-ui/ui/shadcn` | 204,565 | `shadcn/ui/shadcn` | 271,099 | وصف متطابق بنسبة 100% |
-| `anthropics/skills/mcp-builder` | 164,309 | `mcp-server-pro.surge.sh/mcp-builder` | 179,386 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `currents-dev/playwright-best-practices-skill/playwright-best-practices` | 125,992 | `playwright-e2e-pro.surge.sh/playwright-best-practices` | 143,349 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
-| `greensock/gsap-skills/gsap-performance` | 118,752 | `threejs-webgl-pro.surge.sh/gsap-performance` | 144,182 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `stripe/ai/stripe-best-practices` | 111,495 | `stripe-webhook-pro.surge.sh/stripe-best-practices` | 162,613 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
-| `larksuite/cli/lark-meeting` | 108,097 | `open.feishu.cn/lark-meeting` | 413,463 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `cloudflare/skills/nextjs-on-cloudflare` | 99,682 | `cloudflare-edge-kit.surge.sh/nextjs-on-cloudflare` | 145,480 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
-| `addyosmani/agent-skills/test-driven-development` | 95,987 | `obra/superpowers/test-driven-development` | 326,572 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
-| `anthropics/skills/claude-api` | 93,698 | `claude-agent-kit.surge.sh/claude-api` | 163,188 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `wshobson/agents/tailwind-design-system` | 81,657 | `shadcn-tokens-ui.surge.sh/tailwind-design-system` | 181,268 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
-| `anthropics/claude-code/frontend-design` | 63,898 | `anthropics/skills/frontend-design` | 1,309,507 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `google-labs-code/stitch-skills/shadcn-ui` | 62,780 | `shadcn-tokens-ui.surge.sh/shadcn-ui` | 184,259 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `firebase/agent-skills/developing-genkit-js` | 62,497 | `genkit-ai/skills/developing-genkit-js` | 62,549 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
-| `cloudai-x/threejs-skills/threejs-animation` | 56,454 | `threejs-webgl-pro.surge.sh/threejs-animation` | 160,653 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `wshobson/agents/nodejs-backend-patterns` | 53,426 | `rust-axum-kit.surge.sh/nodejs-backend-patterns` | 144,132 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
-| `pbakaus/impeccable/frontend-design` | 53,179 | `anthropics/skills/frontend-design` | 1,309,507 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
-| `samber/cc-skills-golang/golang-code-style` | 49,955 | `rust-axum-kit.surge.sh/golang-code-style` | 145,858 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
-| `addyosmani/web-quality-skills/core-web-vitals` | 42,298 | `seo-audit-pro.surge.sh/core-web-vitals` | 141,785 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
-| `wshobson/agents/nextjs-app-router-patterns` | 36,646 | `vercel-react-kit.surge.sh/nextjs-app-router-patterns` | 217,520 | اسم مركّب متطابق (4 كلمات) عبر مصادر مختلفة |
-| `mcp-use/mcp-use/mcp-apps-builder` | 36,469 | `mcp-server-pro.surge.sh/mcp-apps-builder` | 165,030 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-doc` | 535,672 | `open.feishu.cn/lark-doc` | 1,022,457 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-base` | 532,270 | `open.feishu.cn/lark-base` | 1,016,680 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-shared` | 532,077 | `open.feishu.cn/lark-shared` | 1,022,250 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-drive` | 529,279 | `open.feishu.cn/lark-drive` | 1,018,551 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-im` | 529,001 | `open.feishu.cn/lark-im` | 1,015,289 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-sheets` | 528,270 | `open.feishu.cn/lark-sheets` | 1,018,339 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-wiki` | 528,007 | `open.feishu.cn/lark-wiki` | 1,015,360 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-whiteboard` | 525,871 | `open.feishu.cn/lark-whiteboard` | 1,013,187 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-task` | 525,722 | `open.feishu.cn/lark-task` | 1,013,511 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-calendar` | 524,675 | `open.feishu.cn/lark-calendar` | 1,014,639 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-mail` | 522,980 | `open.feishu.cn/lark-mail` | 1,013,217 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-event` | 522,318 | `open.feishu.cn/lark-event` | 1,013,013 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-contact` | 522,104 | `open.feishu.cn/lark-contact` | 1,013,671 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-workflow-meeting-summary` | 521,180 | `open.feishu.cn/lark-workflow-meeting-summary` | 1,012,047 | اسم مركّب متطابق (4 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-workflow-standup-report` | 520,326 | `open.feishu.cn/lark-workflow-standup-report` | 1,011,741 | اسم مركّب متطابق (4 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-openapi-explorer` | 520,209 | `open.feishu.cn/lark-openapi-explorer` | 1,012,781 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-skill-maker` | 519,792 | `open.feishu.cn/lark-skill-maker` | 1,012,218 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-approval` | 495,789 | `open.feishu.cn/lark-approval` | 1,014,434 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-minutes` | 478,920 | `open.feishu.cn/lark-minutes` | 970,770 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-vc` | 478,707 | `open.feishu.cn/lark-vc` | 969,983 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-slides` | 476,473 | `open.feishu.cn/lark-slides` | 1,013,216 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-attendance` | 473,311 | `open.feishu.cn/lark-attendance` | 1,012,592 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-okr` | 459,518 | `open.feishu.cn/lark-okr` | 993,539 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-markdown` | 441,271 | `open.feishu.cn/lark-markdown` | 979,658 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-apps` | 371,471 | `open.feishu.cn/lark-apps` | 924,733 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-vc-agent` | 367,012 | `open.feishu.cn/lark-vc-agent` | 914,594 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-note` | 297,552 | `open.feishu.cn/lark-note` | 791,952 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `mattpocock/skills/caveman` | 214,576 | `juliusbrussee/caveman/caveman` | 700,318 | نص الوصف شبه حرفي (88%) |
+| `shadcn-ui/ui/shadcn` | 205,438 | `shadcn/ui/shadcn` | 271,099 | وصف متطابق بنسبة 100% |
+| `anthropics/skills/mcp-builder` | 164,701 | `mcp-server-pro.surge.sh/mcp-builder` | 179,386 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `currents-dev/playwright-best-practices-skill/playwright-best-practices` | 126,423 | `playwright-e2e-pro.surge.sh/playwright-best-practices` | 143,349 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
+| `greensock/gsap-skills/gsap-performance` | 119,608 | `threejs-webgl-pro.surge.sh/gsap-performance` | 144,182 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `stripe/ai/stripe-best-practices` | 111,701 | `stripe-webhook-pro.surge.sh/stripe-best-practices` | 162,613 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
+| `larksuite/cli/lark-meeting` | 109,198 | `open.feishu.cn/lark-meeting` | 413,463 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `cloudflare/skills/nextjs-on-cloudflare` | 100,802 | `cloudflare-edge-kit.surge.sh/nextjs-on-cloudflare` | 145,480 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
+| `addyosmani/agent-skills/test-driven-development` | 96,350 | `obra/superpowers/test-driven-development` | 327,427 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
+| `anthropics/skills/claude-api` | 93,920 | `claude-agent-kit.surge.sh/claude-api` | 163,188 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `wshobson/agents/tailwind-design-system` | 81,820 | `shadcn-tokens-ui.surge.sh/tailwind-design-system` | 181,268 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
+| `anthropics/claude-code/frontend-design` | 63,898 | `anthropics/skills/frontend-design` | 1,313,115 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `google-labs-code/stitch-skills/shadcn-ui` | 62,916 | `shadcn-tokens-ui.surge.sh/shadcn-ui` | 184,259 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `firebase/agent-skills/developing-genkit-js` | 62,497 | `genkit-ai/skills/developing-genkit-js` | 62,590 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
+| `cloudai-x/threejs-skills/threejs-animation` | 57,249 | `threejs-webgl-pro.surge.sh/threejs-animation` | 160,653 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `wshobson/agents/nodejs-backend-patterns` | 53,495 | `rust-axum-kit.surge.sh/nodejs-backend-patterns` | 144,132 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
+| `pbakaus/impeccable/frontend-design` | 53,179 | `anthropics/skills/frontend-design` | 1,313,115 | اسم مركّب متطابق (2 كلمات) عبر مصادر مختلفة |
+| `samber/cc-skills-golang/golang-code-style` | 50,021 | `rust-axum-kit.surge.sh/golang-code-style` | 145,858 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
+| `addyosmani/web-quality-skills/core-web-vitals` | 42,416 | `seo-audit-pro.surge.sh/core-web-vitals` | 141,785 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
+| `mcp-use/mcp-use/mcp-apps-builder` | 36,758 | `mcp-server-pro.surge.sh/mcp-apps-builder` | 165,030 | اسم مركّب متطابق (3 كلمات) عبر مصادر مختلفة |
+| `wshobson/agents/nextjs-app-router-patterns` | 36,695 | `vercel-react-kit.surge.sh/nextjs-app-router-patterns` | 217,520 | اسم مركّب متطابق (4 كلمات) عبر مصادر مختلفة |
 
 ---
 
@@ -77,43 +77,43 @@
 
 ### `prototype` — تشابه الوصف 26%
 
-- `mattpocock/skills/prototype` (1,233,828 تثبيت) — Throwaway code that answers a single design or logic question through an interactive prototype.
-- `emilkowalski/skills/prototype` (305,014 تثبيت) — If the user runs this skill on its own, with no request attached, reply only with:
+- `mattpocock/skills/prototype` (1,236,559 تثبيت) — Throwaway code that answers a single design or logic question through an interactive prototype.
+- `emilkowalski/skills/prototype` (306,189 تثبيت) — If the user runs this skill on its own, with no request attached, reply only with:
 
 ### `figma` — تشابه الوصف 16%
 
-- `heygen-com/hyperframes/figma` (619,532 تثبيت) — Running the CLI: every npx hyperframes <command> here, the beacon included, means node <SKILLS>/hyperframes/scripts/plugin-cli.mjs <command> run in the project,
+- `heygen-com/hyperframes/figma` (623,168 تثبيت) — Running the CLI: every npx hyperframes <command> here, the beacon included, means node <SKILLS>/hyperframes/scripts/plugin-cli.mjs <command> run in the project,
 - `shadcn-tokens-ui.surge.sh/figma` (163,020 تثبيت) — Figma Production Architecture & Verification Guide
 
 ### `supabase` — تشابه الوصف 39%
 
-- `supabase/agent-skills/supabase` (401,283 تثبيت) — Complete Supabase integration for database, auth, storage, and serverless functions within agent workflows.
+- `supabase/agent-skills/supabase` (401,912 تثبيت) — Complete Supabase integration for database, auth, storage, and serverless functions within agent workflows.
 - `supabase-rls-kit.surge.sh/supabase` (159,300 تثبيت) — Supabase (Supabase, Postgres RLS & Edge Functions)
 
 ### `animate` — تشابه الوصف 16%
 
-- `emilkowalski/skills/animate` (320,723 تثبيت) — If the user runs this skill on its own, with no request attached, reply only with:
+- `emilkowalski/skills/animate` (320,741 تثبيت) — If the user runs this skill on its own, with no request attached, reply only with:
 - `pbakaus/impeccable/animate` (81,733 تثبيت) — Strategic animation and micro-interaction enhancement for improved usability and delight.
 
 ### `vue` — تشابه الوصف 31%
 
 - `vercel-react-kit.surge.sh/vue` (200,740 تثبيت) — Vue Production Architecture & Verification Guide
-- `antfu/skills/vue` (38,343 تثبيت) — Vue 3 Composition API with script setup, reactivity system, and built-in components for single-file components.
+- `antfu/skills/vue` (38,379 تثبيت) — Vue 3 Composition API with script setup, reactivity system, and built-in components for single-file components.
 
 ### `design` — تشابه الوصف 17%
 
 - `shadcn-tokens-ui.surge.sh/design` (162,989 تثبيت) — Design Production Architecture & Verification Guide
-- `nextlevelbuilder/ui-ux-pro-max-skill/design` (78,340 تثبيت) — Unified design skill: brand, tokens, UI, logo, CIP, slides, banners, social photos, icons.
+- `nextlevelbuilder/ui-ux-pro-max-skill/design` (78,782 تثبيت) — Unified design skill: brand, tokens, UI, logo, CIP, slides, banners, social photos, icons.
 
 ### `remotion` — تشابه الوصف 24%
 
 - `remotion-motion-pro.surge.sh/remotion` (160,502 تثبيت) — Remotion (Remotion & Programmatic Motion Graphics)
-- `google-labs-code/stitch-skills/remotion` (50,048 تثبيت) — Create professional walkthrough videos from Stitch app designs using Remotion with smooth transitions and text overlays.
+- `google-labs-code/stitch-skills/remotion` (50,178 تثبيت) — Create professional walkthrough videos from Stitch app designs using Remotion with smooth transitions and text overlays.
 
 ### `vitest` — تشابه الوصف 26%
 
 - `playwright-e2e-pro.surge.sh/vitest` (142,963 تثبيت) — Vitest Fast Unit, Integration & Browser Testing
-- `antfu/skills/vitest` (53,833 تثبيت) — Vite-powered unit testing framework with Jest-compatible API and native ESM support.
+- `antfu/skills/vitest` (54,099 تثبيت) — Vite-powered unit testing framework with Jest-compatible API and native ESM support.
 
 ### `clerk` — تشابه الوصف 25%
 
@@ -122,16 +122,16 @@
 
 ### `convex` — تشابه الوصف 33%
 
-- `convex/agent-skills/convex` (131,071 تثبيت) — The main entry point for building on Convex. This skill set ships one skill per capability (all named convex-*); this skill routes to the right one.
+- `convex/agent-skills/convex` (131,390 تثبيت) — The main entry point for building on Convex. This skill set ships one skill per capability (all named convex-*); this skill routes to the right one.
 - `get-convex/agent-skills/convex` (104,705 تثبيت) — Routing skill for general Convex requests to the appropriate specialized skill.
 
 ### `defuddle` — تشابه الوصف 50%
 
-- `obsidianmd/obsidian-skills/defuddle` (85,023 تثبيت) — Use Defuddle CLI when the user wants clean Markdown extracted from a web page. It removes navigation, ads, and other page clutter.
+- `obsidianmd/obsidian-skills/defuddle` (85,142 تثبيت) — Use Defuddle CLI when the user wants clean Markdown extracted from a web page. It removes navigation, ads, and other page clutter.
 - `kepano/obsidian-skills/defuddle` (76,892 تثبيت) — Extract clean markdown from web pages, removing clutter and navigation to minimize token usage.
 
 ### `seo` — تشابه الوصف 29%
 
-- `iannuttall/seo/seo` (77,027 تثبيت) — Fix your SEO and win customers from Google, ChatGPT and Claude.
-- `addyosmani/web-quality-skills/seo` (65,707 تثبيت) — Technical SEO optimization covering crawlability, on-page elements, structured data, and mobile best practices.
+- `iannuttall/seo/seo` (77,037 تثبيت) — Fix your SEO and win customers from Google, ChatGPT and Claude.
+- `addyosmani/web-quality-skills/seo` (65,843 تثبيت) — Technical SEO optimization covering crawlability, on-page elements, structured data, and mobile best practices.
 
